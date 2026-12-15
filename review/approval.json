@@ -1,5 +1,5 @@
 {
-  "approved": true,
+  "approved": false,
   "mode": "curated_release_v1",
   "candidate_digest": "a26c93421fef8232f4c454fd2869aacc516657886835f4eebabd542f45aaae7d",
   "source_commit": "3edc4aac83cbe3e4c216b47d090c62c9e877e945",
@@ -139,13 +139,13 @@
     "units-0133.jsonl": "77b09dcaeddf2f693ad422e7b8218454e17f6ff6"
   },
   "curated_files": {
-    "curated-vocabulary.jsonl": "c4b79d4b76c13df6e0fd833f05031390591b731f",
+    "curated-vocabulary.jsonl": "90770334b3309fb545d59969b4d139659e881a84",
     "curated-grammar.jsonl": "6007ec02eb52e665208b02d0dbc55d1ed4216e5e",
     "curated-expressions.jsonl": "9b9548231918338cb8c15282d5d195433d353888"
   },
-  "scope": "Explicit original content, existing curated grammar/expressions, exact bilingual Kaishi matches and conservative single-entry/single-sense corpus records. Unresolved records deferred, not individually certified.",
+  "scope": "Full curriculum review reopened; selected-release approval revoked. Further semantic decisions and coverage verification required.",
   "authored": {
-    "vocabulary": 411,
+    "vocabulary": 604,
     "grammar": 134,
     "expressions": 104
   }
