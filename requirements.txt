@@ -1,0 +1,5 @@
+anki==26.11
+pydantic==2.12.5
+SudachiPy==0.6.10
+SudachiDict-core==20260428
+Pillow>=11,<13

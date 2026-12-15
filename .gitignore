@@ -1,0 +1,12 @@
+/.venv/
+/.work/
+/data/
+/dist/
+/__pycache__/
+**/__pycache__/
+.pytest_cache/
+*.anki2*
+*.apkg
+*.colpkg
+.env
+/review/*.tmp
