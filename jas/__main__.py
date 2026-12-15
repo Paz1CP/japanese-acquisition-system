@@ -47,7 +47,7 @@ def main():
     tts=Voicevox(cfg["voicevox"],work/"media",work/"tts")
     complete_media(ordered,original,work/"media",tts)
     db_store(work/"approved.sqlite",ordered)
-    build(root,cfg,work,ordered)
+    build(root,cfg,work,ordered,tts_provenance=tts.provenance)
     return 0
 
 if __name__=="__main__":

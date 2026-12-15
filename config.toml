@@ -15,8 +15,12 @@ maximum_interval = 36500
 
 [voicevox]
 url = "http://127.0.0.1:50021"
-speaker = 2
+character = "春日部つむぎ"
+style = "ノーマル"
+speaker = 8
 speed = 1.0
+pitch_scale = 0.0
+intonation_scale = 1.0
 
 [sources.jmdict_en]
 url = "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/jmdict-eng-3.6.2%2B20261208010459.json.zip"

@@ -15,6 +15,8 @@ from .model import digest, sha_file, kana
 MEDIA_NAME = re.compile(r"^[0-9a-f]{64}\.(mp3|wav|ogg|opus|m4a|aac|flac|jpg|jpeg|png|webp|gif)$")
 AUDIO = {".mp3",".wav",".ogg",".opus",".m4a",".aac",".flac"}
 IMAGES = {".jpg",".jpeg",".png",".webp",".gif"}
+APPROVED_VOICE = ("春日部つむぎ", "ノーマル", 8)
+VOICEVOX_CREDIT = "VOICEVOX:春日部つむぎ"
 
 def asset(store: Path, name: str) -> Path:
     if not MEDIA_NAME.fullmatch(name):
@@ -61,10 +63,21 @@ class Voicevox:
         self.store=store
         self.cache=cache
         self.cache.mkdir(parents=True,exist_ok=True)
-        self.version=None
+        self.voice = None
+        self.provenance = {}
         url=urllib.parse.urlparse(cfg["url"])
         if url.scheme!="http" or url.hostname not in {"127.0.0.1","localhost","::1"}:
             raise ValueError("VOICEVOX must be local")
+        if (cfg["character"], cfg["style"], cfg["speaker"]) != APPROVED_VOICE:
+            raise ValueError("VOICEVOX requires 春日部つむぎ / ノーマル (style ID 8)")
+        if (cfg["speed"], cfg["pitch_scale"], cfg["intonation_scale"]) != (1.0, 0.0, 1.0):
+            raise ValueError("VOICEVOX requires speed 1.0 and natural pitch and intonation")
+        self.parameters = {
+            "speedScale": cfg["speed"], "pitchScale": cfg["pitch_scale"],
+            "intonationScale": cfg["intonation_scale"], "volumeScale": 1.0,
+            "prePhonemeLength": 0.05, "postPhonemeLength": 0.1,
+            "outputSamplingRate": 24000, "outputStereo": False,
+        }
     def request(self,path,params=None,data=None,method="GET"):
         url=self.cfg["url"].rstrip("/")+path
         if params:
@@ -76,37 +89,55 @@ class Voicevox:
         except OSError as e:
             raise RuntimeError("VOICEVOX engine unavailable. Open VOICEVOX and run build.ps1 again. "+str(e)) from e
     def init(self):
-        if self.version is None:
-            self.version=json.loads(self.request("/version"))
-            speakers=json.loads(self.request("/speakers"))
-            selected=[(s["name"],style["name"]) for s in speakers for style in s["styles"]
-                      if style["id"]==self.cfg["speaker"]]
-            if not selected:
-                raise ValueError("Configured VOICEVOX style not installed")
-            self.speaker_name=" / ".join(selected[0])
+        if self.voice is not None:
+            return
+        character, style, style_id = APPROVED_VOICE
+        speakers = json.loads(self.request("/speakers"))
+        selected = [(speaker, entry) for speaker in speakers for entry in speaker["styles"]
+                    if entry["id"] == style_id]
+        if len(selected) != 1 or (selected[0][0]["name"], selected[0][1]["name"]) != (character, style):
+            raise ValueError("Local VOICEVOX /speakers did not verify 春日部つむぎ / ノーマル (style ID 8)")
+        version = json.loads(self.request("/version"))
+        if not isinstance(version, str) or not version.strip():
+            raise ValueError("Local VOICEVOX did not report its engine version")
+        self.voice = {
+            "engine": "VOICEVOX", "engine_version": version, "credit": VOICEVOX_CREDIT,
+            "character": character, "speaker_uuid": selected[0][0]["speaker_uuid"],
+            "speaker_version": selected[0][0]["version"], "style": style, "style_id": style_id,
+        }
     def synth(self,text,reading=""):
         if not text.strip():
             raise ValueError("Cannot synthesize empty text")
         self.init()
-        key=digest({"text":text,"reading":reading,"engine":self.version,"speaker":self.cfg["speaker"],
-                    "speed":self.cfg["speed"]})
+        ffmpeg = shutil.which("ffmpeg")
+        synthesis = {
+            "audio_query": self.parameters,
+            "enable_interrogative_upspeak": True,
+            "preferred_encoding": {"codec": "libmp3lame", "quality": 5} if ffmpeg else {"codec": "wav"},
+            "reading_policy": "prefer_kanji_when_reading_matches",
+        }
+        metadata = {"voice": self.voice, "synthesis": synthesis}
+        key=digest({"text":text,"reading":reading,**metadata})
         ref=self.cache/(key+".json")
         if ref.exists():
-            name=json.loads(ref.read_text(encoding="utf-8"))["name"]
             try:
-                if valid_audio(asset(self.store,name)):
+                record = json.loads(ref.read_text(encoding="utf-8"))
+                name = record["name"]
+                if record["provenance"] == metadata and valid_audio(asset(self.store, name)):
+                    self.provenance[name] = {**metadata, "format": Path(name).suffix[1:]}
                     return name
-            except (OSError,ValueError):
+            except (OSError, ValueError, KeyError, TypeError):
                 pass
-        q=json.loads(self.request("/audio_query",{"text":text,"speaker":self.cfg["speaker"]},b"","POST"))
+        style_id = self.voice["style_id"]
+        query_text = text
+        q=json.loads(self.request("/audio_query",{"text":text,"speaker":style_id},b"","POST"))
         if reading:
             actual=kana("".join(m.get("text","") for p in q.get("accent_phrases",[]) for m in p.get("moras",[])))
-            if actual and actual.replace("・","")!=kana(reading).replace("・",""):
-                q=json.loads(self.request("/audio_query",{"text":reading,"speaker":self.cfg["speaker"]},b"","POST"))
-        q["speedScale"]=self.cfg["speed"]
-        q["prePhonemeLength"]=0.05
-        q["postPhonemeLength"]=0.1
-        wav=self.request("/synthesis",{"speaker":self.cfg["speaker"]},
+            if actual.replace("・","")!=kana(reading).replace("・",""):
+                query_text = reading
+                q=json.loads(self.request("/audio_query",{"text":query_text,"speaker":style_id},b"","POST"))
+        q.update(self.parameters)
+        wav=self.request("/synthesis",{"speaker":style_id,"enable_interrogative_upspeak":"true"},
                          json.dumps(q,ensure_ascii=False).encode(),"POST")
         tmp=self.cache/(key+".wav")
         tmp.write_bytes(wav)
@@ -114,19 +145,21 @@ class Voicevox:
             tmp.unlink(missing_ok=True)
             raise ValueError("VOICEVOX returned invalid WAV")
         output=tmp
-        if shutil.which("ffmpeg"):
+        if ffmpeg:
             mp3=self.cache/(key+".mp3")
-            p=subprocess.run(["ffmpeg","-nostdin","-hide_banner","-loglevel","error","-y",
+            p=subprocess.run([ffmpeg,"-nostdin","-hide_banner","-loglevel","error","-y",
                               "-i",str(tmp),"-codec:a","libmp3lame","-q:a","5",str(mp3)],capture_output=True)
             if p.returncode==0 and valid_audio(mp3):
                 output=mp3
         name=sha_file(output)+output.suffix.lower()
         self.store.mkdir(parents=True,exist_ok=True)
         target=self.store/name
-        if not target.exists():
+        if not target.exists() or sha_file(target) != target.stem:
             shutil.copyfile(output,target)
-        ref.write_text(json.dumps({"name":name,"voice":self.speaker_name,"version":self.version},
-                                  ensure_ascii=False),encoding="utf-8")
+        self.provenance[name] = {**metadata, "format": output.suffix[1:]}
+        ref.write_text(json.dumps({"name": name, "provenance": metadata,
+                                  "text": text, "reading": reading, "query_text": query_text},
+                                  ensure_ascii=False), encoding="utf-8")
         tmp.unlink(missing_ok=True)
         if output!=tmp:
             output.unlink(missing_ok=True)
@@ -139,9 +172,10 @@ def complete_media(units,original,store,tts):
     image_assets={}
     for u in original:
         if u.audio:
-            word_assets.setdefault(u.audio,set()).add((u.word,u.reading))
+            cue = (u.answer, "") if u.kind == "transformation" else (u.word, u.reading)
+            word_assets.setdefault(cue, set()).add(u.audio)
         if u.example_audio:
-            example_assets.setdefault(u.example_audio,set()).add(u.example)
+            example_assets.setdefault(u.example, set()).add(u.example_audio)
         if u.image:
             image_assets.setdefault(u.image,set()).add((u.word,u.reading,u.example))
     checked={}
@@ -156,22 +190,26 @@ def complete_media(units,original,store,tts):
             except (OSError,ValueError):
                 checked[key]=False
         return checked[key]
+
+    def choose_audio(current, candidates):
+        if current in candidates and good(current):
+            return current
+        if len(candidates) == 1:
+            name, = candidates
+            if good(name):
+                return name
+        return ""
+
     for idx,u in enumerate(units,1):
-        if u.kind in {"vocabulary","expression"}:
-            if not good(u.audio) or (u.word,u.reading) not in word_assets.get(u.audio,set()):
-                u.audio=tts.synth(u.word,u.reading)
-                u.sources.append("VOICEVOX:"+tts.speaker_name)
-        elif u.kind=="interpretation":
-            if not good(u.audio) or (u.word,u.reading) not in word_assets.get(u.audio,set()):
-                u.audio=tts.synth(u.word)
-                u.sources.append("VOICEVOX:"+tts.speaker_name)
-        else:
-            # The answer audio is never put on the front of a transformation.
-            u.audio=tts.synth(u.answer)
-            u.sources.append("VOICEVOX:"+tts.speaker_name)
-        if not good(u.example_audio) or u.example not in example_assets.get(u.example_audio,set()):
-            u.example_audio=tts.synth(u.example)
-            u.sources.append("VOICEVOX:"+tts.speaker_name)
+        cue = (u.answer, "") if u.kind == "transformation" else (u.word, u.reading)
+        u.audio = choose_audio(u.audio, word_assets.get(cue, ()))
+        if not u.audio:
+            u.audio = tts.synth(cue[0], cue[1] if u.kind in {"vocabulary", "expression"} else "")
+            u.sources.append(VOICEVOX_CREDIT)
+        u.example_audio = choose_audio(u.example_audio, example_assets.get(u.example, ()))
+        if not u.example_audio:
+            u.example_audio = tts.synth(u.example)
+            u.sources.append(VOICEVOX_CREDIT)
         if u.image and (not good(u.image,image=True) or (u.word,u.reading,u.example) not in image_assets.get(u.image,set())):
             u.image=""
         if idx%100==0:

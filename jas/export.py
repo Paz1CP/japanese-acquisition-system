@@ -131,7 +131,7 @@ def verify_collection(db,expected,root):
     finally:
         col.close()
 
-def build(root,cfg,work,units):
+def build(root,cfg,work,units,*,tts_provenance=None):
     from anki.collection import Collection,DeckIdLimit,ExportAnkiPackageOptions
     from anki._backend import RustBackend
     from anki.import_export_pb2 import ImportAnkiPackageRequest,ImportAnkiPackageOptions
@@ -147,6 +147,11 @@ def build(root,cfg,work,units):
         col=Collection(str(db))
         closed=False
         try:
+            if tts_provenance:
+                credits = sorted({entry["voice"]["credit"] for entry in tts_provenance.values()})
+                deck = col.decks.get(col.decks.id(root_deck))
+                deck["desc"] = "<br>".join(filter(None, [deck["desc"], *credits]))
+                col.decks.update_dict(deck)
             media=Path(col.media.dir())
             media.mkdir(exist_ok=True)
             for name in sorted({a for u in units for a in (u.audio,u.example_audio,u.image) if a}):
@@ -198,6 +203,7 @@ def build(root,cfg,work,units):
         report.update({"levels":dict(Counter(str(u.level) for u in units)),
             "kinds":dict(Counter(u.kind for u in units)),"apkg_sha256":sha_file(apkg),
             "colpkg_sha256":sha_file(colpkg),"images":sum(bool(u.image) for u in units)})
+        report["tts_provenance"] = tts_provenance or {}
         dist=root/"dist"
         dist.mkdir(exist_ok=True)
         for p in (apkg,colpkg):
