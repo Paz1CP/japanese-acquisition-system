@@ -23,7 +23,7 @@ def main():
         return 0
     units=reviewed(root,cfg)
     if units is None:
-        print("Review is waiting for Sensei approval. Push review JSONL + manifest; do not push .work, media or credentials.",flush=True)
+        print("Semantic curation is incomplete. Export is blocked until all candidate decisions are approved.",flush=True)
         return 0
     base=work/"curriculum.sqlite"
     if not base.is_file():
@@ -35,6 +35,12 @@ def main():
         raise ValueError("Local extraction cache does not match the review snapshot.")
     from .curation import curate_release
     units,curation_report=curate_release(root,work,units,cfg)
+    approval=json.loads((root/"review/approval.json").read_text(encoding="utf-8"))
+    if approval.get("mode")=="curated_release_v1":
+        from .coverage import load_decisions, verify_decisions
+        decisions=load_decisions(root/"review",original)
+        coverage=verify_decisions(original,units,decisions)
+        print("Complete candidate coverage:",json.dumps(coverage,ensure_ascii=False),flush=True)
     ordered=validate_units(units)
     if curation_report:
         db_store(work/"curation-decisions.sqlite",units)

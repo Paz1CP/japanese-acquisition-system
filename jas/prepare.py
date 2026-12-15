@@ -201,8 +201,10 @@ def reviewed(root,cfg):
     if not approval.exists():
         return None
     data=json.loads(approval.read_text(encoding="utf-8"))
-    if data.get("candidate_digest")!=manifest["candidate_digest"] or data.get("approved") is not True:
+    if data.get("candidate_digest")!=manifest["candidate_digest"]:
         raise ValueError("Approval does not match the review snapshot")
+    if data.get("approved") is not True:
+        return None
     units=[Unit.model_validate(row) for path in sorted(review.glob("units-*.jsonl")) for row in read_jsonl(path)]
     if not set(manifest["candidate_ids"]).issubset({u.id for u in units}):
         raise ValueError("Candidate removed without explicit drop/defer status")
@@ -216,6 +218,10 @@ def reviewed(root,cfg):
     if data.get("reviewed_files")!=hashes:
         raise ValueError("Review shard contents do not match approved Git blob hashes.")
     if data.get("mode")=="curated_release_v1":
+        from .coverage import load_decisions
+        if "candidate-decisions.jsonl" not in data.get("curated_files", {}):
+            raise ValueError("Full candidate decisions are not included in approval hashes")
+        load_decisions(review, units)
         from .curation import git_blob_sha
         for name, expected in data["curated_files"].items():
             if Path(name).name!=name or git_blob_sha(review/name)!=expected:

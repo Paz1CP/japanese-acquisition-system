@@ -143,10 +143,11 @@
     "curated-grammar.jsonl": "74a745139aa68584aeedffe25626b3e46cdad69a",
     "curated-expressions.jsonl": "9b9548231918338cb8c15282d5d195433d353888"
   },
-  "scope": "Full curriculum review reopened; selected-release approval revoked. Further semantic decisions and coverage verification required.",
+  "scope": "Full semantic curation remains in progress. Export requires explicit, complete candidate decisions and validation against the selected units.",
   "authored": {
     "vocabulary": 1556,
     "grammar": 230,
     "expressions": 104
-  }
+  },
+  "coverage_gate": "complete_candidate_decisions_v1"
 }
