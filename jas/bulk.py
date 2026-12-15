@@ -112,9 +112,12 @@ class Lexicon:
         # Spanish is additional positive evidence, never a guessed array index.
         if len(matches)>1 and u.es:
             matches=[s for s in matches if fits_gloss(u.es,s["es"])]
-        if not matches and u.es:
-            matches=[s for s in ss if fits_gloss(u.es,s["es"]) and
-                     (not u.en or fits_gloss(u.en,s["en"]))]
+        # Only the authored bilingual content and explicitly Spanish source
+        # decks can supply independent Spanish evidence. Old dictionary-derived
+        # Spanish fields may have been selected from a separate sense array.
+        trusted_es=any(s.startswith("JAS:") or s.startswith("Kaishi ESP") for s in u.sources)
+        if not matches and u.es and (not u.en or trusted_es):
+            matches=[s for s in ss if fits_gloss(u.es,s["es"])] if trusted_es else []
         return matches[0] if len(matches)==1 else None
 
 def snapshot(root):
@@ -281,6 +284,17 @@ def compatible(src,dst,lex):
     return bool(key(src)==key(dst) and src.en and dst.en and src.example and
                 src.example==dst.example and dst.es)
 
+def anchor_sense(u,lex):
+    m=lex.match(u)
+    if m:
+        return m
+    ss=lex.senses(u)
+    # A previously authored, complete learning cue for a genuinely monosemous
+    # word need not repeat the dictionary's gloss verbatim to represent it.
+    if len(ss)==1 and u.en and u.es and any(s.startswith("JAS:") for s in u.sources):
+        return ss[0]
+    return None
+
 def candidates_for(src, targets, lex):
     if src.kind not in LEX:
         return [t for t in targets if t.id==src.id], "Original grammar objective preserved"
@@ -298,7 +312,7 @@ def candidates_for(src, targets, lex):
     matches=[]
     for s in senses:
         found=[t for t in targets if t.kind==src.kind and kana(t.reading)==kana(src.reading)
-               and (m:=lex.match(t)) and m["id"]==s["id"]]
+               and (m:=anchor_sense(t,lex)) and m["id"]==s["id"]]
         if len(found)!=1:
             return [],""
         matches+=found
@@ -432,7 +446,7 @@ def consolidate(original, anchors, lex, prior, kaishi, examples, contains):
         # Propose one unit per unrepresented, positively identified sense.
         # A missing translation/example generates a compact enrichment task,
         # not a new task for every spelling or source record.
-        represented={(m["id"],kana(t.reading)) for t in kept if t.kind in LEX and (m:=lex.match(t))}
+        represented={(m["id"],kana(t.reading)) for t in kept if t.kind in LEX and (m:=anchor_sense(t,lex))}
         for src in sorted(raw,key=source_score):
             if src.id in prior or src.kind!="vocabulary":
                 continue
@@ -583,6 +597,10 @@ def prepare_bulk(root,work,cfg):
     selected,auto,groups,tasks=consolidate(working,anchors,lex,prior,kaishi,examples,target_tokenizer())
     # Re-verify against the immutable source snapshot as well.
     verify_decisions(original,list(selected.values()),auto)
+    original_by_id={u.id:u for u in original}
+    for uid,d in auto.items():
+        if uid not in prior and not original_by_id[uid].reading and original_by_id[uid].kind in LEX:
+            d["reason"]+="; missing reading recovered from a unique JMdict reading."
     covered=set(auto)|{uid for g in groups for uid in g["pending_ids"]}
     if covered!={u.id for u in original}:
         raise ValueError("A source candidate was lost during bulk preparation")
