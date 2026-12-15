@@ -1283,3 +1283,92 @@
 {"level":2,"word":"仮に","reading":"かりに","es":"Hipotéticamente; suponiendo que","en":"supposing that, even if","pos":"Adverbio","example":"仮にそれが事実だとしても、もう遅いよ。","example_es":"Aunque eso fuera verdad, ya es tarde.","context":""}
 {"level":2,"word":"羨ましい","reading":"うらやましい","es":"Envidiable; tener envidia","en":"envious","pos":"Adjetivo い","example":"私は彼女が羨ましいよ","example_es":"La envidio.","context":""}
 {"level":2,"word":"年","reading":"とし","es":"Año","en":"year","pos":"Sustantivo","example":"新しい年が始まりました。","example_es":"Comenzó un nuevo año.","context":""}
+{"level":2,"word":"転がる","reading":"ころがる","es":"Rodar; dar vueltas","en":"roll over, tumble","pos":"Verbo godan intransitivo","example":"猫は砂の上で転がったんだ。","example_es":"El gato rodó sobre la arena.","context":""}
+{"level":2,"word":"携帯","reading":"けいたい","es":"Teléfono móvil; celular","en":"cell phone","pos":"Sustantivo","example":"携帯を家に忘れた","example_es":"Olvidé el celular en casa.","context":""}
+{"level":2,"word":"五","reading":"ご","es":"Cinco","en":"five","pos":"Numeral","example":"五人で旅行に行きました。","example_es":"Nos fuimos de viaje cinco personas.","context":""}
+{"level":2,"word":"詰まる","reading":"つまる","es":"Atascarse; obstruirse","en":"to be packed (with)","pos":"Verbo godan intransitivo","example":"トイレが詰まってしまった","example_es":"Se atascó el inodoro.","context":""}
+{"level":2,"word":"船","reading":"ふね","es":"Barco","en":"ship, boat","pos":"Sustantivo","example":"私たちは船に乗った。","example_es":"Subimos al barco.","context":""}
+{"level":2,"word":"彼氏","reading":"かれし","es":"Novio","en":"boyfriend","pos":"Sustantivo","example":"明日、彼氏とデートする","example_es":"Mañana tengo una cita con mi novio.","context":""}
+{"level":2,"word":"察する","reading":"さっする","es":"Percibir; intuir","en":"sense, guess","pos":"Verbo con する","example":"彼は危険を察して逃げた。","example_es":"Él percibió el peligro y huyó.","context":""}
+{"level":2,"word":"お菓子","reading":"おかし","es":"Dulces; golosinas","en":"sweets, snacks","pos":"Sustantivo","example":"みんなにお菓子をあげましょう。","example_es":"Demos dulces a todos.","context":""}
+{"level":2,"word":"戦争","reading":"せんそう","es":"Guerra","en":"war, battle","pos":"Sustantivo","example":"2003年にイラクで戦争があった。","example_es":"En 2003 hubo una guerra en Irak.","context":""}
+{"level":2,"word":"固まる","reading":"かたまる","es":"Solidificarse; cuajar","en":"harden, solidify","pos":"Verbo godan intransitivo","example":"もうプリンは固まったかな。","example_es":"Me pregunto si ya habrá cuajado el flan.","context":""}
+{"level":2,"word":"袋","reading":"ふくろ","es":"Bolsa","en":"bag, sack","pos":"Sustantivo","example":"袋はいりません。","example_es":"No necesito bolsa.","context":""}
+{"level":2,"word":"運動","reading":"うんどう","es":"Ejercicio físico; hacer ejercicio","en":"exercise (physical)","pos":"Sustantivo; verbo con する","example":"彼はもっと運動した方がいい","example_es":"Sería mejor que él hiciera más ejercicio.","context":""}
+{"level":2,"word":"風呂","reading":"ふろ","es":"Baño; bañera","en":"bath","pos":"Sustantivo","example":"毎日夜の６時にお風呂に入る","example_es":"Me baño todos los días a las seis de la tarde.","context":""}
+{"level":2,"word":"組織","reading":"そしき","es":"Organización; estructura","en":"organization, structure","pos":"Sustantivo","example":"彼はある組織のリーダーだ。","example_es":"Él dirige una organización.","context":""}
+{"level":2,"word":"宣言","reading":"せんげん","es":"Declaración; declarar","en":"declaration","pos":"Sustantivo; verbo con する","example":"政府は停戦を宣言しました。","example_es":"El gobierno declaró un alto el fuego.","context":""}
+{"level":2,"word":"真似","reading":"まね","es":"Imitación; imitar","en":"imitation, mimicry","pos":"Sustantivo; verbo con する","example":"娘はよく私の真似をします。","example_es":"Mi hija suele imitarme.","context":""}
+{"level":2,"word":"最強","reading":"さいきょう","es":"El más fuerte","en":"strongest","pos":"Sustantivo","example":"彼は最強チームの一員です。","example_es":"Él es miembro del equipo más fuerte.","context":""}
+{"level":2,"word":"発する","reading":"はっする","es":"Emitir; pronunciar","en":"emit, radiate","pos":"Verbo con する","example":"彼は一言も発することはなかった。","example_es":"Él no pronunció ni una palabra.","context":""}
+{"level":2,"word":"お兄さん","reading":"おにいさん","es":"Hermano mayor (respetuoso o familiar)","en":"older brother","pos":"Sustantivo","example":"あなたのお兄さんは何歳？","example_es":"¿Cuántos años tiene tu hermano mayor?","context":""}
+{"level":2,"word":"様々","reading":"さまざま","es":"Diverso; de distintos tipos","en":"various, diverse","pos":"Adjetivo な; sustantivo","example":"その都市には様々な人種が集まっているわ。","example_es":"En esa ciudad se reúnen personas de distintos orígenes étnicos.","context":""}
+{"level":2,"word":"始め","reading":"はじめ","es":"Comienzo; principio","en":"beginning, origin","pos":"Sustantivo","example":"私たちの旅は始めはよかったんだ。","example_es":"Al principio nuestro viaje fue bien.","context":""}
+{"level":2,"word":"膝","reading":"ひざ","es":"Rodilla","en":"knee","pos":"Sustantivo","example":"スキーで膝を怪我しました。","example_es":"Me lesioné la rodilla esquiando.","context":""}
+{"level":2,"word":"ぼんやり","reading":"ぼんやり","es":"Distraídamente; sin fijar la atención","en":"vaguely, absent-mindedly","pos":"Adverbio","example":"彼は遠くをぼんやり見ていたの。","example_es":"Él miraba distraídamente a lo lejos.","context":""}
+{"level":2,"word":"幼い","reading":"おさない","es":"De corta edad; infantil","en":"young, childish","pos":"Adjetivo い","example":"彼女には幼い息子がいます。","example_es":"Ella tiene un hijo pequeño.","context":""}
+{"level":2,"word":"時計","reading":"とけい","es":"Reloj","en":"clock, watch","pos":"Sustantivo","example":"新しい時計を買った","example_es":"Compré un reloj nuevo.","context":""}
+{"level":2,"word":"連れて行く","reading":"つれていく","es":"Llevar a alguien consigo","en":"take (a person) along","pos":"Verbo godan","example":"私も連れて行ってください。","example_es":"Lléveme también, por favor.","context":""}
+{"level":2,"word":"漂う","reading":"ただよう","es":"Flotar a la deriva","en":"drift, float","pos":"Verbo godan intransitivo","example":"小船が湖を漂っています。","example_es":"Una barquita flota a la deriva en el lago.","context":""}
+{"level":2,"word":"王","reading":"おう","es":"Rey","en":"king","pos":"Sustantivo","example":"王の墓を見学したよ。","example_es":"Visité la tumba del rey.","context":""}
+{"level":2,"word":"村","reading":"むら","es":"Pueblo; aldea","en":"village","pos":"Sustantivo","example":"私は隣の村から来ました。","example_es":"Vengo del pueblo vecino.","context":""}
+{"level":2,"word":"覆う","reading":"おおう","es":"Cubrir","en":"cover, hide","pos":"Verbo godan transitivo","example":"雲が空を覆っているね。","example_es":"Las nubes cubren el cielo.","context":""}
+{"level":2,"word":"振り向く","reading":"ふりむく","es":"Darse la vuelta; volver la cabeza","en":"turn around, look back","pos":"Verbo godan intransitivo","example":"彼女は振り向いて俺に微笑んだんだ。","example_es":"Ella se volvió y me sonrió.","context":""}
+{"level":2,"word":"揃う","reading":"そろう","es":"Estar todos reunidos; estar completo","en":"be (all) together","pos":"Verbo godan intransitivo","example":"朝は家族全員が揃って食事します。","example_es":"Por la mañana toda la familia come reunida.","context":""}
+{"level":2,"word":"庭","reading":"にわ","es":"Jardín; patio","en":"garden, yard","pos":"Sustantivo","example":"庭に犬がいます。","example_es":"Hay un perro en el jardín.","context":""}
+{"level":2,"word":"現状","reading":"げんじょう","es":"Situación actual","en":"present condition","pos":"Sustantivo","example":"問題を解決できないのが現状です。","example_es":"La situación actual es que no podemos resolver el problema.","context":""}
+{"level":2,"word":"技","reading":"わざ","es":"Técnica; habilidad","en":"skill","pos":"Sustantivo","example":"彼の柔道の技は日本一です。","example_es":"Su técnica de judo es la mejor de Japón.","context":""}
+{"level":2,"word":"怪我","reading":"けが","es":"Lesión; herirse","en":"injury","pos":"Sustantivo; verbo con する","example":"彼女は腕を怪我した。","example_es":"Ella se lesionó el brazo.","context":""}
+{"level":2,"word":"契約","reading":"けいやく","es":"Contrato; contratar","en":"contract, agreement","pos":"Sustantivo; verbo con する","example":"その選手は新しいチームと契約した。","example_es":"Ese jugador firmó un contrato con un equipo nuevo.","context":""}
+{"level":2,"word":"悲鳴","reading":"ひめい","es":"Grito de dolor o terror","en":"shriek, scream","pos":"Sustantivo","example":"外から悲鳴が聞こえたな。","example_es":"Se oyó un grito desde fuera.","context":""}
+{"level":2,"word":"沈黙","reading":"ちんもく","es":"Silencio; guardar silencio","en":"reticence, silence","pos":"Sustantivo; verbo con する","example":"彼はしばらく沈黙していた。","example_es":"Él guardó silencio un rato.","context":""}
+{"level":2,"word":"城","reading":"しろ","es":"Castillo","en":"castle","pos":"Sustantivo","example":"この城は４５０年前に建てられました。","example_es":"Este castillo se construyó hace cuatrocientos cincuenta años.","context":""}
+{"level":2,"word":"めっちゃ","reading":"めっちゃ","es":"Muy; muchísimo (coloquial)","en":"excessive, extreme","pos":"Adverbio","example":"彼はめっちゃかっこいい","example_es":"Él es muy genial.","context":""}
+{"level":2,"word":"速度","reading":"そくど","es":"Velocidad","en":"velocity, speed","pos":"Sustantivo","example":"新幹線の速度はどれくらいですか。","example_es":"¿A qué velocidad va el tren bala?","context":""}
+{"level":2,"word":"新鮮","reading":"しんせん","es":"Fresco","en":"fresh","pos":"Adjetivo な; sustantivo","example":"店で新鮮な魚を買った","example_es":"Compré pescado fresco en la tienda.","context":""}
+{"level":2,"word":"尋ねる","reading":"たずねる","es":"Preguntar; consultar","en":"inquire, search for","pos":"Verbo ichidan transitivo","example":"彼女は道を尋ねた。","example_es":"Ella preguntó por el camino.","context":""}
+{"level":2,"word":"季節","reading":"きせつ","es":"Estación del año","en":"season","pos":"Sustantivo","example":"私の好きな季節は冬だ","example_es":"Mi estación favorita es el invierno.","context":""}
+{"level":2,"word":"隙間","reading":"すきま","es":"Rendija; hueco","en":"crack, gap","pos":"Sustantivo","example":"猫がドアの隙間から入って来た。","example_es":"El gato entró por una rendija de la puerta.","context":""}
+{"level":2,"word":"氷","reading":"こおり","es":"Hielo","en":"ice","pos":"Sustantivo","example":"グラスに氷を入れてください。","example_es":"Ponga hielo en el vaso, por favor.","context":""}
+{"level":2,"word":"世話","reading":"せわ","es":"Cuidado; cuidar a alguien","en":"care (for)","pos":"Sustantivo; verbo con する","example":"両親が旅行に行っている間、猫の世話をした","example_es":"Cuidé al gato mientras mis padres estaban de viaje.","context":""}
+{"level":2,"word":"いい加減","reading":"いいかげん","es":"Irresponsable; suficiente ya (según contexto)","en":"irresponsible, careless","pos":"Adjetivo な; sustantivo","example":"いい加減にしないと本当に怒るよ","example_es":"Si no paras ya, me voy a enfadar de verdad.","context":"いい加減にしないと"}
+{"level":2,"word":"戸惑う","reading":"とまどう","es":"Desconcertarse; quedar perplejo","en":"be perplexed, be bewildered","pos":"Verbo godan intransitivo","example":"彼女は突然のプロポーズに戸惑った。","example_es":"La repentina propuesta de matrimonio la desconcertó.","context":""}
+{"level":2,"word":"門","reading":"もん","es":"Portón; puerta de acceso","en":"gate, entrance","pos":"Sustantivo","example":"8時に学校の門が開きます。","example_es":"El portón de la escuela abre a las ocho.","context":""}
+{"level":2,"word":"野菜","reading":"やさい","es":"Verdura; hortaliza","en":"vegetable","pos":"Sustantivo","example":"畑で新鮮な野菜をとった","example_es":"Recogí verduras frescas en el campo.","context":""}
+{"level":2,"word":"飲み込む","reading":"のみこむ","es":"Tragar","en":"swallow, grasp","pos":"Verbo godan transitivo","example":"彼は薬を一気に飲み込んだ。","example_es":"Él se tragó el medicamento de una sola vez.","context":""}
+{"level":2,"word":"遅刻","reading":"ちこく","es":"Llegada tardía; llegar tarde","en":"late","pos":"Sustantivo; verbo con する","example":"私は昨日学校に遅刻した","example_es":"Ayer llegué tarde a la escuela.","context":""}
+{"level":2,"word":"染まる","reading":"そまる","es":"Teñirse","en":"be dyed, be tainted","pos":"Verbo godan intransitivo","example":"麻はきれいに染まります。","example_es":"El cáñamo se tiñe bien.","context":""}
+{"level":2,"word":"電気","reading":"でんき","es":"Electricidad; luz eléctrica","en":"electricity","pos":"Sustantivo","example":"部屋の電気をつけた","example_es":"Encendí la luz de la habitación.","context":""}
+{"level":2,"word":"生む","reading":"うむ","es":"Dar a luz; producir","en":"have children","pos":"Verbo godan transitivo","example":"うちのネコが子猫を生みました。","example_es":"Nuestra gata tuvo gatitos.","context":""}
+{"level":2,"word":"部下","reading":"ぶか","es":"Subordinado","en":"subordinate","pos":"Sustantivo","example":"彼は優秀な部下をもっているわね。","example_es":"Él tiene subordinados muy competentes, ¿verdad?","context":""}
+{"level":2,"word":"地下","reading":"ちか","es":"Subsuelo; sótano","en":"underground","pos":"Sustantivo","example":"スタジオは地下にあります。","example_es":"El estudio está en el sótano.","context":""}
+{"level":2,"word":"死体","reading":"したい","es":"Cadáver","en":"corpse, body","pos":"Sustantivo","example":"公園で死体が見つかったの。","example_es":"Se encontró un cadáver en el parque.","context":""}
+{"level":2,"word":"間","reading":"ま","es":"Pausa; intervalo","en":"interval, duration of time","pos":"Sustantivo","example":"彼は少し間を置いてから返事した。","example_es":"Él respondió tras una breve pausa.","context":"間を置く"}
+{"level":2,"word":"漏らす","reading":"もらす","es":"Filtrar; revelar un secreto","en":"give away, let leak","pos":"Verbo godan transitivo","example":"秘密を漏らしたのは彼です。","example_es":"Él fue quien reveló el secreto.","context":""}
+{"level":2,"word":"教師","reading":"きょうし","es":"Docente; profesor (profesión)","en":"teacher (formal)","pos":"Sustantivo","example":"僕は教師になりたい","example_es":"Quiero ser profesor.","context":""}
+{"level":2,"word":"溢れる","reading":"あふれる","es":"Desbordarse","en":"overflow, flood","pos":"Verbo ichidan intransitivo","example":"バスタブからお湯が溢れました。","example_es":"El agua caliente se desbordó de la bañera.","context":""}
+{"level":2,"word":"無言","reading":"むごん","es":"Sin decir palabra; silencio","en":"silence, muteness","pos":"Sustantivo","example":"彼は一日中無言だったな。","example_es":"Él no dijo una palabra en todo el día.","context":""}
+{"level":2,"word":"獣","reading":"けもの","es":"Bestia; animal salvaje","en":"beast, brute","pos":"Sustantivo","example":"彼は獣のような目をしていたな。","example_es":"Tenía ojos de bestia.","context":""}
+{"level":2,"word":"片手","reading":"かたて","es":"Una mano","en":"one hand","pos":"Sustantivo","example":"片手運転は危ないよ。","example_es":"Conducir con una sola mano es peligroso.","context":""}
+{"level":2,"word":"肉体","reading":"にくたい","es":"Cuerpo físico","en":"body, flesh","pos":"Sustantivo","example":"肉体はいつか滅びます。","example_es":"El cuerpo físico perecerá algún día.","context":""}
+{"level":2,"word":"小学生","reading":"しょうがくせい","es":"Alumno de primaria","en":"elementary school student","pos":"Sustantivo","example":"小学生の頃、よくこの公園で遊んでいた","example_es":"Cuando estaba en primaria, jugaba a menudo en este parque.","context":""}
+{"level":2,"word":"長","reading":"ちょう","es":"Jefe; líder","en":"chief, head","pos":"Sustantivo","example":"あの大きな猿は群れの長だ。","example_es":"Ese mono grande es el líder del grupo.","context":""}
+{"level":2,"word":"地上","reading":"ちじょう","es":"Superficie terrestre; por encima del suelo","en":"above ground","pos":"Sustantivo","example":"この電車は地上を走ります。","example_es":"Este tren circula por la superficie.","context":""}
+{"level":2,"word":"叱る","reading":"しかる","es":"Regañar","en":"to scold","pos":"Verbo godan transitivo","example":"子供の頃は親に叱られてばかりいた","example_es":"De niño mis padres me regañaban constantemente.","context":""}
+{"level":2,"word":"成績","reading":"せいせき","es":"Calificaciones; rendimiento","en":"grades (school)","pos":"Sustantivo","example":"学校の成績が上がった","example_es":"Mejoraron mis calificaciones escolares.","context":""}
+{"level":2,"word":"訓練","reading":"くんれん","es":"Entrenamiento; simulacro","en":"training, drill","pos":"Sustantivo; verbo con する","example":"学校で避難訓練がありました。","example_es":"En la escuela hubo un simulacro de evacuación.","context":""}
+{"level":2,"word":"豊か","reading":"ゆたか","es":"Abundante; rico","en":"abundant","pos":"Adjetivo な; sustantivo","example":"この町は自然が豊かだ","example_es":"Este pueblo es rico en naturaleza.","context":""}
+{"level":2,"word":"商品","reading":"しょうひん","es":"Producto comercial; mercancía","en":"product (business), merchandise","pos":"Sustantivo","example":"この商品は人気なのでなかなか買えない","example_es":"Como este producto es popular, cuesta conseguirlo.","context":""}
+{"level":2,"word":"中学","reading":"ちゅうがく","es":"Secundaria básica","en":"middle school","pos":"Sustantivo","example":"息子は中学に通っている","example_es":"Mi hijo va a secundaria básica.","context":""}
+{"level":2,"word":"大会","reading":"たいかい","es":"Torneo; gran evento","en":"tournament","pos":"Sustantivo","example":"大会で負けてとても悔しい","example_es":"Me frustra mucho haber perdido en el torneo.","context":""}
+{"level":2,"word":"繋ぐ","reading":"つなぐ","es":"Unir; conectar","en":"to connect","pos":"Verbo godan transitivo","example":"彼女と手を繋いで歩く","example_es":"Camino de la mano de ella.","context":""}
+{"level":2,"word":"来年","reading":"らいねん","es":"Año próximo","en":"next year","pos":"Sustantivo","example":"来年一緒に旅行しましょう。","example_es":"Viajemos juntos el próximo año.","context":""}
+{"level":2,"word":"貼る","reading":"はる","es":"Pegar; adherir","en":"to stick, to paste, to affix","pos":"Verbo godan transitivo","example":"壁にポスターを貼った","example_es":"Pegué el cartel en la pared.","context":""}
+{"level":2,"word":"毎年","reading":"まいとし","es":"Todos los años","en":"every year","pos":"Sustantivo","example":"毎年、クリスマスに国へ帰ります。","example_es":"Regreso a mi país cada Navidad.","context":""}
+{"level":2,"word":"健康","reading":"けんこう","es":"Salud; saludable","en":"health","pos":"Adjetivo な; sustantivo","example":"健康のためにたばこをやめた","example_es":"Dejé de fumar por mi salud.","context":""}
+{"level":2,"word":"衣装","reading":"いしょう","es":"Vestuario; atuendo","en":"clothing","pos":"Sustantivo","example":"彼女の花嫁衣装は素敵","example_es":"Su vestido de novia es precioso.","context":""}
+{"level":2,"word":"足音","reading":"あしおと","es":"Ruido de pasos","en":"sound of footsteps","pos":"Sustantivo","example":"廊下から大きな足音が聞こえた。","example_es":"Se oyeron pasos fuertes desde el pasillo.","context":""}
+{"level":2,"word":"撫でる","reading":"なでる","es":"Acariciar","en":"pat, stroke","pos":"Verbo ichidan transitivo","example":"猫の頭を撫でてあげた。","example_es":"Acaricié la cabeza del gato.","context":""}
+{"level":2,"word":"布","reading":"ぬの","es":"Tela","en":"cloth","pos":"Sustantivo","example":"この布はカーテンに使えます。","example_es":"Esta tela se puede usar para cortinas.","context":""}
+{"level":2,"word":"戦闘","reading":"せんとう","es":"Combate","en":"battle, fight","pos":"Sustantivo; verbo con する","example":"戦闘で多くの市民が傷付きました。","example_es":"Muchos civiles resultaron heridos en los combates.","context":""}
+{"level":2,"word":"秋","reading":"あき","es":"Otoño","en":"fall","pos":"Sustantivo","example":"彼女は秋に結婚します。","example_es":"Ella se casa en otoño.","context":""}
