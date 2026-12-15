@@ -6,6 +6,7 @@ import tomllib
 from pathlib import Path
 
 from .coverage import materialize_release
+from .bulk import prepare_bulk, snapshot
 from .model import Unit,validate_units,digest
 from .prepare import prepare,reviewed,db_store
 from .media import Voicevox,complete_media
@@ -20,19 +21,26 @@ def main():
     manifest=root/"review/manifest.json"
     if not manifest.exists():
         prepare(root,cfg,work)
-        print("Review snapshot is in review/. No changes to your Anki.",flush=True)
+    approval_path=root/"review/approval.json"
+    approval=json.loads(approval_path.read_text(encoding="utf-8")) if approval_path.exists() else {}
+    if approval.get("approved") is not True:
+        prepare_bulk(root,work,cfg)
         return 0
     if reviewed(root,cfg) is None:
-        print("Semantic curation is incomplete. Export is blocked until all candidate decisions are approved.",flush=True)
-        return 0
+        raise ValueError("Final semantic approval is missing")
+    original,_=snapshot(root)
+    # Source text comes from the immutable Git snapshot; existing local media
+    # is validated by content hash during final synthesis/export.
     base=work/"curriculum.sqlite"
-    if not base.is_file():
-        raise RuntimeError("Missing local extraction cache .work/curriculum.sqlite. Keep the initial workspace.")
-    with sqlite3.connect(base) as conn:
-        original=[Unit.model_validate_json(r[0]) for r in conn.execute("SELECT payload FROM units ORDER BY rowid")]
-    snapshot=json.loads(manifest.read_text(encoding="utf-8"))
-    if digest([u.model_dump() for u in original])!=snapshot["candidate_digest"]:
-        raise ValueError("Local extraction cache does not match the review snapshot.")
+    if base.is_file():
+        with sqlite3.connect(base) as conn:
+            cached=[Unit.model_validate_json(r[0]) for r in conn.execute("SELECT payload FROM units ORDER BY rowid")]
+        if digest([u.model_dump() for u in cached])!=digest([u.model_dump() for u in original]):
+            raise ValueError("Local extraction cache does not match the review snapshot.")
+    else:
+        from .sources import input_packages, extract_collection
+        for package in input_packages(root):
+            extract_collection(package,work,cfg["project"]["source_decks"],work/"media")
     approval=json.loads((root/"review/approval.json").read_text(encoding="utf-8"))
     units,coverage=materialize_release(root/"review",original,approval["authored_unit_ids"])
     print("Complete candidate coverage:",json.dumps(coverage,ensure_ascii=False),flush=True)

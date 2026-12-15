@@ -26,7 +26,16 @@ if (-not (Test-Path $stamp) -or (Get-Content $stamp -Raw).Trim() -ne $hash) {
     if ($LASTEXITCODE -ne 0) { throw 'Error al instalar dependencias.' }
     Set-Content $stamp $hash
 }
-& $python -m unittest discover -s tests -v
+$approved = $false
+if (Test-Path 'review\approval.json') {
+    $approved = (Get-Content 'review\approval.json' -Raw | ConvertFrom-Json).approved -eq $true
+}
+if ($approved) {
+    & $python -m unittest discover -s tests -v
+} else {
+    # Text-only preparation; no repeated Anki round-trip or audio generation.
+    & $python -m unittest discover -s tests -p 'test_bulk.py' -v
+}
 if ($LASTEXITCODE -ne 0) { throw 'Pruebas fallidas.' }
 & $python -m jas
 if ($LASTEXITCODE -ne 0) { throw "Build detenido (codigo $LASTEXITCODE)." }

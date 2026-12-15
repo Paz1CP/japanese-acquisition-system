@@ -195,8 +195,6 @@ def prepare(root,cfg,work):
 def reviewed(root,cfg):
     review=root/"review"
     manifest=json.loads((review/"manifest.json").read_text(encoding="utf-8"))
-    if manifest["config"]!=digest(cfg):
-        raise ValueError("Configuration changed since extraction; preserve review and reprepare explicitly.")
     approval=review/"approval.json"
     if not approval.exists():
         return None
@@ -207,6 +205,10 @@ def reviewed(root,cfg):
         return None
     if data.get("mode") != "curated_release_v2":
         raise ValueError("Release approval must bind the explicit decisions and learning-unit dataset")
+    # The frozen source snapshot is independent from later study/voice settings.
+    # Bind the final configuration to the release approval when it is issued.
+    if data.get("release_config_digest") != digest(cfg):
+        raise ValueError("Release configuration is not bound to final approval")
     units=[Unit.model_validate(row) for path in sorted(review.glob("units-*.jsonl")) for row in read_jsonl(path)]
     if not set(manifest["candidate_ids"]).issubset({u.id for u in units}):
         raise ValueError("Candidate removed without explicit drop/defer status")
