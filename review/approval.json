@@ -139,13 +139,13 @@
     "units-0133.jsonl": "77b09dcaeddf2f693ad422e7b8218454e17f6ff6"
   },
   "curated_files": {
-    "curated-vocabulary.jsonl": "808daff34fa566539d33edac69cdb95c8d4edadc",
+    "curated-vocabulary.jsonl": "5b0c4b59a99006eee61e315b401d0583377f0746",
     "curated-grammar.jsonl": "6007ec02eb52e665208b02d0dbc55d1ed4216e5e",
     "curated-expressions.jsonl": "9b9548231918338cb8c15282d5d195433d353888"
   },
   "scope": "Full curriculum review reopened; selected-release approval revoked. Further semantic decisions and coverage verification required.",
   "authored": {
-    "vocabulary": 1146,
+    "vocabulary": 1285,
     "grammar": 134,
     "expressions": 104
   }
