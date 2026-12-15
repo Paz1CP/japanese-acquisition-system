@@ -24,7 +24,11 @@ def main():
     approval_path=root/"review/approval.json"
     approval=json.loads(approval_path.read_text(encoding="utf-8")) if approval_path.exists() else {}
     if approval.get("approved") is not True:
-        prepare_bulk(root,work,cfg)
+        if (root/"review/bulk/patches").is_dir():
+            from .semantic import apply_semantic_review
+            apply_semantic_review(root,work)
+        else:
+            prepare_bulk(root,work,cfg)
         return 0
     if reviewed(root,cfg) is None:
         raise ValueError("Final semantic approval is missing")

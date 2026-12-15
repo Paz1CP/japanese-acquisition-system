@@ -91,5 +91,22 @@ class BulkTests(unittest.TestCase):
         self.assertEqual(tasks[0]["category"],"translate")
         self.assertEqual(groups[0]["suggested_decisions"][0]["candidate_id"],"a")
 
+class SemanticPatchTests(unittest.TestCase):
+    def test_translation_preserves_audio(self):
+        from jas.semantic import apply_patch
+        u=Unit(id="a",word="学校",reading="がっこう",en="school",pos="Sustantivo",
+               example="学校に行く。",audio="a.mp3",example_audio="b.mp3")
+        v=apply_patch(u,{"id":"a","expect_word":"学校","expect_example":"学校に行く。",
+                         "set":{"es":"Escuela","example_es":"Voy a la escuela."}})
+        self.assertEqual((v.audio,v.example_audio,v.status),("a.mp3","b.mp3","accept"))
+
+    def test_changed_example_invalidates_media(self):
+        from jas.semantic import apply_patch
+        u=Unit(id="a",word="学校",reading="がっこう",en="school",es="Escuela",pos="Sustantivo",
+               example="学校に行く。",example_es="Voy a la escuela.",example_audio="b.mp3",image="c.webp")
+        v=apply_patch(u,{"id":"a","expect_word":"学校","expect_example":"学校に行く。",
+                         "set":{"example":"学校は近い。","example_es":"La escuela está cerca."}})
+        self.assertEqual((v.example_audio,v.image,v.status),("","","accept"))
+
 if __name__=="__main__":
     unittest.main()
