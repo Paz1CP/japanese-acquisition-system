@@ -29,7 +29,10 @@ def main():
     if not base.is_file():
         raise RuntimeError("Missing local extraction cache .work/curriculum.sqlite. Keep the initial workspace.")
     with sqlite3.connect(base) as conn:
-        original=[Unit.model_validate_json(r[0]) for r in conn.execute("SELECT payload FROM units")]
+        original=[Unit.model_validate_json(r[0]) for r in conn.execute("SELECT payload FROM units ORDER BY rowid")]
+    snapshot=json.loads(manifest.read_text(encoding="utf-8"))
+    if digest([u.model_dump() for u in original])!=snapshot["candidate_digest"]:
+        raise ValueError("Local extraction cache does not match the review snapshot.")
     ordered=validate_units(units)
     tts=Voicevox(cfg["voicevox"],work/"media",work/"tts")
     complete_media(ordered,original,work/"media",tts)

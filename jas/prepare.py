@@ -1,5 +1,6 @@
 from __future__ import annotations
 import json
+import hashlib
 import sqlite3
 from collections import defaultdict, Counter
 from pathlib import Path
@@ -151,6 +152,27 @@ def prepare(root,cfg,work):
         inputs["expressions"]=sha_file(expressions)
     if len({u.id for u in units})!=len(units):
         raise ValueError("Candidate identifiers collide")
+    # Flag competing cues (including expression vs lexical candidate) for one global review.
+    cues=defaultdict(list)
+    entry_forms=defaultdict(list)
+    for u in units:
+        if u.kind in {"vocabulary","expression"}:
+            cues[(u.word,u.reading)].append(u)
+        entries={x.get("entry") for x in u.candidates if x.get("entry")}
+        if len(entries)==1:
+            entry_forms[(next(iter(entries)),u.reading)].append(u)
+    for group in cues.values():
+        if len(group)>1:
+            for u in group:
+                u.issues.append("competing_recognition_cue")
+    for group in entry_forms.values():
+        if len({u.word for u in group})>1:
+            for u in group:
+                u.issues.append("orthographic_variant_review")
+    for u in units:
+        u.issues=sorted(set(u.issues+u.problems()))
+        if not u.issues:
+            u.status="accept"
     units.sort(key=lambda u:(u.level,u.order,u.rank,u.id))
     review=root/"review"
     review.mkdir(exist_ok=True)
@@ -182,7 +204,13 @@ def reviewed(root,cfg):
     units=[Unit.model_validate(row) for path in sorted(review.glob("units-*.jsonl")) for row in read_jsonl(path)]
     if not set(manifest["candidate_ids"]).issubset({u.id for u in units}):
         raise ValueError("Candidate removed without explicit drop/defer status")
-    expected=digest([u.model_dump() for u in units])
-    if data.get("reviewed_digest")!=expected:
-        raise ValueError("Review was modified after approval; regenerate approved digest.")
+    # A Git blob hash is computable without transferring all JSONL into the reviewer runtime.
+    # Normalize CRLF to Git LF so Windows checkouts verify the same reviewed contents.
+    files=sorted(review.glob("units-*.jsonl"))
+    hashes={}
+    for path in files:
+        raw=path.read_bytes().replace(b"\r\n",b"\n")
+        hashes[path.name]=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
+    if data.get("reviewed_files")!=hashes:
+        raise ValueError("Review shard contents do not match approved Git blob hashes.")
     return units

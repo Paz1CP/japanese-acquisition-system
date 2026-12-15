@@ -118,6 +118,8 @@ class Unit(BaseModel):
         out = ["missing:" + name for name in required if not getattr(self, name).strip()]
         if self.kind in {"vocabulary", "expression"} and self.reading and not is_reading(self.reading):
             out.append("invalid_reading")
+        if self.kind in {"vocabulary", "expression"} and self.reading and len(self.reading)>100:
+            out.append("reading_too_long")
         if not JP.search(self.word) or not JP.search(self.example):
             out.append("missing_japanese")
         if self.kind == "interpretation" and self.target and self.target not in self.word:
@@ -144,6 +146,7 @@ def validate_units(units: list[Unit]) -> list[Unit]:
         by_id[u.id] = u
     selected = {u.id: u for u in units if u.status == "accept"}
     seen = {}
+    cues = {}
     for u in selected.values():
         errors = u.problems()
         if errors or u.issues:
@@ -152,6 +155,11 @@ def validate_units(units: list[Unit]) -> list[Unit]:
         if key in seen:
             raise ValueError(f"Duplicate learning objective: {u.id}, {seen[key]}")
         seen[key] = u.id
+        if u.kind in {"vocabulary", "expression"}:
+            cue = (nfc(u.word), kana(u.reading), nfc(u.context))
+            if cue in cues:
+                raise ValueError(f"Indistinguishable recognition prompts: {u.id}, {cues[cue]}. Merge or add disambiguating context.")
+            cues[cue] = u.id
         for pre in u.prerequisites:
             if pre not in selected:
                 raise ValueError(f"{u.id}: unavailable prerequisite {pre}")

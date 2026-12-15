@@ -10,7 +10,7 @@ import wave
 from pathlib import Path
 
 from PIL import Image
-from .model import digest, sha_file
+from .model import digest, sha_file, kana
 
 MEDIA_NAME = re.compile(r"^[0-9a-f]{64}\.(mp3|wav|ogg|opus|m4a|aac|flac|jpg|jpeg|png|webp|gif)$")
 AUDIO = {".mp3",".wav",".ogg",".opus",".m4a",".aac",".flac"}
@@ -41,17 +41,19 @@ def valid_audio(path: Path) -> bool:
                 return f.getnframes()>0 and f.getframerate()>0
         except (OSError,wave.Error,EOFError):
             return False
+    try:
+        from mutagen import File
+        f=File(path)
+        if f is not None and getattr(f.info,"length",0)>0:
+            return True
+    except Exception:
+        pass
     if shutil.which("ffprobe"):
         p=subprocess.run(["ffprobe","-v","error","-select_streams","a:0",
                           "-show_entries","stream=codec_name","-of","csv=p=0",str(path)],
                          capture_output=True,text=True,timeout=20)
         return p.returncode==0 and bool(p.stdout.strip())
-    try:
-        from mutagen import File
-        f=File(path)
-        return f is not None and getattr(f.info,"length",0)>0
-    except Exception:
-        return False
+    return False
 
 class Voicevox:
     def __init__(self,cfg,store,cache):
@@ -82,11 +84,11 @@ class Voicevox:
             if not selected:
                 raise ValueError("Configured VOICEVOX style not installed")
             self.speaker_name=" / ".join(selected[0])
-    def synth(self,text):
+    def synth(self,text,reading=""):
         if not text.strip():
             raise ValueError("Cannot synthesize empty text")
         self.init()
-        key=digest({"text":text,"engine":self.version,"speaker":self.cfg["speaker"],
+        key=digest({"text":text,"reading":reading,"engine":self.version,"speaker":self.cfg["speaker"],
                     "speed":self.cfg["speed"]})
         ref=self.cache/(key+".json")
         if ref.exists():
@@ -97,6 +99,10 @@ class Voicevox:
             except (OSError,ValueError):
                 pass
         q=json.loads(self.request("/audio_query",{"text":text,"speaker":self.cfg["speaker"]},b"","POST"))
+        if reading:
+            actual=kana("".join(m.get("text","") for p in q.get("accent_phrases",[]) for m in p.get("moras",[])))
+            if actual and actual.replace("・","")!=kana(reading).replace("・",""):
+                q=json.loads(self.request("/audio_query",{"text":reading,"speaker":self.cfg["speaker"]},b"","POST"))
         q["speedScale"]=self.cfg["speed"]
         q["prePhonemeLength"]=0.05
         q["postPhonemeLength"]=0.1
@@ -130,11 +136,14 @@ def complete_media(units,original,store,tts):
     # A media asset is reusable only for the original text/reading or sentence.
     word_assets={}
     example_assets={}
+    image_assets={}
     for u in original:
         if u.audio:
             word_assets.setdefault(u.audio,set()).add((u.word,u.reading))
         if u.example_audio:
             example_assets.setdefault(u.example_audio,set()).add(u.example)
+        if u.image:
+            image_assets.setdefault(u.image,set()).add((u.word,u.reading,u.example))
     checked={}
     def good(name,image=False):
         if not name:
@@ -150,7 +159,7 @@ def complete_media(units,original,store,tts):
     for idx,u in enumerate(units,1):
         if u.kind in {"vocabulary","expression"}:
             if not good(u.audio) or (u.word,u.reading) not in word_assets.get(u.audio,set()):
-                u.audio=tts.synth(u.reading)
+                u.audio=tts.synth(u.word,u.reading)
                 u.sources.append("VOICEVOX:"+tts.speaker_name)
         elif u.kind=="interpretation":
             if not good(u.audio) or (u.word,u.reading) not in word_assets.get(u.audio,set()):
@@ -163,7 +172,7 @@ def complete_media(units,original,store,tts):
         if not good(u.example_audio) or u.example not in example_assets.get(u.example_audio,set()):
             u.example_audio=tts.synth(u.example)
             u.sources.append("VOICEVOX:"+tts.speaker_name)
-        if u.image and not good(u.image,image=True):
+        if u.image and (not good(u.image,image=True) or (u.word,u.reading,u.example) not in image_assets.get(u.image,set())):
             u.image=""
         if idx%100==0:
             print(f"Media {idx}/{len(units)}",flush=True)

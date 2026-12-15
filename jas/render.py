@@ -42,7 +42,7 @@ def vocab_templates(expression=False):
 def grammar_templates():
     extra=details("Contraste y condiciones",[("Conditions","Condiciones"),("Contrast","Contraste"),("Exceptions","Excepciones")])
     i_front=guarded("InterpretPrompt",block("InterpretPrompt","ja sentence")+block("Audio")+block("Question","prompt"))
-    i_back=frame(block("InterpretPrompt","ja sentence")+block("Answer","answer")+block("MeaningEN","secondary")+
+    i_back=frame(block("InterpretPrompt","ja sentence")+block("Answer","answer")+block("MeaningES","translation")+block("MeaningEN","secondary")+
                  block("Explanation","translation")+block("Formula","ja rule accent")+example()+extra)
     t_front=guarded("TransformPrompt",block("TransformPrompt","ja word")+block("Question","prompt accent"))
     t_back=frame(block("TransformPrompt","ja sentence")+block("Answer","ja word")+audio("Audio","AudioFile")+

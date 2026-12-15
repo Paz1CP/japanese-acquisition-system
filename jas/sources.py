@@ -74,14 +74,14 @@ def field_map(fields: dict[str, str]) -> dict[str, str]:
     return {re.sub(r"[^a-z0-9]", "", k.lower()): v for k, v in fields.items()}
 
 ALIASES = {
-    "word": ("Word", "Expression", "Vocabulary", "Vocab", "Japanese", "Headword"),
-    "reading": ("Word Reading", "WordReading", "Reading", "ExpressionReading", "Kana", "Vocabulary Reading", "Word Furigana"),
+    "word": ("Word", "Expression", "Vocabulary", "Vocab", "Japanese", "Headword", "VocabKanji", "VocabExpression", "Target", "Term"),
+    "reading": ("Word Reading", "WordReading", "Reading", "ExpressionReading", "Kana", "Vocabulary Reading", "VocabReading", "Word Furigana", "VocabKana"),
     "es": ("Word Meaning ES", "Meaning ES", "Spanish", "Definition ES", "Traduccion", "Meaning Spanish"),
-    "en": ("Word Meaning", "Meaning", "Definition", "Definitions", "English", "Vocab Meaning", "Vocabulary Meaning"),
-    "example": ("Sentence", "Example Sentence", "Sentence Japanese", "Japanese Sentence", "ExpressionSentence"),
+    "en": ("Word Meaning", "Meaning", "Definition", "Definitions", "English", "Vocab Meaning", "Vocabulary Meaning", "VocabDef", "VocabEnglish", "Word Translation", "Vocab Translation"),
+    "example": ("Sentence", "Example Sentence", "Sentence Japanese", "Japanese Sentence", "ExpressionSentence", "Example", "SentenceKanji"),
     "example_es": ("Sentence Meaning ES", "Sentence Spanish", "Sentence Translation ES", "Example Spanish"),
-    "example_en": ("Sentence Meaning", "Sentence Translation", "Sentence English", "Sentence Meaning English", "Example Meaning"),
-    "audio": ("Word Audio", "WordAudio", "Vocabulary Audio", "ExpressionAudio", "Audio"),
+    "example_en": ("Sentence Meaning", "Sentence Translation", "Sentence English", "Sentence Meaning English", "Example Meaning", "SentenceDef", "Example Translation"),
+    "audio": ("Word Audio", "WordAudio", "Vocabulary Audio", "ExpressionAudio", "VocabAudio", "Audio"),
     "example_audio": ("Sentence Audio", "SentenceAudio", "Example Audio"),
     "image": ("Picture", "Image", "Sentence Image", "Screenshot"),
     "pitch": ("Pitch Accent", "PitchAccent"),
@@ -119,6 +119,7 @@ def extract_collection(package: Path, work: Path, prefixes: list[str], store: Pa
     col = Collection(str(db))
     result = []
     counts = defaultdict(int)
+    unmapped_models = defaultdict(int)
     try:
         decks = [d.name for d in col.decks.all_names_and_ids() if
                  any(p.casefold() in d.name.casefold() for p in prefixes)]
@@ -138,6 +139,8 @@ def extract_collection(package: Path, work: Path, prefixes: list[str], store: Pa
                 word = nfc(plain(pick(f, "word")))
                 if not JP.search(word) or len(word) > 65:
                     counts["unmapped_or_non_japanese"] += 1
+                    model = note.note_type()
+                    unmapped_models[(model["name"], tuple(note.keys()))] += 1
                     continue
                 reading = kana(pick(f, "reading"))
                 if not is_reading(reading):
@@ -164,6 +167,8 @@ def extract_collection(package: Path, work: Path, prefixes: list[str], store: Pa
     finally:
         col.close()
     print("Extracted:", dict(counts), flush=True)
+    for (name, fields), count in unmapped_models.items():
+        print(f"Unmapped {count} notes: {name}, fields={fields}", flush=True)
     if not result:
         raise ValueError("No mapped Japanese notes. Check the source deck fields.")
     return result
@@ -189,6 +194,18 @@ def senses_for(entry, word, reading):
             senses.append({"gloss": gloss, "pos": ", ".join(s.get("partOfSpeech", [])),
                            "misc": s.get("misc", []), "entry": str(entry["id"])})
     return senses
+
+POS_ES = {"n":"Sustantivo", "n-pr":"Nombre propio", "pn":"Pronombre", "adv":"Adverbio",
+          "adj-i":"Adjetivo い", "adj-na":"Adjetivo な", "adj-no":"Modificador con の",
+          "v1":"Verbo ichidan", "v1-s":"Verbo ichidan irregular", "vs":"Verbo con する",
+          "vs-i":"Verbo con する", "vs-s":"Verbo con する", "vk":"Verbo irregular 来る",
+          "vt":"Transitivo", "vi":"Intransitivo", "prt":"Partícula", "conj":"Conjunción",
+          "exp":"Expresión", "int":"Interjección", "aux":"Auxiliar", "aux-v":"Verbo auxiliar",
+          "ctr":"Contador", "pref":"Prefijo", "suf":"Sufijo", "num":"Numeral",
+          "adj-f":"Modificador nominal", "adj-pn":"Adjetivo prenominal", "cop":"Cópula"}
+def pos_label(codes):
+    return " · ".join(dict.fromkeys(POS_ES.get(c, "Verbo godan" if c.startswith("v5") else c)
+                    for c in codes.split(", ") if c))
 
 class Dictionary:
     def __init__(self, en, es):
@@ -220,7 +237,7 @@ class Dictionary:
         if not u.en and len(en) == 1:
             u.en = en[0]["gloss"]
         if not u.pos and len({x["pos"] for x in en}) == 1 and en:
-            u.pos = en[0]["pos"]
+            u.pos = pos_label(en[0]["pos"])
         # Separate language exports can omit senses. Never align by array index.
         if not u.es and len(en) == len(es) == 1 and en[0]["entry"] == es[0]["entry"]:
             u.es = es[0]["gloss"]

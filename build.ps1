@@ -7,6 +7,8 @@ if (-not (Test-Path '.venv\Scripts\python.exe')) {
         & uv venv --python 3.12 .venv
     } elseif (Get-Command py -ErrorAction SilentlyContinue) {
         & py -3.12 -m venv .venv
+        if ($LASTEXITCODE -ne 0) { & py -3.11 -m venv .venv }
+        if ($LASTEXITCODE -ne 0) { & py -3.13 -m venv .venv }
     } else {
         & python -m venv .venv
     }
