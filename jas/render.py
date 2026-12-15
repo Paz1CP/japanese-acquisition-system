@@ -74,7 +74,7 @@ def make_fields(u:Unit,position:int):
         "UnitID":u.id,"Level":str(u.level),"Module":escape(u.module),"Order":str(position),
         "Sources":"<br>".join(escape(x) for x in u.sources),
         "POS":escape(u.pos),"Pattern":escape(u.pattern),"Collocations":escape(u.collocations).replace("\n","<br>"),
-        "Pitch":escape(u.pitch),"Intent":escape(u.intent),"Register":escape(u.register),
+        "Pitch":escape(u.pitch),"Intent":escape(u.intent),"Register":escape(u.speech_register),
         "Variant":escape(u.variant),"Nuance":escape(u.nuance),
         "InterpretPrompt":highlight(u.word,u.target) if u.kind=="interpretation" else "",
         "TransformPrompt":escape(u.word) if u.kind=="transformation" else "",

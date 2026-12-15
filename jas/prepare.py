@@ -23,8 +23,10 @@ def merge_sources(units):
         else:
             merged=list(clusters.values())
         for cluster in merged:
-            base=sorted(cluster,key=lambda u:(not bool(u.audio),not bool(u.example_audio),
-                        not bool(u.example),not bool(u.es),u.sources[0],u.id))[0].model_copy(deep=True)
+            base = min(cluster, key=lambda u: (
+                not u.audio, not u.example_audio, not u.example, not u.es,
+                not u.sources, u.sources[0] if u.sources else "", u.id,
+            )).model_copy(deep=True)
             for other in cluster:
                 for field in ("es","en","pos","pitch","audio"):
                     if not getattr(base,field):

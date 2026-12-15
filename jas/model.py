@@ -68,7 +68,7 @@ def digest(obj) -> str:
     return hashlib.sha256(canonical_json(obj).encode()).hexdigest()
 
 class Unit(BaseModel):
-    model_config = ConfigDict(extra="forbid")
+    model_config = ConfigDict(extra="forbid", serialize_by_alias=True)
     id: str
     kind: Literal["vocabulary", "expression", "interpretation", "transformation"] = "vocabulary"
     word: str
@@ -87,7 +87,7 @@ class Unit(BaseModel):
     collocations: str = ""
     pitch: str = ""
     intent: str = ""
-    register: str = ""
+    speech_register: str = Field(default="", alias="register")
     variant: str = ""
     nuance: str = ""
     prompt: str = ""
@@ -112,10 +112,13 @@ class Unit(BaseModel):
         required = ["word", "example", "example_es"]
         if self.kind in {"vocabulary", "expression"}:
             required += ["reading", "es", "en"]
-            required += ["pos"] if self.kind == "vocabulary" else ["intent", "register"]
+            required += ["pos"] if self.kind == "vocabulary" else ["intent", "speech_register"]
         else:
             required += ["prompt", "answer", "formula", "explanation"]
-        out = ["missing:" + name for name in required if not getattr(self, name).strip()]
+        out = [
+            "missing:" + (type(self).model_fields[name].alias or name)
+            for name in required if not getattr(self, name).strip()
+        ]
         if self.kind in {"vocabulary", "expression"} and self.reading and not is_reading(self.reading):
             out.append("invalid_reading")
         if self.kind in {"vocabulary", "expression"} and self.reading and len(self.reading)>100:
