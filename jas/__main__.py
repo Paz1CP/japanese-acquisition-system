@@ -33,7 +33,11 @@ def main():
     snapshot=json.loads(manifest.read_text(encoding="utf-8"))
     if digest([u.model_dump() for u in original])!=snapshot["candidate_digest"]:
         raise ValueError("Local extraction cache does not match the review snapshot.")
+    from .curation import curate_release
+    units,curation_report=curate_release(root,work,units,cfg)
     ordered=validate_units(units)
+    if curation_report:
+        db_store(work/"curation-decisions.sqlite",units)
     tts=Voicevox(cfg["voicevox"],work/"media",work/"tts")
     complete_media(ordered,original,work/"media",tts)
     db_store(work/"approved.sqlite",ordered)

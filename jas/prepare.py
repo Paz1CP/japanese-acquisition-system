@@ -215,4 +215,9 @@ def reviewed(root,cfg):
         hashes[path.name]=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
     if data.get("reviewed_files")!=hashes:
         raise ValueError("Review shard contents do not match approved Git blob hashes.")
+    if data.get("mode")=="curated_release_v1":
+        from .curation import git_blob_sha
+        for name, expected in data["curated_files"].items():
+            if Path(name).name!=name or git_blob_sha(review/name)!=expected:
+                raise ValueError("Curated content changed after approval: "+name)
     return units

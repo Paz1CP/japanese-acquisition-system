@@ -1,0 +1,411 @@
+{"level":1,"word":"する","reading":"する","es":"Hacer; realizar","en":"To do; to perform","pos":"Verbo irregular","example":"宿題をする。","example_es":"Hago la tarea.","context":""}
+{"level":1,"word":"ある","reading":"ある","es":"Haber; existir (inanimado)","en":"To exist (inanimate)","pos":"Verbo godan intransitivo","example":"ペンがある。","example_es":"Hay un bolígrafo.","context":""}
+{"level":1,"word":"なる","reading":"なる","es":"Convertirse en; llegar a ser","en":"To become","pos":"Verbo godan intransitivo","example":"兄は先生になった。","example_es":"Mi hermano mayor se convirtió en profesor.","context":""}
+{"level":1,"word":"それ","reading":"それ","es":"Eso","en":"That","pos":"Pronombre demostrativo","example":"それは本です。","example_es":"Eso es un libro.","context":""}
+{"level":1,"word":"言う","reading":"いう","es":"Decir","en":"To say","pos":"Verbo godan transitivo","example":"ゆっくり言ってください。","example_es":"Por favor, dígalo despacio.","context":""}
+{"level":1,"word":"その","reading":"その","es":"Ese; esa","en":"That (before a noun)","pos":"Determinante","example":"その本ですか。","example_es":"¿Es ese libro?","context":""}
+{"level":1,"word":"そう","reading":"そう","es":"Así; de esa manera","en":"So; that way","pos":"Adverbio","example":"私もそう思います。","example_es":"Yo también pienso así.","context":"そう思う"}
+{"level":1,"word":"この","reading":"この","es":"Este; esta","en":"This (before a noun)","pos":"Determinante","example":"このケーキは私が作った。","example_es":"Yo hice este pastel.","context":""}
+{"level":1,"word":"でも","reading":"でも","es":"Pero; sin embargo","en":"But; however","pos":"Conjunción","example":"行きたい。でも、時間がない。","example_es":"Quiero ir. Pero no tengo tiempo.","context":""}
+{"level":1,"word":"思う","reading":"おもう","es":"Pensar; creer","en":"To think","pos":"Verbo godan transitivo","example":"私はそう思う。","example_es":"Yo pienso eso.","context":""}
+{"level":1,"word":"いい","reading":"いい","es":"Bueno; bien","en":"Good","pos":"Adjetivo い irregular","example":"あの人はいい人です。","example_es":"Esa persona es buena.","context":""}
+{"level":1,"word":"私","reading":"わたし","es":"Yo","en":"I; me","pos":"Pronombre","example":"私は学生です。","example_es":"Soy estudiante.","context":""}
+{"level":1,"word":"これ","reading":"これ","es":"Esto","en":"This","pos":"Pronombre demostrativo","example":"これは日本語の本です。","example_es":"Esto es un libro de japonés.","context":""}
+{"level":1,"word":"ない","reading":"ない","es":"No haber; no existir","en":"Not exist; not have","pos":"Adjetivo い","example":"お金がない。","example_es":"No tengo dinero.","context":"お金がない"}
+{"level":1,"word":"いる","reading":"いる","es":"Haber; estar (ser animado)","en":"To exist; be (animate)","pos":"Verbo ichidan intransitivo","example":"猫がいる。","example_es":"Hay un gato.","context":""}
+{"level":1,"word":"だけ","reading":"だけ","es":"Solo; únicamente","en":"Only; just","pos":"Partícula restrictiva","example":"一つだけ欲しいな。","example_es":"Solo quiero uno.","context":""}
+{"level":1,"word":"けど","reading":"けど","es":"Pero; aunque","en":"But; although","pos":"Conjunción","example":"高いけど、おいしい。","example_es":"Es caro, pero está rico.","context":""}
+{"level":1,"word":"見る","reading":"みる","es":"Ver; mirar","en":"To see; to watch","pos":"Verbo ichidan transitivo","example":"映画を見るのが好きだよ。","example_es":"Me gusta ver películas.","context":""}
+{"level":1,"word":"そんな","reading":"そんな","es":"Ese tipo de; semejante","en":"Such; that kind of","pos":"Determinante","example":"私はそんなことをしないよ。","example_es":"Yo no hago cosas así.","context":""}
+{"level":1,"word":"もう","reading":"もう","es":"Ya","en":"Already","pos":"Adverbio","example":"彼はもう帰りました。","example_es":"Él ya se fue a casa.","context":"もう帰った"}
+{"level":1,"word":"ここ","reading":"ここ","es":"Aquí","en":"Here","pos":"Pronombre demostrativo","example":"ここに本があります。","example_es":"Aquí hay un libro.","context":""}
+{"level":1,"word":"行く","reading":"いく","es":"Ir","en":"To go","pos":"Verbo godan intransitivo","example":"学校へ行きます。","example_es":"Voy a la escuela.","context":""}
+{"level":1,"word":"だから","reading":"だから","es":"Por eso; así que","en":"So; therefore","pos":"Conjunción","example":"疲れた。だから寝る。","example_es":"Estoy cansado. Por eso me voy a dormir.","context":""}
+{"level":1,"word":"今","reading":"いま","es":"Ahora","en":"Now","pos":"Sustantivo temporal; adverbio","example":"彼は今、勉強しています。","example_es":"Él está estudiando ahora.","context":""}
+{"level":1,"word":"やる","reading":"やる","es":"Hacer (cotidiano)","en":"To do","pos":"Verbo godan transitivo","example":"一緒に宿題をやろう。","example_es":"Hagamos la tarea juntos.","context":""}
+{"level":1,"word":"物","reading":"もの","es":"Cosa; objeto","en":"Thing; object","pos":"Sustantivo","example":"色々な物をもらいました。","example_es":"Recibí muchas cosas.","context":""}
+{"level":1,"word":"事","reading":"こと","es":"Asunto; hecho; cosa abstracta","en":"Thing; matter","pos":"Sustantivo","example":"大事なことを話したい。","example_es":"Quiero hablar de algo importante.","context":""}
+{"level":1,"word":"どう","reading":"どう","es":"Cómo; de qué manera","en":"How","pos":"Adverbio interrogativo","example":"最近、学校はどう？","example_es":"¿Cómo va la escuela últimamente?","context":""}
+{"level":1,"word":"何","reading":"なに","es":"Qué","en":"What","pos":"Pronombre interrogativo","example":"何を食べる？","example_es":"¿Qué vas a comer?","context":""}
+{"level":1,"word":"何","reading":"なん","es":"Qué (ante です, contadores, etc.)","en":"What","pos":"Pronombre interrogativo","example":"これは何ですか。","example_es":"¿Qué es esto?","context":"何ですか"}
+{"level":1,"word":"俺","reading":"おれ","es":"Yo (masculino informal)","en":"I; me (casual masculine)","pos":"Pronombre","example":"俺はロックを聞くのが好きだ。","example_es":"Me gusta escuchar rock.","context":""}
+{"level":1,"word":"来る","reading":"くる","es":"Venir","en":"To come","pos":"Verbo irregular intransitivo","example":"明日、来ますか。","example_es":"¿Vendrás mañana?","context":""}
+{"level":1,"word":"あの","reading":"あの","es":"Aquel; aquella","en":"That (over there)","pos":"Determinante","example":"あの本ですか。","example_es":"¿Es aquel libro?","context":""}
+{"level":1,"word":"できる","reading":"できる","es":"Poder; ser capaz de","en":"Can; to be able to","pos":"Verbo ichidan intransitivo","example":"一人でできる。","example_es":"Puedo hacerlo solo.","context":""}
+{"level":1,"word":"聞く","reading":"きく","es":"Escuchar; oír","en":"To listen; to hear","pos":"Verbo godan transitivo","example":"彼女はラジオを聞いている。","example_es":"Ella está escuchando la radio.","context":"音楽を聞く"}
+{"level":1,"word":"聞く","reading":"きく","es":"Preguntar","en":"To ask","pos":"Verbo godan transitivo","example":"トムに聞いて。","example_es":"Pregúntale a Tom.","context":"先生に聞く"}
+{"level":1,"word":"自分","reading":"じぶん","es":"Uno mismo","en":"Oneself","pos":"Pronombre reflexivo","example":"宿題は自分でやって。","example_es":"Haz la tarea tú mismo.","context":""}
+{"level":1,"word":"人","reading":"ひと","es":"Persona","en":"Person","pos":"Sustantivo","example":"あの人はいい人です。","example_es":"Esa persona es buena.","context":""}
+{"level":1,"word":"知る","reading":"しる","es":"Saber; conocer","en":"To know; to learn of","pos":"Verbo godan transitivo","example":"あの人を知っていますか。","example_es":"¿Conoces a esa persona?","context":""}
+{"level":1,"word":"こんな","reading":"こんな","es":"Este tipo de; así","en":"This kind of","pos":"Determinante","example":"こんなことはしたくない。","example_es":"No quiero hacer algo así.","context":""}
+{"level":1,"word":"はい","reading":"はい","es":"Sí (cortés)","en":"Yes","pos":"Interjección","example":"はい、分かりました。","example_es":"Sí, entendido.","context":""}
+{"level":1,"word":"前","reading":"まえ","es":"Delante; frente","en":"Front; in front of","pos":"Sustantivo","example":"家の前で待っている。","example_es":"Estoy esperando delante de casa.","context":"家の前"}
+{"level":1,"word":"前","reading":"まえ","es":"Antes","en":"Before","pos":"Sustantivo temporal","example":"寝る前に本を読む。","example_es":"Leo un libro antes de dormir.","context":"寝る前"}
+{"level":1,"word":"ちょっと","reading":"ちょっと","es":"Un poco","en":"A little; slightly","pos":"Adverbio","example":"これはちょっと高いですね。","example_es":"Esto es un poco caro, ¿verdad?","context":""}
+{"level":1,"word":"また","reading":"また","es":"Otra vez; de nuevo","en":"Again","pos":"Adverbio","example":"明日、また来ます。","example_es":"Volveré mañana.","context":""}
+{"level":1,"word":"まだ","reading":"まだ","es":"Todavía; aún","en":"Still; yet","pos":"Adverbio","example":"宿題はまだ終わっていません。","example_es":"Todavía no he terminado la tarea.","context":""}
+{"level":1,"word":"出る","reading":"でる","es":"Salir","en":"To go out; to leave","pos":"Verbo ichidan intransitivo","example":"今朝は早く家を出ました。","example_es":"Esta mañana salí temprano de casa.","context":""}
+{"level":1,"word":"中","reading":"なか","es":"Dentro; interior","en":"Inside; middle","pos":"Sustantivo","example":"父は家の中にいます。","example_es":"Mi padre está dentro de casa.","context":""}
+{"level":1,"word":"待つ","reading":"まつ","es":"Esperar","en":"To wait","pos":"Verbo godan transitivo","example":"ちょっとここで待ってて。","example_es":"Espera aquí un momento.","context":""}
+{"level":1,"word":"食べる","reading":"たべる","es":"Comer","en":"To eat","pos":"Verbo ichidan transitivo","example":"朝ご飯を食べる。","example_es":"Desayuno.","context":""}
+{"level":1,"word":"飲む","reading":"のむ","es":"Beber","en":"To drink","pos":"Verbo godan transitivo","example":"水を飲む。","example_es":"Bebo agua.","context":""}
+{"level":1,"word":"話す","reading":"はなす","es":"Hablar","en":"To speak; to talk","pos":"Verbo godan transitivo","example":"友達と日本語で話す。","example_es":"Hablo en japonés con un amigo.","context":""}
+{"level":1,"word":"読む","reading":"よむ","es":"Leer","en":"To read","pos":"Verbo godan transitivo","example":"毎日本を読む。","example_es":"Leo libros todos los días.","context":""}
+{"level":1,"word":"書く","reading":"かく","es":"Escribir","en":"To write","pos":"Verbo godan transitivo","example":"名前を書く。","example_es":"Escribo mi nombre.","context":""}
+{"level":1,"word":"買う","reading":"かう","es":"Comprar","en":"To buy","pos":"Verbo godan transitivo","example":"新しい本を買う。","example_es":"Compro un libro nuevo.","context":""}
+{"level":1,"word":"売る","reading":"うる","es":"Vender","en":"To sell","pos":"Verbo godan transitivo","example":"古い車を売る。","example_es":"Vendo el coche viejo.","context":""}
+{"level":1,"word":"帰る","reading":"かえる","es":"Regresar (a casa o lugar de origen)","en":"To return; to go home","pos":"Verbo godan intransitivo","example":"もう家に帰る。","example_es":"Ya me voy a casa.","context":""}
+{"level":1,"word":"入る","reading":"はいる","es":"Entrar","en":"To enter","pos":"Verbo godan intransitivo","example":"部屋に入る。","example_es":"Entro en la habitación.","context":""}
+{"level":1,"word":"出す","reading":"だす","es":"Sacar","en":"To take out","pos":"Verbo godan transitivo","example":"財布を出す。","example_es":"Saco la cartera.","context":""}
+{"level":1,"word":"置く","reading":"おく","es":"Poner; colocar","en":"To put; to place","pos":"Verbo godan transitivo","example":"机の上に本を置く。","example_es":"Pongo el libro sobre el escritorio.","context":""}
+{"level":1,"word":"取る","reading":"とる","es":"Tomar; coger","en":"To take; to pick up","pos":"Verbo godan transitivo","example":"棚から本を取る。","example_es":"Tomo un libro del estante.","context":""}
+{"level":1,"word":"持つ","reading":"もつ","es":"Sostener; llevar","en":"To hold; to carry","pos":"Verbo godan transitivo","example":"荷物を持つ。","example_es":"Llevo el equipaje.","context":""}
+{"level":1,"word":"使う","reading":"つかう","es":"Usar","en":"To use","pos":"Verbo godan transitivo","example":"このアプリを使う。","example_es":"Uso esta aplicación.","context":""}
+{"level":1,"word":"作る","reading":"つくる","es":"Hacer; preparar; fabricar","en":"To make; to create","pos":"Verbo godan transitivo","example":"夕飯を作る。","example_es":"Preparo la cena.","context":""}
+{"level":1,"word":"始める","reading":"はじめる","es":"Empezar (algo)","en":"To start something","pos":"Verbo ichidan transitivo","example":"勉強を始める。","example_es":"Empiezo a estudiar.","context":""}
+{"level":1,"word":"始まる","reading":"はじまる","es":"Empezar; comenzar","en":"To begin","pos":"Verbo godan intransitivo","example":"授業が始まる。","example_es":"Empieza la clase.","context":""}
+{"level":1,"word":"終わる","reading":"おわる","es":"Terminar; acabar","en":"To end; to finish","pos":"Verbo godan intransitivo","example":"仕事が終わった。","example_es":"Terminó el trabajo.","context":""}
+{"level":1,"word":"分かる","reading":"わかる","es":"Entender; comprender","en":"To understand","pos":"Verbo godan intransitivo","example":"意味が分かる。","example_es":"Entiendo el significado.","context":""}
+{"level":1,"word":"忘れる","reading":"わすれる","es":"Olvidar","en":"To forget","pos":"Verbo ichidan transitivo","example":"名前を忘れた。","example_es":"Olvidé el nombre.","context":""}
+{"level":1,"word":"覚える","reading":"おぼえる","es":"Aprender de memoria; recordar","en":"To memorize; to remember","pos":"Verbo ichidan transitivo","example":"新しい言葉を覚える。","example_es":"Memorizo una palabra nueva.","context":""}
+{"level":1,"word":"教える","reading":"おしえる","es":"Enseñar; indicar","en":"To teach; to tell","pos":"Verbo ichidan transitivo","example":"日本語を教える。","example_es":"Enseño japonés.","context":""}
+{"level":1,"word":"習う","reading":"ならう","es":"Aprender de alguien","en":"To learn from someone","pos":"Verbo godan transitivo","example":"先生に日本語を習う。","example_es":"Aprendo japonés con un profesor.","context":""}
+{"level":1,"word":"勉強","reading":"べんきょう","es":"Estudio","en":"Study","pos":"Sustantivo; verbo con する","example":"毎日勉強する。","example_es":"Estudio todos los días.","context":""}
+{"level":1,"word":"働く","reading":"はたらく","es":"Trabajar","en":"To work","pos":"Verbo godan intransitivo","example":"父は病院で働く。","example_es":"Mi padre trabaja en un hospital.","context":""}
+{"level":1,"word":"休む","reading":"やすむ","es":"Descansar; ausentarse","en":"To rest; to take a break","pos":"Verbo godan","example":"今日は休む。","example_es":"Hoy descanso.","context":""}
+{"level":1,"word":"寝る","reading":"ねる","es":"Dormir; acostarse","en":"To sleep; to go to bed","pos":"Verbo ichidan intransitivo","example":"早く寝る。","example_es":"Me acuesto temprano.","context":""}
+{"level":1,"word":"起きる","reading":"おきる","es":"Levantarse; despertarse","en":"To get up; to wake up","pos":"Verbo ichidan intransitivo","example":"七時に起きる。","example_es":"Me levanto a las siete.","context":""}
+{"level":1,"word":"歩く","reading":"あるく","es":"Caminar","en":"To walk","pos":"Verbo godan intransitivo","example":"駅まで歩く。","example_es":"Camino hasta la estación.","context":""}
+{"level":1,"word":"走る","reading":"はしる","es":"Correr","en":"To run","pos":"Verbo godan intransitivo","example":"公園で走る。","example_es":"Corro en el parque.","context":""}
+{"level":1,"word":"座る","reading":"すわる","es":"Sentarse","en":"To sit","pos":"Verbo godan intransitivo","example":"ここに座って。","example_es":"Siéntate aquí.","context":""}
+{"level":1,"word":"立つ","reading":"たつ","es":"Ponerse de pie; estar de pie","en":"To stand","pos":"Verbo godan intransitivo","example":"席を立つ。","example_es":"Me levanto del asiento.","context":""}
+{"level":1,"word":"開ける","reading":"あける","es":"Abrir (algo)","en":"To open something","pos":"Verbo ichidan transitivo","example":"窓を開ける。","example_es":"Abro la ventana.","context":""}
+{"level":1,"word":"開く","reading":"あく","es":"Abrirse","en":"To open (intransitive)","pos":"Verbo godan intransitivo","example":"ドアが開く。","example_es":"La puerta se abre.","context":"ドアが開く"}
+{"level":1,"word":"閉める","reading":"しめる","es":"Cerrar (algo)","en":"To close something","pos":"Verbo ichidan transitivo","example":"窓を閉める。","example_es":"Cierro la ventana.","context":""}
+{"level":1,"word":"閉まる","reading":"しまる","es":"Cerrarse","en":"To close (intransitive)","pos":"Verbo godan intransitivo","example":"店が閉まる。","example_es":"La tienda cierra.","context":""}
+{"level":1,"word":"会う","reading":"あう","es":"Encontrarse con alguien","en":"To meet","pos":"Verbo godan intransitivo","example":"駅で友達に会う。","example_es":"Me encuentro con un amigo en la estación.","context":""}
+{"level":1,"word":"遊ぶ","reading":"あそぶ","es":"Jugar; pasar el rato","en":"To play; to hang out","pos":"Verbo godan intransitivo","example":"友達と遊ぶ。","example_es":"Paso el rato con amigos.","context":""}
+{"level":1,"word":"送る","reading":"おくる","es":"Enviar","en":"To send","pos":"Verbo godan transitivo","example":"メールを送る。","example_es":"Envío un correo.","context":""}
+{"level":1,"word":"もらう","reading":"もらう","es":"Recibir","en":"To receive","pos":"Verbo godan transitivo","example":"友達から本をもらった。","example_es":"Recibí un libro de un amigo.","context":""}
+{"level":1,"word":"あげる","reading":"あげる","es":"Dar (a otra persona)","en":"To give","pos":"Verbo ichidan transitivo","example":"妹に本をあげる。","example_es":"Le doy un libro a mi hermana menor.","context":"本をあげる"}
+{"level":1,"word":"くれる","reading":"くれる","es":"Dar (a mí o a los míos)","en":"To give to me or my group","pos":"Verbo ichidan transitivo","example":"友達が本をくれた。","example_es":"Un amigo me dio un libro.","context":""}
+{"level":1,"word":"見せる","reading":"みせる","es":"Mostrar","en":"To show","pos":"Verbo ichidan transitivo","example":"写真を見せて。","example_es":"Muéstrame la foto.","context":""}
+{"level":1,"word":"探す","reading":"さがす","es":"Buscar","en":"To look for","pos":"Verbo godan transitivo","example":"鍵を探す。","example_es":"Busco las llaves.","context":""}
+{"level":1,"word":"見つける","reading":"みつける","es":"Encontrar","en":"To find","pos":"Verbo ichidan transitivo","example":"鍵を見つけた。","example_es":"Encontré las llaves.","context":""}
+{"level":1,"word":"選ぶ","reading":"えらぶ","es":"Elegir","en":"To choose","pos":"Verbo godan transitivo","example":"好きな色を選ぶ。","example_es":"Elijo el color que me gusta.","context":""}
+{"level":1,"word":"決める","reading":"きめる","es":"Decidir; determinar","en":"To decide","pos":"Verbo ichidan transitivo","example":"行く日を決める。","example_es":"Decido el día en que iré.","context":""}
+{"level":1,"word":"変える","reading":"かえる","es":"Cambiar (algo)","en":"To change something","pos":"Verbo ichidan transitivo","example":"予定を変える。","example_es":"Cambio los planes.","context":""}
+{"level":1,"word":"変わる","reading":"かわる","es":"Cambiar; transformarse","en":"To change (intransitive)","pos":"Verbo godan intransitivo","example":"予定が変わった。","example_es":"Los planes cambiaron.","context":""}
+{"level":1,"word":"考える","reading":"かんがえる","es":"Pensar; reflexionar","en":"To think; to consider","pos":"Verbo ichidan transitivo","example":"よく考えて。","example_es":"Piénsalo bien.","context":""}
+{"level":1,"word":"感じる","reading":"かんじる","es":"Sentir; percibir","en":"To feel; to sense","pos":"Verbo ichidan transitivo","example":"寒さを感じる。","example_es":"Siento el frío.","context":""}
+{"level":1,"word":"好き","reading":"すき","es":"Que gusta; favorito","en":"Liked; fond of","pos":"Adjetivo な","example":"猫が好きだ。","example_es":"Me gustan los gatos.","context":""}
+{"level":1,"word":"嫌い","reading":"きらい","es":"Que desagrada; que no gusta","en":"Disliked; not fond of","pos":"Adjetivo な","example":"虫が嫌いだ。","example_es":"No me gustan los insectos.","context":""}
+{"level":1,"word":"欲しい","reading":"ほしい","es":"Querer (algo)","en":"To want something","pos":"Adjetivo い","example":"新しいパソコンが欲しい。","example_es":"Quiero una computadora nueva.","context":""}
+{"level":1,"word":"必要","reading":"ひつよう","es":"Necesario","en":"Necessary","pos":"Adjetivo な; sustantivo","example":"お金が必要だ。","example_es":"Necesito dinero.","context":""}
+{"level":1,"word":"大切","reading":"たいせつ","es":"Importante; valioso","en":"Important; precious","pos":"Adjetivo な","example":"時間は大切だ。","example_es":"El tiempo es valioso.","context":""}
+{"level":1,"word":"大事","reading":"だいじ","es":"Importante","en":"Important","pos":"Adjetivo な","example":"大事な話がある。","example_es":"Tengo algo importante que decir.","context":""}
+{"level":1,"word":"新しい","reading":"あたらしい","es":"Nuevo","en":"New","pos":"Adjetivo い","example":"新しい靴を買う。","example_es":"Compro zapatos nuevos.","context":""}
+{"level":1,"word":"古い","reading":"ふるい","es":"Viejo; antiguo","en":"Old","pos":"Adjetivo い","example":"古い建物だ。","example_es":"Es un edificio antiguo.","context":""}
+{"level":1,"word":"大きい","reading":"おおきい","es":"Grande","en":"Big; large","pos":"Adjetivo い","example":"大きい犬がいる。","example_es":"Hay un perro grande.","context":""}
+{"level":1,"word":"小さい","reading":"ちいさい","es":"Pequeño","en":"Small","pos":"Adjetivo い","example":"小さい猫だ。","example_es":"Es un gato pequeño.","context":""}
+{"level":1,"word":"高い","reading":"たかい","es":"Caro","en":"Expensive","pos":"Adjetivo い","example":"この本は高い。","example_es":"Este libro es caro.","context":"値段が高い"}
+{"level":1,"word":"高い","reading":"たかい","es":"Alto","en":"High; tall","pos":"Adjetivo い","example":"高い山に登る。","example_es":"Subo una montaña alta.","context":"高い山"}
+{"level":1,"word":"安い","reading":"やすい","es":"Barato","en":"Cheap; inexpensive","pos":"Adjetivo い","example":"この店は安い。","example_es":"Esta tienda es barata.","context":""}
+{"level":1,"word":"低い","reading":"ひくい","es":"Bajo","en":"Low","pos":"Adjetivo い","example":"声が低い。","example_es":"Tiene la voz grave.","context":""}
+{"level":1,"word":"長い","reading":"ながい","es":"Largo","en":"Long","pos":"Adjetivo い","example":"長い道を歩く。","example_es":"Camino por un camino largo.","context":""}
+{"level":1,"word":"短い","reading":"みじかい","es":"Corto","en":"Short","pos":"Adjetivo い","example":"休みが短い。","example_es":"El descanso es corto.","context":""}
+{"level":1,"word":"早い","reading":"はやい","es":"Temprano","en":"Early","pos":"Adjetivo い","example":"まだ早い。","example_es":"Todavía es temprano.","context":""}
+{"level":1,"word":"速い","reading":"はやい","es":"Rápido","en":"Fast","pos":"Adjetivo い","example":"走るのが速い。","example_es":"Corre rápido.","context":""}
+{"level":1,"word":"遅い","reading":"おそい","es":"Tarde; lento","en":"Late; slow","pos":"Adjetivo い","example":"帰りが遅い。","example_es":"Regresa tarde.","context":""}
+{"level":1,"word":"難しい","reading":"むずかしい","es":"Difícil","en":"Difficult","pos":"Adjetivo い","example":"この問題は難しい。","example_es":"Este problema es difícil.","context":""}
+{"level":1,"word":"簡単","reading":"かんたん","es":"Fácil; sencillo","en":"Easy; simple","pos":"Adjetivo な","example":"簡単な質問だ。","example_es":"Es una pregunta sencilla.","context":""}
+{"level":1,"word":"面白い","reading":"おもしろい","es":"Interesante; divertido","en":"Interesting; amusing","pos":"Adjetivo い","example":"この映画は面白い。","example_es":"Esta película es interesante.","context":""}
+{"level":1,"word":"楽しい","reading":"たのしい","es":"Divertido; agradable","en":"Enjoyable; fun","pos":"Adjetivo い","example":"旅行は楽しい。","example_es":"Viajar es divertido.","context":""}
+{"level":1,"word":"嬉しい","reading":"うれしい","es":"Contento; alegre","en":"Happy; glad","pos":"Adjetivo い","example":"会えて嬉しい。","example_es":"Me alegra verte.","context":""}
+{"level":1,"word":"悲しい","reading":"かなしい","es":"Triste","en":"Sad","pos":"Adjetivo い","example":"悲しい話だ。","example_es":"Es una historia triste.","context":""}
+{"level":1,"word":"怖い","reading":"こわい","es":"Aterrador; tener miedo","en":"Scary; afraid","pos":"Adjetivo い","example":"暗い道は怖い。","example_es":"Me dan miedo los caminos oscuros.","context":""}
+{"level":1,"word":"痛い","reading":"いたい","es":"Doler; doloroso","en":"Painful; hurts","pos":"Adjetivo い","example":"頭が痛い。","example_es":"Me duele la cabeza.","context":""}
+{"level":1,"word":"暑い","reading":"あつい","es":"Calor (clima)","en":"Hot (weather)","pos":"Adjetivo い","example":"今日は暑い。","example_es":"Hoy hace calor.","context":""}
+{"level":1,"word":"寒い","reading":"さむい","es":"Frío (clima)","en":"Cold (weather)","pos":"Adjetivo い","example":"外は寒い。","example_es":"Fuera hace frío.","context":""}
+{"level":1,"word":"熱い","reading":"あつい","es":"Caliente (al tacto)","en":"Hot (object)","pos":"Adjetivo い","example":"お茶が熱い。","example_es":"El té está caliente.","context":""}
+{"level":1,"word":"冷たい","reading":"つめたい","es":"Frío (al tacto)","en":"Cold (object)","pos":"Adjetivo い","example":"水が冷たい。","example_es":"El agua está fría.","context":""}
+{"level":1,"word":"美味しい","reading":"おいしい","es":"Rico; delicioso","en":"Delicious","pos":"Adjetivo い","example":"この料理は美味しい。","example_es":"Esta comida está rica.","context":""}
+{"level":1,"word":"悪い","reading":"わるい","es":"Malo","en":"Bad","pos":"Adjetivo い","example":"あの人は悪い人です。","example_es":"Esa persona es mala.","context":""}
+{"level":1,"word":"強い","reading":"つよい","es":"Fuerte","en":"Strong","pos":"Adjetivo い","example":"風が強い。","example_es":"El viento es fuerte.","context":""}
+{"level":1,"word":"弱い","reading":"よわい","es":"Débil","en":"Weak","pos":"Adjetivo い","example":"まだ弱い。","example_es":"Todavía soy débil.","context":""}
+{"level":1,"word":"忙しい","reading":"いそがしい","es":"Ocupado","en":"Busy","pos":"Adjetivo い","example":"今日は忙しい。","example_es":"Hoy estoy ocupado.","context":""}
+{"level":1,"word":"暇","reading":"ひま","es":"Tiempo libre; desocupado","en":"Free time; free","pos":"Sustantivo; adjetivo な","example":"明日は暇だ。","example_es":"Mañana estoy libre.","context":""}
+{"level":1,"word":"元気","reading":"げんき","es":"Bien; enérgico; saludable","en":"Well; healthy; energetic","pos":"Adjetivo な; sustantivo","example":"彼は元気だ。","example_es":"Él está bien.","context":""}
+{"level":1,"word":"静か","reading":"しずか","es":"Tranquilo; silencioso","en":"Quiet","pos":"Adjetivo な","example":"静かな部屋だ。","example_es":"Es una habitación tranquila.","context":""}
+{"level":1,"word":"綺麗","reading":"きれい","es":"Bonito; limpio","en":"Beautiful; clean","pos":"Adjetivo な","example":"綺麗な花だ。","example_es":"Es una flor hermosa.","context":"綺麗な花"}
+{"level":1,"word":"有名","reading":"ゆうめい","es":"Famoso","en":"Famous","pos":"Adjetivo な","example":"有名な店だ。","example_es":"Es una tienda famosa.","context":""}
+{"level":1,"word":"便利","reading":"べんり","es":"Práctico; conveniente","en":"Convenient","pos":"Adjetivo な","example":"このアプリは便利だ。","example_es":"Esta aplicación es práctica.","context":""}
+{"level":1,"word":"本","reading":"ほん","es":"Libro","en":"Book","pos":"Sustantivo","example":"本を読む。","example_es":"Leo un libro.","context":""}
+{"level":1,"word":"水","reading":"みず","es":"Agua","en":"Water","pos":"Sustantivo","example":"水を飲む。","example_es":"Bebo agua.","context":""}
+{"level":1,"word":"食べ物","reading":"たべもの","es":"Comida; alimento","en":"Food","pos":"Sustantivo","example":"好きな食べ物は何？","example_es":"¿Cuál es tu comida favorita?","context":""}
+{"level":1,"word":"ご飯","reading":"ごはん","es":"Comida; arroz cocido","en":"Meal; cooked rice","pos":"Sustantivo","example":"ご飯を食べる。","example_es":"Como.","context":""}
+{"level":1,"word":"家","reading":"いえ","es":"Casa","en":"House; home","pos":"Sustantivo","example":"家に帰る。","example_es":"Regreso a casa.","context":""}
+{"level":1,"word":"部屋","reading":"へや","es":"Habitación","en":"Room","pos":"Sustantivo","example":"部屋を掃除する。","example_es":"Limpio la habitación.","context":""}
+{"level":1,"word":"学校","reading":"がっこう","es":"Escuela","en":"School","pos":"Sustantivo","example":"学校に行く。","example_es":"Voy a la escuela.","context":""}
+{"level":1,"word":"先生","reading":"せんせい","es":"Profesor; maestro","en":"Teacher","pos":"Sustantivo","example":"先生に聞く。","example_es":"Le pregunto al profesor.","context":""}
+{"level":1,"word":"学生","reading":"がくせい","es":"Estudiante","en":"Student","pos":"Sustantivo","example":"私は学生です。","example_es":"Soy estudiante.","context":""}
+{"level":1,"word":"友達","reading":"ともだち","es":"Amigo","en":"Friend","pos":"Sustantivo","example":"友達に会う。","example_es":"Me encuentro con un amigo.","context":""}
+{"level":1,"word":"家族","reading":"かぞく","es":"Familia","en":"Family","pos":"Sustantivo","example":"家族と暮らす。","example_es":"Vivo con mi familia.","context":""}
+{"level":1,"word":"母","reading":"はは","es":"Mi madre","en":"My mother","pos":"Sustantivo","example":"母は料理が上手だ。","example_es":"Mi madre cocina bien.","context":""}
+{"level":1,"word":"父","reading":"ちち","es":"Mi padre","en":"My father","pos":"Sustantivo","example":"父は仕事に行った。","example_es":"Mi padre se fue a trabajar.","context":""}
+{"level":1,"word":"兄","reading":"あに","es":"Mi hermano mayor","en":"My older brother","pos":"Sustantivo","example":"兄は先生だ。","example_es":"Mi hermano mayor es profesor.","context":""}
+{"level":1,"word":"姉","reading":"あね","es":"Mi hermana mayor","en":"My older sister","pos":"Sustantivo","example":"姉と話す。","example_es":"Hablo con mi hermana mayor.","context":""}
+{"level":1,"word":"弟","reading":"おとうと","es":"Hermano menor","en":"Younger brother","pos":"Sustantivo","example":"弟は学生だ。","example_es":"Mi hermano menor es estudiante.","context":""}
+{"level":1,"word":"妹","reading":"いもうと","es":"Hermana menor","en":"Younger sister","pos":"Sustantivo","example":"妹に電話する。","example_es":"Llamo a mi hermana menor.","context":""}
+{"level":1,"word":"子供","reading":"こども","es":"Niño; hijo","en":"Child","pos":"Sustantivo","example":"子供が遊んでいる。","example_es":"Un niño está jugando.","context":""}
+{"level":1,"word":"男","reading":"おとこ","es":"Hombre","en":"Man","pos":"Sustantivo","example":"男の人が来た。","example_es":"Vino un hombre.","context":""}
+{"level":1,"word":"女","reading":"おんな","es":"Mujer","en":"Woman","pos":"Sustantivo","example":"女の人が話している。","example_es":"Una mujer está hablando.","context":""}
+{"level":1,"word":"名前","reading":"なまえ","es":"Nombre","en":"Name","pos":"Sustantivo","example":"名前を教えてください。","example_es":"Dígame su nombre, por favor.","context":""}
+{"level":1,"word":"時間","reading":"じかん","es":"Tiempo; hora (duración)","en":"Time; duration","pos":"Sustantivo","example":"時間がない。","example_es":"No tengo tiempo.","context":""}
+{"level":1,"word":"今日","reading":"きょう","es":"Hoy","en":"Today","pos":"Sustantivo temporal","example":"今日は休みだ。","example_es":"Hoy es día libre.","context":""}
+{"level":1,"word":"明日","reading":"あした","es":"Mañana","en":"Tomorrow","pos":"Sustantivo temporal","example":"明日会おう。","example_es":"Nos vemos mañana.","context":""}
+{"level":1,"word":"昨日","reading":"きのう","es":"Ayer","en":"Yesterday","pos":"Sustantivo temporal","example":"昨日映画を見た。","example_es":"Ayer vi una película.","context":""}
+{"level":1,"word":"毎日","reading":"まいにち","es":"Todos los días","en":"Every day","pos":"Sustantivo temporal; adverbio","example":"毎日本を読む。","example_es":"Leo todos los días.","context":""}
+{"level":1,"word":"朝","reading":"あさ","es":"Mañana (parte del día)","en":"Morning","pos":"Sustantivo temporal","example":"朝に散歩する。","example_es":"Paseo por la mañana.","context":""}
+{"level":1,"word":"昼","reading":"ひる","es":"Mediodía; parte diurna","en":"Noon; daytime","pos":"Sustantivo temporal","example":"昼にご飯を食べる。","example_es":"Almuerzo al mediodía.","context":""}
+{"level":1,"word":"夜","reading":"よる","es":"Noche","en":"Night","pos":"Sustantivo temporal","example":"夜は静かだ。","example_es":"Por la noche hay silencio.","context":""}
+{"level":1,"word":"仕事","reading":"しごと","es":"Trabajo","en":"Work; job","pos":"Sustantivo","example":"仕事が終わった。","example_es":"Terminé de trabajar.","context":""}
+{"level":1,"word":"お金","reading":"おかね","es":"Dinero","en":"Money","pos":"Sustantivo","example":"お金が足りない。","example_es":"No tengo suficiente dinero.","context":""}
+{"level":1,"word":"店","reading":"みせ","es":"Tienda; local","en":"Shop; store","pos":"Sustantivo","example":"店に入る。","example_es":"Entro en la tienda.","context":""}
+{"level":1,"word":"駅","reading":"えき","es":"Estación","en":"Station","pos":"Sustantivo","example":"駅で待つ。","example_es":"Espero en la estación.","context":""}
+{"level":1,"word":"電車","reading":"でんしゃ","es":"Tren eléctrico; tren","en":"Train","pos":"Sustantivo","example":"電車で行く。","example_es":"Voy en tren.","context":""}
+{"level":1,"word":"車","reading":"くるま","es":"Coche; automóvil","en":"Car","pos":"Sustantivo","example":"車を買う。","example_es":"Compro un coche.","context":""}
+{"level":1,"word":"道","reading":"みち","es":"Camino; calle","en":"Road; way","pos":"Sustantivo","example":"道を歩く。","example_es":"Camino por la calle.","context":""}
+{"level":1,"word":"場所","reading":"ばしょ","es":"Lugar","en":"Place","pos":"Sustantivo","example":"静かな場所を探す。","example_es":"Busco un lugar tranquilo.","context":""}
+{"level":1,"word":"国","reading":"くに","es":"País","en":"Country","pos":"Sustantivo","example":"どこの国から来たの？","example_es":"¿De qué país vienes?","context":""}
+{"level":1,"word":"日本","reading":"にほん","es":"Japón","en":"Japan","pos":"Nombre propio","example":"日本に行きたい。","example_es":"Quiero ir a Japón.","context":""}
+{"level":1,"word":"日本語","reading":"にほんご","es":"Japonés (idioma)","en":"Japanese language","pos":"Sustantivo","example":"日本語を勉強する。","example_es":"Estudio japonés.","context":""}
+{"level":1,"word":"言葉","reading":"ことば","es":"Palabra; lenguaje","en":"Word; language","pos":"Sustantivo","example":"新しい言葉を覚える。","example_es":"Aprendo una palabra nueva.","context":""}
+{"level":1,"word":"意味","reading":"いみ","es":"Significado; sentido","en":"Meaning","pos":"Sustantivo","example":"この言葉の意味は何？","example_es":"¿Qué significa esta palabra?","context":""}
+{"level":1,"word":"質問","reading":"しつもん","es":"Pregunta","en":"Question","pos":"Sustantivo; verbo con する","example":"質問がある。","example_es":"Tengo una pregunta.","context":""}
+{"level":1,"word":"答え","reading":"こたえ","es":"Respuesta","en":"Answer","pos":"Sustantivo","example":"答えを教えて。","example_es":"Dime la respuesta.","context":""}
+{"level":1,"word":"問題","reading":"もんだい","es":"Problema; cuestión","en":"Problem; question","pos":"Sustantivo","example":"問題を解く。","example_es":"Resuelvo un problema.","context":""}
+{"level":1,"word":"電話","reading":"でんわ","es":"Teléfono; llamada","en":"Phone; telephone call","pos":"Sustantivo; verbo con する","example":"友達に電話する。","example_es":"Llamo a un amigo.","context":""}
+{"level":1,"word":"映画","reading":"えいが","es":"Película","en":"Movie; film","pos":"Sustantivo","example":"映画を見る。","example_es":"Veo una película.","context":""}
+{"level":1,"word":"音楽","reading":"おんがく","es":"Música","en":"Music","pos":"Sustantivo","example":"音楽を聞く。","example_es":"Escucho música.","context":""}
+{"level":1,"word":"写真","reading":"しゃしん","es":"Fotografía","en":"Photo","pos":"Sustantivo","example":"写真を撮る。","example_es":"Tomo una fotografía.","context":""}
+{"level":1,"word":"雨","reading":"あめ","es":"Lluvia","en":"Rain","pos":"Sustantivo","example":"雨が降る。","example_es":"Llueve.","context":""}
+{"level":1,"word":"雪","reading":"ゆき","es":"Nieve","en":"Snow","pos":"Sustantivo","example":"雪が降っている。","example_es":"Está nevando.","context":""}
+{"level":1,"word":"空","reading":"そら","es":"Cielo","en":"Sky","pos":"Sustantivo","example":"空を見る。","example_es":"Miro el cielo.","context":""}
+{"level":1,"word":"海","reading":"うみ","es":"Mar","en":"Sea","pos":"Sustantivo","example":"海で泳ぐ。","example_es":"Nado en el mar.","context":""}
+{"level":1,"word":"山","reading":"やま","es":"Montaña","en":"Mountain","pos":"Sustantivo","example":"山に登る。","example_es":"Subo la montaña.","context":""}
+{"level":1,"word":"川","reading":"かわ","es":"Río","en":"River","pos":"Sustantivo","example":"川の近くに住む。","example_es":"Vivo cerca del río.","context":""}
+{"level":1,"word":"犬","reading":"いぬ","es":"Perro","en":"Dog","pos":"Sustantivo","example":"犬が走っている。","example_es":"Un perro está corriendo.","context":""}
+{"level":1,"word":"猫","reading":"ねこ","es":"Gato","en":"Cat","pos":"Sustantivo","example":"猫が寝ている。","example_es":"Un gato está durmiendo.","context":""}
+{"level":1,"word":"目","reading":"め","es":"Ojo","en":"Eye","pos":"Sustantivo","example":"目を閉じる。","example_es":"Cierro los ojos.","context":""}
+{"level":1,"word":"耳","reading":"みみ","es":"Oído; oreja","en":"Ear","pos":"Sustantivo","example":"耳が痛い。","example_es":"Me duele el oído.","context":""}
+{"level":1,"word":"口","reading":"くち","es":"Boca","en":"Mouth","pos":"Sustantivo","example":"口を開ける。","example_es":"Abro la boca.","context":""}
+{"level":1,"word":"手","reading":"て","es":"Mano","en":"Hand","pos":"Sustantivo","example":"手を洗う。","example_es":"Me lavo las manos.","context":""}
+{"level":1,"word":"足","reading":"あし","es":"Pie; pierna","en":"Foot; leg","pos":"Sustantivo","example":"足が痛い。","example_es":"Me duele la pierna.","context":""}
+{"level":1,"word":"頭","reading":"あたま","es":"Cabeza","en":"Head","pos":"Sustantivo","example":"頭が痛い。","example_es":"Me duele la cabeza.","context":""}
+{"level":1,"word":"心","reading":"こころ","es":"Corazón; mente","en":"Heart; mind","pos":"Sustantivo","example":"心が落ち着く。","example_es":"Mi mente se calma.","context":""}
+{"level":1,"word":"力","reading":"ちから","es":"Fuerza; poder","en":"Strength; power","pos":"Sustantivo","example":"力を入れる。","example_es":"Hago fuerza.","context":""}
+{"level":1,"word":"声","reading":"こえ","es":"Voz","en":"Voice","pos":"Sustantivo","example":"声が聞こえる。","example_es":"Se oye una voz.","context":""}
+{"level":1,"word":"上","reading":"うえ","es":"Encima; parte superior","en":"Above; top","pos":"Sustantivo espacial","example":"机の上に本がある。","example_es":"Hay un libro sobre el escritorio.","context":""}
+{"level":1,"word":"下","reading":"した","es":"Debajo; parte inferior","en":"Below; bottom","pos":"Sustantivo espacial","example":"椅子の下に猫がいる。","example_es":"Hay un gato debajo de la silla.","context":""}
+{"level":1,"word":"右","reading":"みぎ","es":"Derecha","en":"Right","pos":"Sustantivo espacial","example":"右に曲がる。","example_es":"Giro a la derecha.","context":""}
+{"level":1,"word":"左","reading":"ひだり","es":"Izquierda","en":"Left","pos":"Sustantivo espacial","example":"左に曲がる。","example_es":"Giro a la izquierda.","context":""}
+{"level":1,"word":"後ろ","reading":"うしろ","es":"Detrás; parte posterior","en":"Behind; back","pos":"Sustantivo espacial","example":"後ろを見て。","example_es":"Mira detrás de ti.","context":""}
+{"level":1,"word":"外","reading":"そと","es":"Fuera; exterior","en":"Outside","pos":"Sustantivo","example":"外に出る。","example_es":"Salgo fuera.","context":""}
+{"level":1,"word":"近く","reading":"ちかく","es":"Cerca; proximidad","en":"Nearby; vicinity","pos":"Sustantivo; adverbio","example":"駅の近くに住む。","example_es":"Vivo cerca de la estación.","context":""}
+{"level":1,"word":"遠い","reading":"とおい","es":"Lejano","en":"Far","pos":"Adjetivo い","example":"学校は遠い。","example_es":"La escuela queda lejos.","context":""}
+{"level":1,"word":"どこ","reading":"どこ","es":"Dónde","en":"Where","pos":"Pronombre interrogativo","example":"駅はどこですか。","example_es":"¿Dónde está la estación?","context":""}
+{"level":1,"word":"誰","reading":"だれ","es":"Quién","en":"Who","pos":"Pronombre interrogativo","example":"あの人は誰？","example_es":"¿Quién es esa persona?","context":""}
+{"level":1,"word":"いつ","reading":"いつ","es":"Cuándo","en":"When","pos":"Pronombre interrogativo","example":"いつ来る？","example_es":"¿Cuándo vienes?","context":""}
+{"level":1,"word":"どれ","reading":"どれ","es":"Cuál (entre varios)","en":"Which one","pos":"Pronombre interrogativo","example":"どれがいい？","example_es":"¿Cuál prefieres?","context":""}
+{"level":1,"word":"どの","reading":"どの","es":"Qué; cuál (antes de nombre)","en":"Which","pos":"Determinante","example":"どの本を買う？","example_es":"¿Qué libro compras?","context":""}
+{"level":1,"word":"なぜ","reading":"なぜ","es":"Por qué","en":"Why","pos":"Adverbio interrogativo","example":"なぜ来なかったの？","example_es":"¿Por qué no viniste?","context":""}
+{"level":1,"word":"どうして","reading":"どうして","es":"Por qué","en":"Why; how come","pos":"Adverbio interrogativo","example":"どうして泣いているの？","example_es":"¿Por qué estás llorando?","context":""}
+{"level":1,"word":"とても","reading":"とても","es":"Muy","en":"Very","pos":"Adverbio","example":"とても楽しい。","example_es":"Es muy divertido.","context":""}
+{"level":1,"word":"少し","reading":"すこし","es":"Un poco","en":"A little","pos":"Adverbio","example":"少し休もう。","example_es":"Descansemos un poco.","context":""}
+{"level":1,"word":"全部","reading":"ぜんぶ","es":"Todo; totalidad","en":"All; everything","pos":"Sustantivo; adverbio","example":"全部食べた。","example_es":"Me lo comí todo.","context":""}
+{"level":1,"word":"みんな","reading":"みんな","es":"Todos","en":"Everyone; all","pos":"Sustantivo; adverbio","example":"みんな来た。","example_es":"Todos vinieron.","context":""}
+{"level":1,"word":"一緒","reading":"いっしょ","es":"Juntos","en":"Together","pos":"Sustantivo; adverbio con に","example":"一緒に帰ろう。","example_es":"Volvamos juntos.","context":""}
+{"level":1,"word":"本当に","reading":"ほんとうに","es":"Realmente; de verdad","en":"Really; truly","pos":"Adverbio","example":"本当にありがとう。","example_es":"Muchas gracias de verdad.","context":""}
+{"level":1,"word":"多分","reading":"たぶん","es":"Probablemente","en":"Probably","pos":"Adverbio","example":"多分、明日は雨だ。","example_es":"Probablemente mañana llueva.","context":""}
+{"level":1,"word":"すぐ","reading":"すぐ","es":"Enseguida; inmediatamente","en":"Immediately; soon","pos":"Adverbio","example":"すぐ行く。","example_es":"Voy enseguida.","context":""}
+{"level":1,"word":"いつも","reading":"いつも","es":"Siempre; habitualmente","en":"Always; usually","pos":"Adverbio","example":"いつも早く起きる。","example_es":"Siempre me levanto temprano.","context":""}
+{"level":1,"word":"よく","reading":"よく","es":"A menudo","en":"Often","pos":"Adverbio","example":"よく映画を見る。","example_es":"Veo películas a menudo.","context":"よく映画を見る"}
+{"level":1,"word":"時々","reading":"ときどき","es":"A veces","en":"Sometimes","pos":"Adverbio","example":"時々本を読む。","example_es":"A veces leo libros.","context":""}
+{"level":1,"word":"全然","reading":"ぜんぜん","es":"Nada; en absoluto (con negación)","en":"Not at all","pos":"Adverbio","example":"全然分からない。","example_es":"No entiendo nada.","context":""}
+{"level":1,"word":"もっと","reading":"もっと","es":"Más","en":"More","pos":"Adverbio","example":"もっと勉強したい。","example_es":"Quiero estudiar más.","context":""}
+{"level":1,"word":"一番","reading":"いちばん","es":"El más; número uno","en":"Most; number one","pos":"Sustantivo; adverbio","example":"これが一番好きだ。","example_es":"Esto es lo que más me gusta.","context":""}
+{"level":1,"word":"初めて","reading":"はじめて","es":"Por primera vez","en":"For the first time","pos":"Adverbio","example":"初めて日本に来た。","example_es":"Vine a Japón por primera vez.","context":""}
+{"level":2,"word":"気持ち","reading":"きもち","es":"Sentimiento; sensación","en":"Feeling","pos":"Sustantivo","example":"彼の気持ちが分かる。","example_es":"Entiendo cómo se siente.","context":""}
+{"level":2,"word":"気分","reading":"きぶん","es":"Estado de ánimo; sensación","en":"Mood; feeling","pos":"Sustantivo","example":"今日は気分がいい。","example_es":"Hoy me siento bien.","context":""}
+{"level":2,"word":"気付く","reading":"きづく","es":"Darse cuenta","en":"To notice; to realize","pos":"Verbo godan intransitivo","example":"間違いに気付いた。","example_es":"Me di cuenta del error.","context":""}
+{"level":2,"word":"気になる","reading":"きになる","es":"Preocupar; despertar interés","en":"To be concerned; to be curious","pos":"Expresión","example":"彼の言葉が気になる。","example_es":"Me intrigan sus palabras.","context":""}
+{"level":2,"word":"気に入る","reading":"きにいる","es":"Gustar; quedar satisfecho con","en":"To like; to be pleased with","pos":"Expresión","example":"この服が気に入った。","example_es":"Me gustó esta ropa.","context":""}
+{"level":2,"word":"心配","reading":"しんぱい","es":"Preocupación","en":"Worry; concern","pos":"Sustantivo; verbo con する","example":"心配しないで。","example_es":"No te preocupes.","context":""}
+{"level":2,"word":"安心","reading":"あんしん","es":"Tranquilidad; alivio","en":"Relief; peace of mind","pos":"Sustantivo; verbo con する","example":"無事だと聞いて安心した。","example_es":"Me alivié al oír que estaba bien.","context":""}
+{"level":2,"word":"驚く","reading":"おどろく","es":"Sorprenderse","en":"To be surprised","pos":"Verbo godan intransitivo","example":"その知らせに驚いた。","example_es":"Me sorprendió la noticia.","context":""}
+{"level":2,"word":"困る","reading":"こまる","es":"Estar en apuros","en":"To be troubled","pos":"Verbo godan intransitivo","example":"お金がなくて困っている。","example_es":"Estoy en apuros porque no tengo dinero.","context":""}
+{"level":2,"word":"悩む","reading":"なやむ","es":"Preocuparse; debatirse","en":"To worry; to agonize","pos":"Verbo godan intransitivo","example":"将来のことで悩んでいる。","example_es":"Estoy preocupado por mi futuro.","context":""}
+{"level":2,"word":"恥ずかしい","reading":"はずかしい","es":"Vergonzoso; sentir vergüenza","en":"Embarrassed; embarrassing","pos":"Adjetivo い","example":"人前で話すのは恥ずかしい。","example_es":"Me da vergüenza hablar en público.","context":""}
+{"level":2,"word":"懐かしい","reading":"なつかしい","es":"Que evoca nostalgia","en":"Nostalgic; fondly remembered","pos":"Adjetivo い","example":"この曲は懐かしい。","example_es":"Esta canción me trae recuerdos.","context":""}
+{"level":2,"word":"寂しい","reading":"さびしい","es":"Solitario; echar de menos","en":"Lonely; sad from absence","pos":"Adjetivo い","example":"一人だと寂しい。","example_es":"Me siento solo cuando estoy solo.","context":""}
+{"level":2,"word":"悔しい","reading":"くやしい","es":"Frustrado; dolido por una derrota","en":"Frustrated; chagrined","pos":"Adjetivo い","example":"負けて悔しい。","example_es":"Me frustra haber perdido.","context":""}
+{"level":2,"word":"努力","reading":"どりょく","es":"Esfuerzo","en":"Effort","pos":"Sustantivo; verbo con する","example":"目標に向かって努力する。","example_es":"Me esfuerzo por alcanzar mi objetivo.","context":""}
+{"level":2,"word":"経験","reading":"けいけん","es":"Experiencia","en":"Experience","pos":"Sustantivo; verbo con する","example":"いい経験になった。","example_es":"Fue una buena experiencia.","context":""}
+{"level":2,"word":"理由","reading":"りゆう","es":"Razón; motivo","en":"Reason","pos":"Sustantivo","example":"理由を説明する。","example_es":"Explico el motivo.","context":""}
+{"level":2,"word":"原因","reading":"げんいん","es":"Causa","en":"Cause","pos":"Sustantivo","example":"失敗の原因を調べる。","example_es":"Investigo la causa del fracaso.","context":""}
+{"level":2,"word":"結果","reading":"けっか","es":"Resultado","en":"Result","pos":"Sustantivo","example":"結果を待っている。","example_es":"Espero el resultado.","context":""}
+{"level":2,"word":"目的","reading":"もくてき","es":"Propósito; finalidad","en":"Purpose","pos":"Sustantivo","example":"旅行の目的は何ですか。","example_es":"¿Cuál es el propósito del viaje?","context":""}
+{"level":2,"word":"目標","reading":"もくひょう","es":"Objetivo; meta","en":"Goal; target","pos":"Sustantivo","example":"目標を達成する。","example_es":"Alcanzo el objetivo.","context":""}
+{"level":2,"word":"予定","reading":"よてい","es":"Plan; agenda","en":"Plan; schedule","pos":"Sustantivo","example":"明日の予定を確認する。","example_es":"Compruebo los planes de mañana.","context":""}
+{"level":2,"word":"約束","reading":"やくそく","es":"Promesa; compromiso","en":"Promise; appointment","pos":"Sustantivo; verbo con する","example":"約束を守る。","example_es":"Cumplo mi promesa.","context":""}
+{"level":2,"word":"準備","reading":"じゅんび","es":"Preparación","en":"Preparation","pos":"Sustantivo; verbo con する","example":"旅行の準備をする。","example_es":"Me preparo para el viaje.","context":""}
+{"level":2,"word":"確認","reading":"かくにん","es":"Confirmación; comprobación","en":"Confirmation; verification","pos":"Sustantivo; verbo con する","example":"時間を確認する。","example_es":"Compruebo la hora.","context":""}
+{"level":2,"word":"説明","reading":"せつめい","es":"Explicación","en":"Explanation","pos":"Sustantivo; verbo con する","example":"使い方を説明する。","example_es":"Explico cómo usarlo.","context":""}
+{"level":2,"word":"相談","reading":"そうだん","es":"Consulta; pedir consejo","en":"Consultation","pos":"Sustantivo; verbo con する","example":"先生に相談する。","example_es":"Consulto al profesor.","context":""}
+{"level":2,"word":"意見","reading":"いけん","es":"Opinión","en":"Opinion","pos":"Sustantivo","example":"意見を聞かせて。","example_es":"Dime tu opinión.","context":""}
+{"level":2,"word":"考え","reading":"かんがえ","es":"Idea; pensamiento","en":"Idea; thought","pos":"Sustantivo","example":"彼の考えを聞く。","example_es":"Escucho su idea.","context":""}
+{"level":2,"word":"関係","reading":"かんけい","es":"Relación","en":"Relationship; connection","pos":"Sustantivo","example":"二人の関係は良好だ。","example_es":"La relación entre ambos es buena.","context":""}
+{"level":2,"word":"状況","reading":"じょうきょう","es":"Situación; circunstancias","en":"Situation; circumstances","pos":"Sustantivo","example":"状況を確認する。","example_es":"Compruebo la situación.","context":""}
+{"level":2,"word":"場合","reading":"ばあい","es":"Caso; circunstancia","en":"Case; situation","pos":"Sustantivo","example":"雨の場合は中止する。","example_es":"En caso de lluvia, se cancela.","context":""}
+{"level":2,"word":"方法","reading":"ほうほう","es":"Método; manera","en":"Method; way","pos":"Sustantivo","example":"別の方法を試す。","example_es":"Pruebo otro método.","context":""}
+{"level":2,"word":"機会","reading":"きかい","es":"Oportunidad; ocasión","en":"Opportunity; occasion","pos":"Sustantivo","example":"話す機会がない。","example_es":"No tengo oportunidad de hablar.","context":""}
+{"level":2,"word":"可能","reading":"かのう","es":"Posible","en":"Possible","pos":"Adjetivo な; sustantivo","example":"変更は可能ですか。","example_es":"¿Es posible cambiarlo?","context":""}
+{"level":2,"word":"自由","reading":"じゆう","es":"Libertad; libre","en":"Freedom; free","pos":"Sustantivo; adjetivo な","example":"自由に選べる。","example_es":"Se puede elegir libremente.","context":""}
+{"level":2,"word":"無理","reading":"むり","es":"Imposible; excesivo","en":"Impossible; unreasonable","pos":"Adjetivo な; sustantivo","example":"無理しないで。","example_es":"No te esfuerces demasiado.","context":""}
+{"level":2,"word":"十分","reading":"じゅうぶん","es":"Suficiente","en":"Sufficient; enough","pos":"Adjetivo な; adverbio","example":"時間は十分ある。","example_es":"Hay suficiente tiempo.","context":""}
+{"level":2,"word":"普通","reading":"ふつう","es":"Normal; común","en":"Normal; ordinary","pos":"Sustantivo; adverbio","example":"普通の生活がしたい。","example_es":"Quiero una vida normal.","context":""}
+{"level":2,"word":"特別","reading":"とくべつ","es":"Especial","en":"Special","pos":"Adjetivo な; sustantivo","example":"今日は特別な日だ。","example_es":"Hoy es un día especial.","context":""}
+{"level":2,"word":"突然","reading":"とつぜん","es":"De repente","en":"Suddenly","pos":"Adverbio","example":"突然雨が降り出した。","example_es":"De repente empezó a llover.","context":""}
+{"level":2,"word":"結局","reading":"けっきょく","es":"Al final; en definitiva","en":"In the end; after all","pos":"Adverbio","example":"結局、行かなかった。","example_es":"Al final no fui.","context":""}
+{"level":2,"word":"実は","reading":"じつは","es":"En realidad; la verdad es que","en":"Actually; the truth is","pos":"Adverbio","example":"実は、もう知っていた。","example_es":"La verdad es que ya lo sabía.","context":""}
+{"level":2,"word":"確か","reading":"たしか","es":"Seguro; si mal no recuerdo","en":"Certain; if I recall correctly","pos":"Adjetivo な; adverbio","example":"確か、明日だったと思う。","example_es":"Si mal no recuerdo, era mañana.","context":"確か、明日"}
+{"level":2,"word":"直接","reading":"ちょくせつ","es":"Directamente","en":"Directly","pos":"Sustantivo; adverbio","example":"本人に直接聞く。","example_es":"Le pregunto directamente a la persona.","context":""}
+{"level":2,"word":"必ず","reading":"かならず","es":"Sin falta; necesariamente","en":"Without fail","pos":"Adverbio","example":"必ず連絡する。","example_es":"Me pondré en contacto sin falta.","context":""}
+{"level":2,"word":"絶対","reading":"ぜったい","es":"Absolutamente; de ninguna manera (neg.)","en":"Absolutely","pos":"Sustantivo; adverbio","example":"絶対に忘れない。","example_es":"Jamás lo olvidaré.","context":""}
+{"level":2,"word":"ちゃんと","reading":"ちゃんと","es":"Correctamente; como se debe","en":"Properly","pos":"Adverbio","example":"ちゃんと説明して。","example_es":"Explícalo bien.","context":""}
+{"level":2,"word":"しっかり","reading":"しっかり","es":"Firmemente; bien","en":"Firmly; properly","pos":"Adverbio","example":"しっかり休んで。","example_es":"Descansa bien.","context":""}
+{"level":2,"word":"お互い","reading":"おたがい","es":"Mutuamente; uno al otro","en":"Each other","pos":"Sustantivo","example":"お互いに助け合う。","example_es":"Nos ayudamos mutuamente.","context":""}
+{"level":2,"word":"続ける","reading":"つづける","es":"Continuar (algo)","en":"To continue","pos":"Verbo ichidan transitivo","example":"勉強を続ける。","example_es":"Sigo estudiando.","context":""}
+{"level":2,"word":"続く","reading":"つづく","es":"Continuar; prolongarse","en":"To continue (intransitive)","pos":"Verbo godan intransitivo","example":"雨が続く。","example_es":"La lluvia continúa.","context":""}
+{"level":2,"word":"間に合う","reading":"まにあう","es":"Llegar a tiempo","en":"To be in time","pos":"Verbo godan intransitivo","example":"電車に間に合った。","example_es":"Llegué a tiempo para el tren.","context":""}
+{"level":2,"word":"遅れる","reading":"おくれる","es":"Retrasarse; llegar tarde","en":"To be late; to fall behind","pos":"Verbo ichidan intransitivo","example":"授業に遅れた。","example_es":"Llegué tarde a clase.","context":""}
+{"level":2,"word":"間違える","reading":"まちがえる","es":"Equivocarse en; confundir","en":"To make a mistake","pos":"Verbo ichidan transitivo","example":"答えを間違えた。","example_es":"Me equivoqué de respuesta.","context":""}
+{"level":2,"word":"直す","reading":"なおす","es":"Arreglar; corregir","en":"To fix; to correct","pos":"Verbo godan transitivo","example":"間違いを直す。","example_es":"Corrijo el error.","context":""}
+{"level":2,"word":"治る","reading":"なおる","es":"Curarse","en":"To recover; to heal","pos":"Verbo godan intransitivo","example":"風邪が治った。","example_es":"Me curé del resfriado.","context":""}
+{"level":2,"word":"伝える","reading":"つたえる","es":"Transmitir; comunicar","en":"To convey; to tell","pos":"Verbo ichidan transitivo","example":"気持ちを伝える。","example_es":"Comunico mis sentimientos.","context":""}
+{"level":2,"word":"伝わる","reading":"つたわる","es":"Transmitirse; llegar el mensaje","en":"To be conveyed","pos":"Verbo godan intransitivo","example":"意味が伝わった。","example_es":"Se entendió el significado.","context":""}
+{"level":2,"word":"比べる","reading":"くらべる","es":"Comparar","en":"To compare","pos":"Verbo ichidan transitivo","example":"二つの方法を比べる。","example_es":"Comparo dos métodos.","context":""}
+{"level":2,"word":"調べる","reading":"しらべる","es":"Investigar; consultar","en":"To look up; to investigate","pos":"Verbo ichidan transitivo","example":"辞書で意味を調べる。","example_es":"Busco el significado en el diccionario.","context":""}
+{"level":2,"word":"試す","reading":"ためす","es":"Probar; poner a prueba","en":"To try; to test","pos":"Verbo godan transitivo","example":"新しい方法を試す。","example_es":"Pruebo un método nuevo.","context":""}
+{"level":2,"word":"頼む","reading":"たのむ","es":"Pedir; encargar","en":"To request; to ask a favor","pos":"Verbo godan transitivo","example":"友達に頼む。","example_es":"Le pido un favor a un amigo.","context":""}
+{"level":2,"word":"断る","reading":"ことわる","es":"Rechazar; negarse","en":"To refuse; to decline","pos":"Verbo godan transitivo","example":"誘いを断った。","example_es":"Rechacé la invitación.","context":""}
+{"level":2,"word":"助ける","reading":"たすける","es":"Ayudar; salvar","en":"To help; to save","pos":"Verbo ichidan transitivo","example":"困っている人を助ける。","example_es":"Ayudo a alguien que está en apuros.","context":""}
+{"level":2,"word":"守る","reading":"まもる","es":"Proteger; cumplir","en":"To protect; to keep","pos":"Verbo godan transitivo","example":"約束を守る。","example_es":"Cumplo mi promesa.","context":"約束を守る"}
+{"level":2,"word":"失う","reading":"うしなう","es":"Perder (algo valioso)","en":"To lose","pos":"Verbo godan transitivo","example":"大切なものを失った。","example_es":"Perdí algo valioso.","context":""}
+{"level":2,"word":"増える","reading":"ふえる","es":"Aumentar (intransitivo)","en":"To increase","pos":"Verbo ichidan intransitivo","example":"仕事が増えた。","example_es":"Aumentó el trabajo.","context":""}
+{"level":2,"word":"減る","reading":"へる","es":"Disminuir","en":"To decrease","pos":"Verbo godan intransitivo","example":"人が減った。","example_es":"Disminuyó la cantidad de gente.","context":""}
+{"level":2,"word":"慣れる","reading":"なれる","es":"Acostumbrarse","en":"To get used to","pos":"Verbo ichidan intransitivo","example":"新しい生活に慣れた。","example_es":"Me acostumbré a la nueva vida.","context":""}
+{"level":2,"word":"間違い","reading":"まちがい","es":"Error; equivocación","en":"Mistake; error","pos":"Sustantivo","example":"間違いを認める。","example_es":"Reconozco el error.","context":""}
+{"level":3,"word":"認める","reading":"みとめる","es":"Reconocer; admitir","en":"To acknowledge; to admit","pos":"Verbo ichidan transitivo","example":"自分の失敗を認める。","example_es":"Reconozco mi propio fracaso.","context":""}
+{"level":3,"word":"納得","reading":"なっとく","es":"Comprensión y aceptación","en":"Understanding; acceptance","pos":"Sustantivo; verbo con する","example":"説明を聞いて納得した。","example_es":"La explicación me convenció.","context":""}
+{"level":3,"word":"違和感","reading":"いわかん","es":"Sensación de que algo no encaja","en":"Sense of incongruity","pos":"Sustantivo","example":"彼の説明に違和感がある。","example_es":"Hay algo que no encaja en su explicación.","context":""}
+{"level":3,"word":"矛盾","reading":"むじゅん","es":"Contradicción","en":"Contradiction","pos":"Sustantivo; verbo con する","example":"二つの発言は矛盾している。","example_es":"Las dos afirmaciones se contradicen.","context":""}
+{"level":3,"word":"根拠","reading":"こんきょ","es":"Fundamento; base probatoria","en":"Grounds; basis","pos":"Sustantivo","example":"その主張には根拠がない。","example_es":"Esa afirmación no tiene fundamento.","context":""}
+{"level":3,"word":"証拠","reading":"しょうこ","es":"Prueba; evidencia","en":"Evidence","pos":"Sustantivo","example":"証拠を集める。","example_es":"Reúno pruebas.","context":""}
+{"level":3,"word":"前提","reading":"ぜんてい","es":"Premisa; presupuesto","en":"Premise; assumption","pos":"Sustantivo","example":"前提が間違っている。","example_es":"La premisa es incorrecta.","context":""}
+{"level":3,"word":"仮説","reading":"かせつ","es":"Hipótesis","en":"Hypothesis","pos":"Sustantivo","example":"仮説を立てる。","example_es":"Formulo una hipótesis.","context":""}
+{"level":3,"word":"推測","reading":"すいそく","es":"Conjetura; inferencia","en":"Conjecture; inference","pos":"Sustantivo; verbo con する","example":"結果を推測する。","example_es":"Conjeturo el resultado.","context":""}
+{"level":3,"word":"判断","reading":"はんだん","es":"Juicio; decisión","en":"Judgment","pos":"Sustantivo; verbo con する","example":"自分で判断する。","example_es":"Juzgo por mí mismo.","context":""}
+{"level":3,"word":"結論","reading":"けつろん","es":"Conclusión","en":"Conclusion","pos":"Sustantivo","example":"結論を出す。","example_es":"Saco una conclusión.","context":""}
+{"level":3,"word":"主張","reading":"しゅちょう","es":"Afirmación; postura","en":"Claim; assertion","pos":"Sustantivo; verbo con する","example":"自分の考えを主張する。","example_es":"Defiendo mi opinión.","context":""}
+{"level":3,"word":"説得","reading":"せっとく","es":"Persuasión","en":"Persuasion","pos":"Sustantivo; verbo con する","example":"相手を説得する。","example_es":"Convenzo a la otra persona.","context":""}
+{"level":3,"word":"反論","reading":"はんろん","es":"Refutación; contraargumento","en":"Counterargument","pos":"Sustantivo; verbo con する","example":"彼の意見に反論する。","example_es":"Rebato su opinión.","context":""}
+{"level":3,"word":"誤解","reading":"ごかい","es":"Malentendido","en":"Misunderstanding","pos":"Sustantivo; verbo con する","example":"誤解を解く。","example_es":"Aclaro el malentendido.","context":""}
+{"level":3,"word":"解釈","reading":"かいしゃく","es":"Interpretación","en":"Interpretation","pos":"Sustantivo; verbo con する","example":"文章を解釈する。","example_es":"Interpreto el texto.","context":""}
+{"level":3,"word":"本質","reading":"ほんしつ","es":"Esencia; naturaleza fundamental","en":"Essence; true nature","pos":"Sustantivo","example":"問題の本質を理解する。","example_es":"Comprendo la esencia del problema.","context":""}
+{"level":3,"word":"核心","reading":"かくしん","es":"Núcleo; punto central","en":"Core; heart of the matter","pos":"Sustantivo","example":"話の核心に触れる。","example_es":"Toco el punto central del asunto.","context":""}
+{"level":3,"word":"意図","reading":"いと","es":"Intención; propósito","en":"Intent; intention","pos":"Sustantivo","example":"彼の意図が分からない。","example_es":"No entiendo su intención.","context":""}
+{"level":3,"word":"動機","reading":"どうき","es":"Motivo; motivación","en":"Motive; motivation","pos":"Sustantivo","example":"行動の動機を考える。","example_es":"Reflexiono sobre el motivo de la acción.","context":""}
+{"level":3,"word":"価値","reading":"かち","es":"Valor","en":"Value; worth","pos":"Sustantivo","example":"この経験には価値がある。","example_es":"Esta experiencia tiene valor.","context":""}
+{"level":3,"word":"信頼","reading":"しんらい","es":"Confianza","en":"Trust; confidence","pos":"Sustantivo; verbo con する","example":"信頼を失う。","example_es":"Perder la confianza.","context":""}
+{"level":3,"word":"責任","reading":"せきにん","es":"Responsabilidad","en":"Responsibility","pos":"Sustantivo","example":"責任を取る。","example_es":"Asumir la responsabilidad.","context":""}
+{"level":3,"word":"覚悟","reading":"かくご","es":"Determinación ante consecuencias","en":"Resolve; readiness","pos":"Sustantivo; verbo con する","example":"覚悟を決めた。","example_es":"Me armé de determinación.","context":""}
+{"level":3,"word":"決意","reading":"けつい","es":"Resolución; determinación","en":"Determination; resolve","pos":"Sustantivo; verbo con する","example":"決意を固める。","example_es":"Reafirmo mi determinación.","context":""}
+{"level":3,"word":"迷う","reading":"まよう","es":"Dudar; vacilar","en":"To hesitate; to be undecided","pos":"Verbo godan intransitivo","example":"どちらにするか迷う。","example_es":"Dudo entre las dos opciones.","context":""}
+{"level":3,"word":"諦める","reading":"あきらめる","es":"Rendirse; desistir","en":"To give up","pos":"Verbo ichidan transitivo","example":"夢を諦めない。","example_es":"No renuncio a mi sueño.","context":""}
+{"level":3,"word":"乗り越える","reading":"のりこえる","es":"Superar","en":"To overcome","pos":"Verbo ichidan transitivo","example":"困難を乗り越える。","example_es":"Supero las dificultades.","context":""}
+{"level":3,"word":"見直す","reading":"みなおす","es":"Revisar; reconsiderar","en":"To review; to reconsider","pos":"Verbo godan transitivo","example":"計画を見直す。","example_es":"Reviso el plan.","context":""}
+{"level":3,"word":"見抜く","reading":"みぬく","es":"Descubrir; ver a través de","en":"To see through","pos":"Verbo godan transitivo","example":"嘘を見抜く。","example_es":"Descubro la mentira.","context":""}
+{"level":3,"word":"見落とす","reading":"みおとす","es":"Pasar por alto","en":"To overlook","pos":"Verbo godan transitivo","example":"大事な点を見落とした。","example_es":"Pasé por alto un punto importante.","context":""}
+{"level":3,"word":"見込む","reading":"みこむ","es":"Prever; contar con","en":"To expect; to anticipate","pos":"Verbo godan transitivo","example":"売上の増加を見込む。","example_es":"Preveo un aumento de ventas.","context":""}
+{"level":3,"word":"見極める","reading":"みきわめる","es":"Discernir con precisión","en":"To discern; to determine","pos":"Verbo ichidan transitivo","example":"相手の意図を見極める。","example_es":"Discierno la intención del interlocutor.","context":""}
+{"level":3,"word":"取り組む","reading":"とりくむ","es":"Abordar; dedicarse a","en":"To tackle; to work on","pos":"Verbo godan intransitivo","example":"課題に取り組む。","example_es":"Abordo el desafío.","context":""}
+{"level":3,"word":"取り上げる","reading":"とりあげる","es":"Tratar un tema; abordar","en":"To take up; to cover","pos":"Verbo ichidan transitivo","example":"記事で問題を取り上げる。","example_es":"Abordo el problema en un artículo.","context":""}
+{"level":3,"word":"踏まえる","reading":"ふまえる","es":"Tener en cuenta; basarse en","en":"To take into account","pos":"Verbo ichidan transitivo","example":"結果を踏まえて判断する。","example_es":"Decido teniendo en cuenta el resultado.","context":""}
+{"level":3,"word":"応じる","reading":"おうじる","es":"Responder; atender una solicitud","en":"To respond; to comply","pos":"Verbo ichidan intransitivo","example":"要求に応じる。","example_es":"Atiendo la solicitud.","context":""}
+{"level":3,"word":"及ぼす","reading":"およぼす","es":"Ejercer; causar (influencia)","en":"To exert; to have an effect","pos":"Verbo godan transitivo","example":"影響を及ぼす。","example_es":"Ejercer influencia.","context":""}
+{"level":3,"word":"伴う","reading":"ともなう","es":"Conllevar; acompañar","en":"To entail; to accompany","pos":"Verbo godan","example":"変化には痛みが伴う。","example_es":"El cambio conlleva dolor.","context":""}
+{"level":3,"word":"避ける","reading":"さける","es":"Evitar","en":"To avoid","pos":"Verbo ichidan transitivo","example":"無駄な争いを避ける。","example_es":"Evito conflictos inútiles.","context":""}
+{"level":3,"word":"余裕","reading":"よゆう","es":"Margen; holgura","en":"Margin; leeway","pos":"Sustantivo","example":"心に余裕がある。","example_es":"Tengo tranquilidad y margen emocional.","context":""}
+{"level":3,"word":"妥協","reading":"だきょう","es":"Compromiso; concesión","en":"Compromise","pos":"Sustantivo; verbo con する","example":"品質では妥協しない。","example_es":"No cedo en calidad.","context":""}
+{"level":3,"word":"葛藤","reading":"かっとう","es":"Conflicto interno","en":"Inner conflict","pos":"Sustantivo; verbo con する","example":"心の中で葛藤する。","example_es":"Experimento un conflicto interno.","context":""}
+{"level":4,"word":"洞察","reading":"どうさつ","es":"Perspicacia; comprensión profunda","en":"Insight","pos":"Sustantivo; verbo con する","example":"鋭い洞察を示す。","example_es":"Demuestra una perspicacia aguda.","context":""}
+{"level":4,"word":"俯瞰","reading":"ふかん","es":"Visión global; perspectiva amplia","en":"Bird's-eye view","pos":"Sustantivo; verbo con する","example":"全体を俯瞰する。","example_es":"Contemplo el conjunto desde una perspectiva amplia.","context":""}
+{"level":4,"word":"示唆","reading":"しさ","es":"Indicio; sugerencia implícita","en":"Suggestion; implication","pos":"Sustantivo; verbo con する","example":"結果は変化を示唆する。","example_es":"Los resultados sugieren un cambio.","context":""}
+{"level":4,"word":"趣旨","reading":"しゅし","es":"Sentido fundamental; propósito","en":"Purport; main intention","pos":"Sustantivo","example":"発言の趣旨を理解する。","example_es":"Comprendo el sentido de la declaración.","context":""}
+{"level":4,"word":"真意","reading":"しんい","es":"Intención verdadera","en":"True intention","pos":"Sustantivo","example":"彼の真意を探る。","example_es":"Indago su verdadera intención.","context":""}
+{"level":4,"word":"真髄","reading":"しんずい","es":"Esencia; quintaesencia","en":"Quintessence; essence","pos":"Sustantivo","example":"芸術の真髄に触れる。","example_es":"Entro en contacto con la esencia del arte.","context":""}
+{"level":4,"word":"理念","reading":"りねん","es":"Ideal; principio rector","en":"Philosophy; guiding ideal","pos":"Sustantivo","example":"会社の理念を掲げる。","example_es":"Proclamo los principios de la empresa.","context":""}
+{"level":4,"word":"信念","reading":"しんねん","es":"Convicción; creencia firme","en":"Conviction; belief","pos":"Sustantivo","example":"信念を貫く。","example_es":"Mantengo mis convicciones hasta el final.","context":""}
+{"level":4,"word":"矜持","reading":"きょうじ","es":"Orgullo digno; amor propio","en":"Pride; self-respect","pos":"Sustantivo","example":"職人としての矜持を持つ。","example_es":"Tengo orgullo por mi oficio.","context":""}
+{"level":4,"word":"威厳","reading":"いげん","es":"Dignidad; autoridad imponente","en":"Dignity; majesty","pos":"Sustantivo","example":"威厳のある態度だ。","example_es":"Es una actitud digna e imponente.","context":""}
+{"level":4,"word":"風格","reading":"ふうかく","es":"Porte; distinción","en":"Dignity; distinctive bearing","pos":"Sustantivo","example":"彼には風格がある。","example_es":"Él tiene distinción.","context":""}
+{"level":4,"word":"品格","reading":"ひんかく","es":"Dignidad; calidad moral o refinamiento","en":"Dignity; refinement","pos":"Sustantivo","example":"言葉に品格が表れる。","example_es":"La dignidad se refleja en las palabras.","context":""}
+{"level":4,"word":"洗練","reading":"せんれん","es":"Refinamiento; sofisticación","en":"Refinement; sophistication","pos":"Sustantivo; verbo con する","example":"洗練された表現を使う。","example_es":"Uso expresiones refinadas.","context":""}
+{"level":4,"word":"機微","reading":"きび","es":"Matices sutiles","en":"Subtleties; nuances","pos":"Sustantivo","example":"人の心の機微を理解する。","example_es":"Comprendo los matices del corazón humano.","context":""}
+{"level":4,"word":"余韻","reading":"よいん","es":"Resonancia; impresión persistente","en":"Lingering impression; resonance","pos":"Sustantivo","example":"映画の余韻に浸る。","example_es":"Me sumerjo en la impresión que dejó la película.","context":""}
+{"level":4,"word":"情緒","reading":"じょうちょ","es":"Sensibilidad; atmósfera emotiva","en":"Emotion; sentiment","pos":"Sustantivo","example":"情緒豊かな文章だ。","example_es":"Es un texto lleno de sensibilidad.","context":""}
+{"level":4,"word":"感慨","reading":"かんがい","es":"Emoción profunda; reflexión emotiva","en":"Deep emotion","pos":"Sustantivo","example":"感慨深い一日だった。","example_es":"Fue un día profundamente emotivo.","context":""}
+{"level":4,"word":"懸念","reading":"けねん","es":"Inquietud; preocupación","en":"Concern; apprehension","pos":"Sustantivo; verbo con する","example":"将来への懸念が残る。","example_es":"Persiste la preocupación por el futuro.","context":""}
+{"level":4,"word":"危惧","reading":"きぐ","es":"Temor fundado; preocupación","en":"Apprehension; fear","pos":"Sustantivo; verbo con する","example":"悪化を危惧する。","example_es":"Temo que empeore.","context":""}
+{"level":4,"word":"杞憂","reading":"きゆう","es":"Preocupación infundada","en":"Groundless fear","pos":"Sustantivo","example":"心配は杞憂に終わった。","example_es":"La preocupación resultó infundada.","context":""}
+{"level":4,"word":"躊躇","reading":"ちゅうちょ","es":"Vacilación; titubeo","en":"Hesitation","pos":"Sustantivo; verbo con する","example":"決断を躊躇する。","example_es":"Vacilo ante la decisión.","context":""}
+{"level":4,"word":"逡巡","reading":"しゅんじゅん","es":"Indecisión prolongada","en":"Hesitation; indecision","pos":"Sustantivo; verbo con する","example":"逡巡の末に決断した。","example_es":"Decidí tras muchas vacilaciones.","context":""}
+{"level":4,"word":"熟慮","reading":"じゅくりょ","es":"Reflexión detenida","en":"Deliberation","pos":"Sustantivo; verbo con する","example":"熟慮の上で決めた。","example_es":"Lo decidí tras reflexionar detenidamente.","context":""}
+{"level":4,"word":"考察","reading":"こうさつ","es":"Análisis reflexivo","en":"Consideration; analysis","pos":"Sustantivo; verbo con する","example":"結果を考察する。","example_es":"Analizo los resultados.","context":""}
+{"level":4,"word":"論拠","reading":"ろんきょ","es":"Fundamento argumentativo","en":"Grounds of an argument","pos":"Sustantivo","example":"論拠を明示する。","example_es":"Explicito el fundamento del argumento.","context":""}
+{"level":4,"word":"妥当","reading":"だとう","es":"Razonable; adecuado","en":"Reasonable; valid","pos":"Adjetivo な","example":"妥当な判断だ。","example_es":"Es un juicio razonable.","context":""}
+{"level":4,"word":"整合性","reading":"せいごうせい","es":"Coherencia; consistencia","en":"Consistency; coherence","pos":"Sustantivo","example":"説明の整合性を確認する。","example_es":"Compruebo la coherencia de la explicación.","context":""}
+{"level":4,"word":"齟齬","reading":"そご","es":"Discrepancia; desajuste","en":"Discrepancy; inconsistency","pos":"Sustantivo","example":"認識に齟齬がある。","example_es":"Hay una discrepancia entre nuestras interpretaciones.","context":""}
+{"level":4,"word":"乖離","reading":"かいり","es":"Divergencia; separación","en":"Divergence; gap","pos":"Sustantivo; verbo con する","example":"理想と現実が乖離している。","example_es":"El ideal y la realidad divergen.","context":""}
+{"level":4,"word":"弊害","reading":"へいがい","es":"Efecto perjudicial","en":"Harmful effect; adverse consequence","pos":"Sustantivo","example":"制度の弊害を指摘する。","example_es":"Señalo los efectos perjudiciales del sistema.","context":""}
+{"level":4,"word":"打開","reading":"だかい","es":"Superación de un impasse","en":"Breakthrough; overcoming an impasse","pos":"Sustantivo; verbo con する","example":"事態を打開する。","example_es":"Supero el punto muerto de la situación.","context":""}
+{"level":4,"word":"克服","reading":"こくふく","es":"Superación (de dificultad)","en":"Overcoming; conquest","pos":"Sustantivo; verbo con する","example":"弱点を克服する。","example_es":"Supero mis debilidades.","context":""}
+{"level":4,"word":"遂行","reading":"すいこう","es":"Ejecución; cumplimiento","en":"Execution; carrying out","pos":"Sustantivo; verbo con する","example":"任務を遂行する。","example_es":"Cumplo la misión.","context":""}
+{"level":4,"word":"貫く","reading":"つらぬく","es":"Mantener hasta el final; atravesar","en":"To persist in; to penetrate","pos":"Verbo godan transitivo","example":"自分の信念を貫く。","example_es":"Mantengo mis convicciones hasta el final.","context":"信念を貫く"}
+{"level":4,"word":"培う","reading":"つちかう","es":"Cultivar; desarrollar gradualmente","en":"To cultivate; to foster","pos":"Verbo godan transitivo","example":"長年の経験で能力を培う。","example_es":"Cultivo mis capacidades con años de experiencia.","context":""}
+{"level":4,"word":"醸成","reading":"じょうせい","es":"Cultivo gradual; fomento","en":"Fostering; cultivation","pos":"Sustantivo; verbo con する","example":"信頼関係を醸成する。","example_es":"Fomento gradualmente una relación de confianza.","context":""}
+{"level":4,"word":"体現","reading":"たいげん","es":"Encarnar; plasmar","en":"Embodiment; realization","pos":"Sustantivo; verbo con する","example":"理念を行動で体現する。","example_es":"Encarno mis ideales mediante acciones.","context":""}
+{"level":4,"word":"凌駕","reading":"りょうが","es":"Superación; sobrepasar","en":"Surpassing; outdoing","pos":"Sustantivo; verbo con する","example":"予想を凌駕する成果だ。","example_es":"Es un resultado que supera las expectativas.","context":""}
+{"level":4,"word":"掌握","reading":"しょうあく","es":"Control; dominio","en":"Grasp; control","pos":"Sustantivo; verbo con する","example":"状況を掌握する。","example_es":"Domino la situación.","context":""}
+{"level":4,"word":"謀略","reading":"ぼうりゃく","es":"Estratagema; intriga","en":"Stratagem; intrigue","pos":"Sustantivo","example":"謀略を巡らす。","example_es":"Urdo una intriga.","context":""}
+{"level":4,"word":"策略","reading":"さくりゃく","es":"Estratagema; plan astuto","en":"Scheme; strategy","pos":"Sustantivo","example":"相手の策略を見抜く。","example_es":"Descubro la estratagema del adversario.","context":""}
+{"level":4,"word":"機転","reading":"きてん","es":"Ingenio; rapidez mental","en":"Quick wit","pos":"Sustantivo","example":"機転を利かせる。","example_es":"Actúo con ingenio.","context":""}
+{"level":4,"word":"泰然","reading":"たいぜん","es":"Sereno; imperturbable","en":"Calm; composed","pos":"Adverbio con と; adjetivo たる","example":"泰然と構える。","example_es":"Mantengo una actitud imperturbable.","context":""}
+{"level":4,"word":"悠然","reading":"ゆうぜん","es":"Sereno; majestuoso sin prisa","en":"Calmly; leisurely","pos":"Adverbio con と; adjetivo たる","example":"悠然と歩く。","example_es":"Camino con serenidad.","context":""}
+{"level":4,"word":"毅然","reading":"きぜん","es":"Resuelto; firme","en":"Resolute; dignified","pos":"Adverbio con と; adjetivo たる","example":"毅然とした態度を取る。","example_es":"Adopto una actitud firme.","context":""}
+{"level":4,"word":"寛容","reading":"かんよう","es":"Tolerancia; indulgencia","en":"Tolerance; generosity","pos":"Adjetivo な; sustantivo","example":"他人の意見に寛容だ。","example_es":"Es tolerante con las opiniones ajenas.","context":""}
+{"level":4,"word":"尊厳","reading":"そんげん","es":"Dignidad inherente","en":"Dignity","pos":"Sustantivo","example":"人の尊厳を守る。","example_es":"Protejo la dignidad de las personas.","context":""}
+{"level":4,"word":"節度","reading":"せつど","es":"Moderación; mesura","en":"Moderation; restraint","pos":"Sustantivo","example":"節度を保つ。","example_es":"Mantengo la mesura.","context":""}
+{"level":4,"word":"自制","reading":"じせい","es":"Autocontrol","en":"Self-control","pos":"Sustantivo; verbo con する","example":"感情を自制する。","example_es":"Controlo mis emociones.","context":""}
+{"level":4,"word":"執着","reading":"しゅうちゃく","es":"Apego obsesivo","en":"Attachment; fixation","pos":"Sustantivo; verbo con する","example":"過去に執着しない。","example_es":"No me aferro al pasado.","context":""}
+{"level":4,"word":"虚栄","reading":"きょえい","es":"Vanidad; ostentación","en":"Vanity","pos":"Sustantivo","example":"虚栄にとらわれる。","example_es":"Quedo atrapado en la vanidad.","context":""}
+{"level":4,"word":"皮肉","reading":"ひにく","es":"Ironía; sarcasmo","en":"Irony; sarcasm","pos":"Sustantivo; adjetivo な","example":"彼は皮肉を言った。","example_es":"Hizo un comentario sarcástico.","context":""}
+{"level":4,"word":"逆説","reading":"ぎゃくせつ","es":"Paradoja","en":"Paradox","pos":"Sustantivo","example":"逆説を用いて説明する。","example_es":"Explico mediante una paradoja.","context":""}
+{"level":4,"word":"婉曲","reading":"えんきょく","es":"Expresión indirecta; eufemística","en":"Indirectness; euphemism","pos":"Adjetivo な; sustantivo","example":"婉曲な表現を選ぶ。","example_es":"Elijo una expresión indirecta.","context":""}
+{"level":4,"word":"含蓄","reading":"がんちく","es":"Profundidad implícita; significado latente","en":"Implication; depth of meaning","pos":"Sustantivo","example":"含蓄のある言葉だ。","example_es":"Son palabras llenas de significado implícito.","context":""}
+{"level":4,"word":"比喩","reading":"ひゆ","es":"Metáfora; figura retórica","en":"Metaphor; figurative expression","pos":"Sustantivo","example":"比喩を使って説明する。","example_es":"Explico usando una metáfora.","context":""}
+{"level":4,"word":"修辞","reading":"しゅうじ","es":"Retórica; recurso expresivo","en":"Rhetoric; figure of speech","pos":"Sustantivo","example":"修辞を工夫する。","example_es":"Elaboro los recursos retóricos.","context":""}
+{"level":4,"word":"語彙","reading":"ごい","es":"Vocabulario; léxico","en":"Vocabulary; lexicon","pos":"Sustantivo","example":"語彙を増やす。","example_es":"Amplío mi vocabulario.","context":""}
+{"level":4,"word":"流暢","reading":"りゅうちょう","es":"Fluido (habla)","en":"Fluent","pos":"Adjetivo な","example":"流暢な日本語を話す。","example_es":"Hablo japonés con fluidez.","context":""}
