@@ -140,13 +140,13 @@
   },
   "curated_files": {
     "curated-vocabulary.jsonl": "bf71f690ca6eeaa2f216da8a30a5a67ca5d995a8",
-    "curated-grammar.jsonl": "6007ec02eb52e665208b02d0dbc55d1ed4216e5e",
+    "curated-grammar.jsonl": "74a745139aa68584aeedffe25626b3e46cdad69a",
     "curated-expressions.jsonl": "9b9548231918338cb8c15282d5d195433d353888"
   },
   "scope": "Full curriculum review reopened; selected-release approval revoked. Further semantic decisions and coverage verification required.",
   "authored": {
     "vocabulary": 1374,
-    "grammar": 134,
+    "grammar": 230,
     "expressions": 104
   }
 }
