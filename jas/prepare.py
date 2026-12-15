@@ -205,6 +205,8 @@ def reviewed(root,cfg):
         raise ValueError("Approval does not match the review snapshot")
     if data.get("approved") is not True:
         return None
+    if data.get("mode") != "curated_release_v2":
+        raise ValueError("Release approval must bind the explicit decisions and learning-unit dataset")
     units=[Unit.model_validate(row) for path in sorted(review.glob("units-*.jsonl")) for row in read_jsonl(path)]
     if not set(manifest["candidate_ids"]).issubset({u.id for u in units}):
         raise ValueError("Candidate removed without explicit drop/defer status")
@@ -217,13 +219,11 @@ def reviewed(root,cfg):
         hashes[path.name]=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
     if data.get("reviewed_files")!=hashes:
         raise ValueError("Review shard contents do not match approved Git blob hashes.")
-    if data.get("mode")=="curated_release_v1":
-        from .coverage import load_decisions
-        if "candidate-decisions.jsonl" not in data.get("curated_files", {}):
-            raise ValueError("Full candidate decisions are not included in approval hashes")
-        load_decisions(review, units)
-        from .curation import git_blob_sha
-        for name, expected in data["curated_files"].items():
-            if Path(name).name!=name or git_blob_sha(review/name)!=expected:
-                raise ValueError("Curated content changed after approval: "+name)
+    required = {"candidate-decisions.jsonl", "learning-units.jsonl"}
+    if not required.issubset(data.get("curated_files", {})):
+        raise ValueError("Approval hashes must include the decision ledger and the learning-unit dataset")
+    from .curation import git_blob_sha
+    for name, expected in data["curated_files"].items():
+        if Path(name).name != name or git_blob_sha(review / name) != expected:
+            raise ValueError("Curated content changed after approval: " + name)
     return units

@@ -5,7 +5,8 @@ import sys
 import tomllib
 from pathlib import Path
 
-from .model import Unit,validate_units,sha_file,digest
+from .coverage import materialize_release
+from .model import Unit,validate_units,digest
 from .prepare import prepare,reviewed,db_store
 from .media import Voicevox,complete_media
 from .export import build
@@ -21,8 +22,7 @@ def main():
         prepare(root,cfg,work)
         print("Review snapshot is in review/. No changes to your Anki.",flush=True)
         return 0
-    units=reviewed(root,cfg)
-    if units is None:
+    if reviewed(root,cfg) is None:
         print("Semantic curation is incomplete. Export is blocked until all candidate decisions are approved.",flush=True)
         return 0
     base=work/"curriculum.sqlite"
@@ -33,17 +33,10 @@ def main():
     snapshot=json.loads(manifest.read_text(encoding="utf-8"))
     if digest([u.model_dump() for u in original])!=snapshot["candidate_digest"]:
         raise ValueError("Local extraction cache does not match the review snapshot.")
-    from .curation import curate_release
-    units,curation_report=curate_release(root,work,units,cfg)
     approval=json.loads((root/"review/approval.json").read_text(encoding="utf-8"))
-    if approval.get("mode")=="curated_release_v1":
-        from .coverage import load_decisions, verify_decisions
-        decisions=load_decisions(root/"review",original)
-        coverage=verify_decisions(original,units,decisions)
-        print("Complete candidate coverage:",json.dumps(coverage,ensure_ascii=False),flush=True)
+    units,coverage=materialize_release(root/"review",original,approval["authored_unit_ids"])
+    print("Complete candidate coverage:",json.dumps(coverage,ensure_ascii=False),flush=True)
     ordered=validate_units(units)
-    if curation_report:
-        db_store(work/"curation-decisions.sqlite",units)
     tts=Voicevox(cfg["voicevox"],work/"media",work/"tts")
     complete_media(ordered,original,work/"media",tts)
     db_store(work/"approved.sqlite",ordered)
