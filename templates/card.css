@@ -1,0 +1,41 @@
+html, body, .card, .nightMode, .night_mode, .nightMode .card, .night_mode .card {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+.card {
+  font-family: Inter, "Noto Sans", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: center;
+  padding: 12px;
+  margin: 0;
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+}
+.jas { max-width: 680px; margin: 0 auto; padding: 22px 6px; overflow-wrap: anywhere; }
+.ja { font-family: "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; line-height: 1.6; }
+.word { font-size: clamp(34px, 8vw, 48px); font-weight: 500; margin: 0; }
+.reading { font-size: 19px; margin: 0 0 2px; }
+.sentence { font-size: clamp(22px, 5vw, 28px); font-weight: 450; }
+.answer { font-size: 26px; font-weight: 500; margin: 16px 0 2px; }
+.secondary { font-size: 17px; opacity: .75; margin: 3px 0; }
+.translation { font-size: 18px; margin: 5px 0; }
+.context { font-size: 22px; margin: 12px 0; }
+.prompt { font-size: 18px; margin: 14px 0; }
+.accent, .target, summary, .manual-audio { color: #c000ff; }
+.rule { font-size: 24px; margin: 18px 0 8px; }
+.block { margin-top: 20px; }
+.block + .block { margin-top: 14px; }
+details { margin: 24px auto 0; max-width: 560px; text-align: left; }
+summary { cursor: pointer; font-size: 16px; text-align: center; }
+.detail-row { margin: 14px 0; }
+.detail-label { font-size: 14px; opacity: .7; margin-bottom: 2px; }
+.replay-button svg circle { fill: none !important; stroke: #c000ff !important; }
+.replay-button svg path { fill: #c000ff !important; }
+.replay-button svg { width: 34px; height: 34px; }
+.manual-audio { background: #000; border: 1px solid #c000ff; border-radius: 50%; width: 34px; height: 34px; cursor: pointer; font: inherit; font-size: 15px; padding: 0; vertical-align: middle; margin: 6px; }
+.manual-audio:focus-visible, summary:focus-visible { outline: 2px solid #fff; }
+.manual-audio + audio { display: none; }
+.picture img { max-width: min(100%, 420px); max-height: 220px; width: auto; height: auto; object-fit: contain; margin: 12px 0; }
+a { color: #c000ff; }
+@media(max-width: 440px) { .jas { padding: 14px 2px; } .answer { font-size: 23px; } .block { margin-top: 14px; } }
