@@ -148,3 +148,53 @@
 {"id":"task-a21c546ca1c19153850a1ced","set":{"example_es":"No podemos predecir qué ocurrirá."}}
 {"id":"task-1a9587aaa7ecb43f16ed8394","set":{"example_es":"En cuanto me caí, supe que me había fracturado la muñeca."}}
 {"id":"task-843efb47fef5e91a787bafb5","set":{"example_es":"Desconcertado, apartó el rostro de ellos.","example_en":"Bewildered, he turned his face away from them."}}
+{"id":"task-54dfd020ab83c3a2b78c0aa9","set":{"es":"Miradas ajenas; atención de los demás; opinión pública","example_es":"Sorprendentemente, es de los que se preocupan por el qué dirán.","example_en":"Surprisingly, he is the type who worries about what others think."}}
+{"id":"task-f0c9b2c130c3c370183dedda","set":{"es":"Instinto"}}
+{"id":"task-4276c77ac5cedd60307a9f53","set":{"es":"Buenas noches (despedida antes de dormir)","example_es":"Buenas noches.","en":"Good night (bedtime farewell)"}}
+{"id":"task-4484eedcbf2c7ac14f972040","set":{}}
+{"id":"task-c62dbf0a9db159386b144a82","set":{"es":"Contraataque; contraatacar","example_es":"La araña contraataca rápidamente.","example_en":"The spider makes a swift counterattack."}}
+{"id":"task-1ccaa27644eaaacd8515c1c5","set":{}}
+{"id":"task-ac2d0cea60cf0fc08e0b1e6f","set":{"es":"Temperatura corporal","example_es":"Primero tomemos tu temperatura."}}
+{"id":"task-647e48f91e30e8c7ae44c9a2","set":{"es":"Afirmación categórica; afirmar con certeza","example_es":"Afirmaron categóricamente que eran inocentes.","example_en":"They asserted that they were innocent."}}
+{"id":"task-17b27213ca4a909a56e1f6e8","set":{"es":"Análisis; analizar"}}
+{"id":"task-55d984ac123a8e345669a7ce","set":{}}
+{"id":"task-24392ead3bcd8084806cf4c5","set":{"es":"Rechazo; rechazar"}}
+{"id":"task-b2fbaa6d7f5395b583734cf9","set":{"es":"Impotente; sin poder; impotencia"}}
+{"id":"task-dc0010488fde81b8ebc2eef2","set":{"reading":"シャワー","es":"Ducha","example_es":"¿Dónde está la ducha?","example_en":"Where is the shower?"}}
+{"id":"task-062562ab22cf4eb3c592deef","set":{"es":"Varias decenas; decenas de","en":"Several tens; dozens of","example_es":"Varias decenas de personas se reunieron frente a la estación.","pos":"Numeral · Modificador con の"}}
+{"id":"task-a869855b2596c466cbd3975e","set":{"es":"Camino de vuelta; camino a casa"}}
+{"id":"task-9d9c884fe84de3f2ba49803c","set":{"es":"Agradable; placentero; confortable","pos":"Adjetivo い","example_es":"Salgo de la habitación y siento una brisa agradable.","example_en":"I step out of the room and feel a pleasant breeze."}}
+{"id":"task-eef4489c3b31051bcac36757","set":{"example_es":"Una taza de té negro, por favor.","example_en":"A cup of black tea, please."}}
+{"id":"task-81b870034ab818f546f80aa4","set":{"example_es":"La temperatura baja."}}
+{"id":"task-9340aea5ae3ed6a484f11efc","set":{"es":"Tierra; suelo; vasta extensión de tierra"}}
+{"id":"task-96692b42166d5c46300518da","set":{}}
+{"id":"task-ef90703d4a11efe5eb8a8448","set":{"es":"Respuesta; contestación; responder","example_es":"Su respuesta tonta sorprendió a todos."}}
+{"id":"task-0b0de1d187ee13682cb9317e","set":{"es":"Junto al oído; cerca de la oreja"}}
+{"id":"task-c6abadef6f806abe1ab33508","set":{"es":"Esclarecimiento; salir a la luz; quedar confirmado"}}
+{"id":"task-ef2fad17dddc26fc9bc193b9","set":{"es":"Palabras y acciones; conducta verbal y física","example":"このような言動はカスタマーハラスメントに該当する可能性があります。","example_es":"Este tipo de palabras y acciones puede constituir acoso por parte de clientes.","example_en":"Such words and actions may constitute harassment by customers."}}
+{"id":"task-e2d8e03ae9688d8e111a493d","set":{}}
+{"id":"task-5d1fc531441ae0c13636ebf5","set":{"es":"Padre (tratamiento muy respetuoso)","en":"Father (very respectful)","example_es":"Transmítale también mis saludos a su padre, por favor."}}
+{"id":"task-19ed01d00e9357b9fe7a9ab1","set":{}}
+{"id":"task-b858d38b0783d6361fb96479","set":{}}
+{"id":"task-546cabf8a9058bcdade6dee2","set":{"es":"De vez en cuando; ocasionalmente"}}
+{"id":"task-b666bb02e149ab74925678a3","set":{"es":"Diosa","nuance":"自由の女神 es el nombre japonés de la Estatua de la Libertad."}}
+{"id":"task-48f2a22c8397f4d3093d6ac8","set":{"es":"Desenlace; final; conclusión","example_es":"La historia se acercaba a su desenlace."}}
+{"id":"task-e1031eeeb481966b449606d7","set":{"reading":"バッグ","es":"Bolso; bolsa; cartera","en":"Bag; handbag","example_es":"Abra su bolso, por favor."}}
+{"id":"task-066a49246eb7ff98258ce2a6","set":{"es":"Demasiado tarde; pérdida de la oportunidad","example_en":"It's already too late."}}
+{"id":"task-f2384ec7abc691ca06c785bb","set":{"reading":"ハンカチ","es":"Pañuelo de tela"}}
+{"id":"task-c4f5f3697943571ddeab2edf","set":{"es":"Mirada; expresión de los ojos","example_es":"Ese hombre tiene una mirada desagradable."}}
+{"id":"task-369c0bb1549591b85f2ec504","set":{"es":"Por así decirlo; en cierto sentido","example_es":"Es mi amigo más cercano, por así decirlo, un hermano.","example_en":"He's my closest friend, a brother, so to speak."}}
+{"id":"task-f28dab41744fccfcc0317624","set":{"reading":"アイデア","es":"Idea"}}
+{"id":"task-0ea00a6fa8ac8999931a6e2d","set":{"es":"Ayuda; asistencia"}}
+{"id":"task-2ee5acaab4615ab2440be763","set":{"es":"Tesoro; objeto muy preciado","example_es":"No se sabe dónde se escondió el tesoro.","example_en":"It is not known where the treasure was hidden."}}
+{"id":"task-03c49317e635eaa8e63cee30","set":{"es":"Provocación; provocar","en":"Provocation; incitement","example_es":"Pensaba que tenías intención de provocar a Tom."}}
+{"id":"task-11d7829b5b39040583f66eb1","set":{"es":"Estar harto; sentirse hastiado","en":"To be fed up; to be sick of"}}
+{"id":"task-15eb906fb2795844d0345180","set":{"example_es":"Esta computadora es potente, eficiente y fácil de usar."}}
+{"id":"task-0f3d20c768500865339c28e7","set":{"reading":"ヒーロー","es":"Héroe"}}
+{"id":"task-484ed981436ac92311abcccc","set":{"es":"Voz baja; susurro"}}
+{"id":"task-ff76b497e64803c3fbed96c8","set":{"es":"Equipamiento; equipar","example_es":"El barco estaba equipado con radar."}}
+{"id":"task-eec48c05194f960a1a090734","set":{}}
+{"id":"task-e5c56e30f14e9c326f6b76a7","set":{"example_es":"Pagaré con cheque."}}
+{"id":"task-f764d2e8de634cfb35310c0b","set":{"es":"Unidad militar; tropa; destacamento","example_en":"The unit was wiped out."}}
+{"id":"task-ed9dd420ef300bfd8f9a0239","set":{"es":"Rehén","en":"Hostage"}}
+{"id":"task-399094b7536e99da974b441d","set":{"es":"Varias horas; unas horas","example_es":"La tormenta no amainó durante varias horas."}}
