@@ -98,3 +98,53 @@
 {"id":"task-c9d21de899f0270733702322","set":{"es":"Cartón corrugado; caja de cartón","example_es":"Y también hicimos un castillo de cartón, ¿verdad?","pos":"Sustantivo","variant":"ダンボール"}}
 {"id":"task-da8acef64c533f61216eba1d","set":{"es":"Aniversario; día conmemorativo","example_es":"Hoy es el aniversario de boda de mis padres."}}
 {"id":"task-eedeaeffa44337009498f180","units":[{"id":"src-285dd6c5e598a3e0edb1d5b8","es":"Pronóstico del tiempo; previsión meteorológica","example_es":"Para mañana se pronostica lluvia."}],"remove":["src-f8713d9ca5819a3d81dda757"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-aabd5b30afb6c69b46109cc4","set":{"es":"Reunión","example_es":"La reunión empezó a las nueve de la mañana."}}
+{"id":"task-adb0388a323bd4bb43373edf","set":{"es":"Máximo; como mucho (coloquial)","example_es":"Bueno, el arroz frito cuesta como máximo unos 900 yenes, ¿no?","pos":"Sustantivo · Adverbio"}}
+{"id":"task-69449b74e22a16d9121723e4","set":{"es":"Público; público en general","example_es":"Buscó un teléfono público."}}
+{"id":"task-4f8d7705b9a99e3454c1852e","set":{"es":"Formación en fila; alinearse","example_es":"Vayan al gimnasio y formen una fila."}}
+{"id":"task-a24cd04bea8c53ee2d76cc3a","set":{"es":"Lógico; racional","example_es":"Es una persona lógica."}}
+{"id":"task-c5f06d48e994ab752a093a3b","set":{"es":"Cultura general; formación cultural","example_es":"Es una persona muy culta, ¿verdad?"}}
+{"id":"task-5828a9dba4e836424d087306","set":{"es":"Recursos humanos; asuntos de personal","example_es":"Él se encarga de los asuntos de personal."}}
+{"id":"task-08db3088a66100717e500edf","units":[{"id":"src-4b89d53244d60e37d24de371","es":"Saltear; sofreír","example_es":"A continuación, saltee las verduras, por favor."}],"remove":["src-56beee391b98f8c30008163c"],"reason":"Consolidated overlapping meanings and orthographic variants; preserved distinct senses."}
+{"id":"task-a329ecbfd2b4e2bae6e9a36b","set":{"es":"Número uno; el mejor","example_es":"Por ahora, el mejor está entre estos, ¿no?","pos":"Sustantivo"}}
+{"id":"task-8c631ae2f1a93dbd669ab745","set":{"es":"Plástico","example_es":"Este vaso es de plástico.","pos":"Sustantivo"}}
+{"id":"task-e9b0e36c74d6444ceb0b9eb3","set":{"es":"Exceso; hacer algo en exceso","example_es":"Por favor, no te excedas.","pos":"Sustantivo · Verbo con する","pattern":"やり過ぎる"}}
+{"id":"task-fc9901a6c4548ab32dcb2182","set":{"es":"Okinawa (prefectura japonesa y ciudad del mismo nombre)","example_es":"Sí, el mar de Okinawa era precioso.","pos":"Nombre propio"}}
+{"id":"task-5d64667b64fc42292198ecbc","set":{"es":"Seguir a; ocupar el puesto siguiente","example_es":"Obtuvo unos resultados excelentes, solo por detrás del primero."}}
+{"id":"task-6d370a011f8db206876bb31d","set":{"es":"Artista del espectáculo; humorista","example_es":"Sí, ese es el contenido principal, y al final el humorista escribe el texto de la faja del libro.","pos":"Sustantivo"}}
+{"id":"task-b2f02f46f83efba415cd441a","set":{"es":"Entrenador; instructor; entrenar","example_es":"La instrucción del nuevo entrenador era estricta."}}
+{"id":"task-04b06fbae0d1b4ba37e3c238","set":{"es":"Dando una vuelta completa; alrededor","example_es":"O sea, que da una vuelta completa, ¿verdad?","pos":"Adverbio"}}
+{"id":"task-d131b6ad56fed509dc5efa21","units":[{"id":"src-8bd8238517241b0571995189","es":"Shinkansen; tren de alta velocidad japonés","example_es":"Fui a Kioto en el tren bala."}],"remove":["src-c06f60ac7d35723a1eacc322","src-cd1f5cb7056ebdef412d9fb3"],"reason":"Consolidated overlapping meanings and orthographic variants; preserved distinct senses."}
+{"id":"task-1cff38c47c458535c63770de","set":{"es":"Texto principal; cuerpo del texto","example_es":"Lee atentamente el texto y responde, por favor."}}
+{"id":"task-80217991412fb97c21411e55","set":{"es":"Manejar; gestionar; comercializar","example_es":"En este establecimiento no vendemos bebidas alcohólicas."}}
+{"id":"task-0677a9430758f878ad509c66","units":[{"id":"src-6797b28eed2cd7d0eb319b60","es":"Cuenco de arroz; taza de té","example_es":"Serví arroz en el cuenco.","variant":"茶碗"}],"remove":["src-ab179f74899ab88d28d20729"],"reason":"Consolidated overlapping meanings and orthographic variants; preserved distinct senses."}
+{"id":"task-7206d4d6ed9dca53a122406e","set":{"es":"En la ciudad; zona céntrica","example_es":"Me encontré con ella en la ciudad."}}
+{"id":"task-e3b857ac0662eb55f4b7690e","set":{"es":"Notificación formal; aviso; declaración","example_es":"Presenté el aviso de cambio de domicilio en la oficina de correos.","pos":"Sustantivo · Sufijo"}}
+{"id":"task-89517a52f8b09d92572c3fc3","set":{"es":"Acostumbrar; habituar; adaptar","example_es":"Es mejor sumergirse después de acostumbrar el cuerpo a la temperatura del agua."}}
+{"id":"task-59b247798d96007e9b86e3a2","set":{"es":"Dar la vuelta; poner del revés","example_es":"Le dio la vuelta al papel."}}
+{"id":"task-f027add0e5bfc61d97ba6966","set":{"es":"Reducción de duración o longitud; acortar","example_es":"Hoy reduciremos la clase a una hora."}}
+{"id":"task-4ecb938f4c9e8d842effbfb4","set":{"es":"Uno por uno; de uno en uno","example_es":"Bien, veámoslos uno por uno.","pos":"Expresión adverbial"}}
+{"id":"task-36c7eb8736f0a3cc8b456229","set":{"es":"Circuito","example_es":"El circuito electrónico de la computadora se averió."}}
+{"id":"task-781ab6418460ab0c3b5f70f2","units":[{"id":"src-4ddb374c3e23dc73d5b0cb07","es":"Tener muchísima hambre","example_es":"Tengo muchísima hambre.","pos":"Adverbio mimético · Adjetivo な","context":"お腹がぺこぺこ","variant":"ペコペコ","en":"Very hungry; famished"},{"id":"src-68d6b3fbbdd7d67a3ee9ee7c","es":"Hacer reverencias serviles; mostrarse sumiso","example_es":"Se deshace en reverencias ante su jefe.","pos":"Adverbio mimético · Verbo con する","context":"上司にぺこぺこする","en":"To kowtow; to act obsequiously","example_en":"He is kowtowing to his boss."}],"remove":["src-0bdb7e66e5cfd589d7e871ef"],"reason":"Consolidated overlapping meanings and orthographic variants; preserved distinct senses."}
+{"id":"task-8a3005dfef04259549209024","set":{"es":"Voluntario; por iniciativa propia; autónomo","example_es":"Los estudiantes organizaron por iniciativa propia una sesión de estudio."}}
+{"id":"task-b61ca681fb8dd467a68055f0","set":{"es":"Asiento del conductor","example_es":"La luz está junto al asiento del conductor, así que tendré que ir hasta allí a apagarla.","pos":"Sustantivo","example_en":"The light is by the driver's seat, so I'll have to go over there to turn it off."}}
+{"id":"task-5e1403529b2cdbfcee059430","set":{"es":"Principio; regla general","example_es":"Por regla general, no se permiten cancelaciones.","pos":"Sustantivo"}}
+{"id":"task-3a27ead5690f77cc1dec6970","set":{"es":"Innecesario; superfluo","example_es":"Elimina los archivos innecesarios, por favor."}}
+{"id":"task-a41ba38c980690b206bc1f6c","set":{"es":"Vil; mezquino; codicioso","example_es":"Es muy codicioso con el dinero, ¿verdad?"}}
+{"id":"task-266014c0e4cdd61d30d79b9b","set":{"es":"Acidez; sabor ácido","example_es":"Y con esto quiero añadir un toque de acidez.","pos":"Sustantivo"}}
+{"id":"task-588ad2ee23b32acdbd08a659","set":{"es":"Territorio","example_es":"A partir de aquí comienza el territorio del país vecino."}}
+{"id":"task-cdc6ee11b0f7d77d6808877b","units":[{"id":"src-210f8b3c0f979d5b95d0b4f0","es":"Sección de ventas; departamento de una tienda","example_es":"¿Dónde está la sección de calzado?","variant":"売場"}],"remove":["src-afe8a6797216a2a1cc04b954"],"reason":"Consolidated overlapping meanings and orthographic variants; preserved distinct senses."}
+{"id":"task-ec5da9d5f798ddb3bd7f635a","units":[{"id":"src-68e738db8d6edbd7d3997940","es":"Pequeña cantidad; poca cantidad","example_es":"Se añade una pequeña cantidad de brandy a la crema batida.","pos":"Sustantivo · Modificador con の","variant":"小量"}],"remove":["src-2fa9ea6a75b74d8ad37c11c8","src-c4b2efe8cf78eafc596b82d6"],"reason":"Consolidated overlapping meanings and orthographic variants; preserved distinct senses."}
+{"id":"task-8a928785494198f71501b292","set":{"es":"Dólar","example_es":"Esta ropa costó 300 dólares.","pos":"Sustantivo"}}
+{"id":"task-83dcf5272eb514336c5edcc8","set":{"es":"Larga distancia; largo recorrido","example_es":"Con los autobuses de larga distancia, pienso en cosas como el dolor de espalda.","pos":"Sustantivo"}}
+{"id":"task-4dbb8befb0cc08ac90df486c","units":[{"id":"src-02d7c9e987e71e5c83c6156d","es":"Gastos de estudios; matrícula","example_es":"Trabajó a tiempo parcial para pagar sus estudios."}],"remove":["src-95d3cc6c49b77a3c6f8f48cf"],"reason":"Consolidated overlapping meanings and orthographic variants; preserved distinct senses."}
+{"id":"task-4b77bce47791e0e09c19a8fe","set":{"es":"Facción; camarilla; grupo de intereses","example_es":"En esa universidad hay muchas facciones."}}
+{"id":"task-641a7c4c876a3fadeb101b26","set":{"es":"Comida china; de estilo chino","example_es":"Comimos comida china.","pos":"Sustantivo","nuance":"En el contexto gastronómico, abreviatura de 中華料理."}}
+{"id":"task-684266dd090a92ef89ab0e1f","units":[{"id":"src-499f72d5aefef0f6794a0d40","es":"Calentar; someter al calor; calentarse","example_es":"El hierro se dobla si se calienta.","pos":"Verbo con する · Transitivo · Intransitivo"}],"remove":["src-df0b9335783d2b19e58e0687"],"reason":"Consolidated overlapping meanings and orthographic variants; preserved distinct senses."}
+{"id":"task-c0c27cec0f35cd35ab08c0e0","set":{"es":"Palabra clave","example_es":"Presta atención a estas diez palabras clave y vuelve a ver el mismo video.","pos":"Sustantivo"}}
+{"id":"task-ad41e2e314aa0deab08ebcee","set":{"es":"Símbolo; emblema","example_es":"Todavía hoy es un símbolo importante de Nagoya.","pos":"Sustantivo"}}
+{"id":"task-e64bd39b82a96789a8cfc866","set":{"es":"Concurso; competición","example_es":"Si ganas este concurso, te darán un auto."}}
+{"id":"task-1b137152bf5800386faafeef","set":{"es":"Insuficiente; inadecuado","example_es":"Ese nivel de esfuerzo es insuficiente."}}
+{"id":"task-338b1a10d0e79a883802064a","set":{"es":"Dedo anular","example_es":"Lleva un anillo en el dedo anular."}}
+{"id":"task-3a118ef5cff206d361868100","set":{"es":"Nuevo periodo lectivo; nuevo semestre","example_es":"Hoy comienza el nuevo semestre."}}
+{"id":"task-b389ca8cb0a5bc0c9bdb978d","set":{"es":"Ir de compras; compras","example_es":"Su mayor placer es ir de compras.","pos":"Sustantivo · Verbo con する"}}
