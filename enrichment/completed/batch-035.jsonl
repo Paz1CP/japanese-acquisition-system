@@ -1,0 +1,50 @@
+{"id":"task-9f9106261ca78a9188ef755b","set":{"es":"Brocheta; pincho; palillo para ensartar","example_es":"Está ensartado en un pincho.","pos":"Sustantivo"}}
+{"id":"task-ace06a6f593675783e98e11d","set":{"es":"Guau, guau (ladrido); ladrar repetidamente","example_es":"El perrito está ladrando, ¿verdad?","pos":"Onomatopeya · Adverbio"}}
+{"id":"task-a07ce47560b5fd15a76df710","set":{"es":"Tableta electrónica; comprimido","example_es":"Hoy en día se imparten clases con tabletas.","pos":"Sustantivo"}}
+{"id":"task-42cafcad2c6a26639d7c3db6","units":[{"id":"src-896f5f0ee7b14981d2c26424","es":"Desplazamiento al trabajo; ir y venir del trabajo","example_es":"Cada mañana tardo treinta minutos en llegar al trabajo."}],"remove":["src-4f413c7c01cff5715e8aff90"],"reason":"Consolidated equivalent learning objectives, preserving the clearest example and relevant orthographic variants."}
+{"id":"task-47a021d44e9bfb5166834061","set":{"es":"Concurso; certamen (especialmente artístico)","example_es":"Tengo pensado participar en el concurso del próximo año."}}
+{"id":"task-611064793906b907d0316ba2","set":{"es":"Por todas partes; en todas partes","example_es":"Hay tiendas de conveniencia por todas partes."}}
+{"id":"task-e6e378475af5d761c144f489","set":{"es":"Defensa; juego defensivo","example_es":"La defensa de ese equipo es floja, ¿verdad?","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-e6a76cf54377fbc9dc342950","set":{"es":"Multitud; muchedumbre","example_es":"Se dirigió a la multitud con un micrófono."}}
+{"id":"task-8939cecadf3eb615272d5dbc","units":[{"id":"src-2c94a0e288025062f7ec3af1","es":"Cuenco grande; plato de arroz servido en un cuenco con ingredientes encima","example_es":"Comió arroz en un cuenco grande.","en":"Large bowl; donburi rice bowl dish"}],"remove":["src-11e630c86beac401a5204e7a"],"reason":"Consolidated equivalent learning objectives, preserving the clearest example and relevant orthographic variants."}
+{"id":"task-fa5f95652df1c150ec3f0f2a","set":{"es":"Filtro","example_es":"Es un filtro para eliminar el polvo.","pos":"Sustantivo"}}
+{"id":"task-4ce247337dadfe8b5bcc8f16","units":[{"id":"src-c9435195d54bab71389fae40","es":"Ceja","example_es":"Tiene las cejas gruesas, ¿verdad?"}],"remove":["src-e4c7a439aa608d74baa6fd0b"],"reason":"Consolidated equivalent learning objectives, preserving the clearest example and relevant orthographic variants."}
+{"id":"task-82be6f6d83eb9219c3128456","set":{"es":"Titular; encabezado","example_es":"El titular del periódico le llamó la atención.","example_en":"The newspaper headline caught his eye."}}
+{"id":"task-405c710a3fa7ea8e0d63ad62","set":{"es":"Presa; embalse","example_es":"Ahora hay poca agua en el embalse, ¿verdad?"}}
+{"id":"task-261b0ba0e5775b112e2bbaf2","set":{"es":"Terminar toda la comida; comérselo todo","example_es":"Bueno, todos han terminado de comerlo todo.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-3716c374168bb4b3bed01ad7","set":{"es":"Cuenta; cálculo; pago","example_es":"La cuenta, por favor.","example_en":"May I have the bill, please?"}}
+{"id":"task-4aa50820e99355249fc3403d","set":{"es":"Normal; estándar","example_es":"¿Lo ponemos en modo normal, en el estándar?","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-15dad049f0622f6b3e20cf34","set":{"es":"Arreglárselas con algo; hacer que algo esté listo a tiempo","example_es":"Me arreglé con galletas para almorzar.","en":"To make do; to get something ready in time"}}
+{"id":"task-38bb755553b3d5b53ce8774e","set":{"es":"Floristería; florista","example_es":"Mi sueño es ser florista y hacer feliz al mundo.","pos":"Sustantivo"}}
+{"id":"task-73d3772495667d2d08cba8be","set":{"es":"Este y oeste; de este a oeste","example_es":"Una avenida importante atraviesa la zona de este a oeste.","pos":"Sustantivo"}}
+{"id":"task-fc3bd3f3da7cac55efca40b7","set":{"es":"Salario por hora","example_es":"Este trabajo paga mil yenes por hora."}}
+{"id":"task-6377b437085bb51e7b1dac54","set":{"es":"Menstruación; periodo menstrual; fisiología","example_es":"Ayer me vino la regla."}}
+{"id":"task-a367036a454d114f02c4f6af","set":{"es":"Impulso; promoción; propulsión","example_es":"Esa empresa promueve el reciclaje."}}
+{"id":"task-68adb7fa465a0575ca0e0834","set":{"es":"Vacante; disponibilidad; hueco libre","example_es":"¿Hay alguna habitación disponible?","pos":"Sustantivo"}}
+{"id":"task-7778bf29cb52e78931d717a1","set":{"es":"Lápiz labial; pintalabios","example_es":"Compré un lápiz labial rojo."}}
+{"id":"task-bd78b397adcd1b6932bed3a0","set":{"es":"Último episodio; última entrega; última entrada (béisbol)","example_es":"También quiero que veas esta obra hasta el final para que llegues al último episodio.","pos":"Sustantivo"}}
+{"id":"task-3ef4985e86e5279f33fba7a3","set":{"es":"Asia","example_es":"Es un lugar popular tanto entre los asiáticos como entre los europeos y estadounidenses.","pos":"Nombre propio"}}
+{"id":"task-603e327bc4ccbada311d6771","set":{"es":"Calidad","example_es":"Bueno, creo que ya podemos esperar una buena calidad.","pos":"Sustantivo"}}
+{"id":"task-dcd63ec94c29c1731a97f965","set":{"es":"Edad avanzada; de edad avanzada","example_es":"Dejó la presidencia de la empresa debido a su edad."}}
+{"id":"task-53ea9a5a3ba75dca38aa0c91","set":{"es":"Golf","example_es":"Mi hermano mayor empezó a jugar al golf.","pos":"Sustantivo"}}
+{"id":"task-1f6bd606a04a6d22e590d66e","set":{"es":"Agotado; rendido; muy cansado","example_es":"Hoy he caminado tanto que estoy agotado.","pos":"Adverbio mimético · Adjetivo な"}}
+{"id":"task-f61038f47b82e5dc80c41fbf","set":{"es":"Tradicional; tal como antiguamente","example_es":"¿Cómo es el desayuno tradicional japonés?","pos":"Sustantivo · Modificador con の"}}
+{"id":"task-ec25e85d301e1c7ca328a73f","set":{"es":"Cintura; contorno de cintura","example_es":"Últimamente me ha aumentado la cintura.","pos":"Sustantivo"}}
+{"id":"task-ecdfb084ef00830b008be484","set":{"es":"Tienda especializada","example_es":"Esto se grabó en una tienda especializada de Shibuya, Tokio.","pos":"Sustantivo"}}
+{"id":"task-ad5ee0d62385109cf916364d","set":{"es":"Pago; cuenta pendiente","example_es":"Se me está acumulando la cuenta del bar."}}
+{"id":"task-7aa8be33009cbb3d4f806886","set":{"es":"Tsunami; maremoto (olas)","example_es":"Bueno, al final fueron aquellas imágenes del tsunami, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-050eeb8593954994756d4c14","units":[{"id":"src-86f45a63adaff908496390ce","es":"Hervir; cocer en agua","example_es":"Hierve las papas durante treinta minutos.","variant":"ゆでる"}],"remove":["src-59ab6203e00da3fd335d9c9f","src-60ce89185eb753db492a15fe"],"reason":"Consolidated equivalent learning objectives, preserving the clearest example and relevant orthographic variants."}
+{"id":"task-d7b2f700124d8491e94596dd","set":{"es":"Dango; bolitas japonesas de masa de arroz","example_es":"Uno pensaría que es un día para comer dango, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-b38366b70b405ca2ff7a8484","set":{"es":"Fresa; frutilla","example_es":"Este es un helado de fresa.","pos":"Sustantivo","variant":"苺／イチゴ"}}
+{"id":"task-a4ec1b09e8d391edaedcb332","set":{"es":"Ingrediente de un plato; componente del relleno","example_es":"Añadimos varios ingredientes y luego los cocinamos juntos.","pos":"Sustantivo"}}
+{"id":"task-c5f6b3a9e0369231c7af5e08","set":{"es":"Pata delantera","example_es":"El oso se está lavando las patas delanteras, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-966d7178ae6e1c8c239ef2ad","set":{"es":"Claro; nítido; inteligible","example_es":"Se expresa con mucha claridad."}}
+{"id":"task-c0e4af3692f3e4bb6ef6e2ed","set":{"es":"Mañana por la mañana (formal)","example_es":"Mañana por la mañana hay otra reunión a las diez."}}
+{"id":"task-bc84a59faf1fbb372a79bcfc","set":{"es":"Cordillera; cadena montañosa","example_es":"Desde la ventanilla del tren se veía una cordillera majestuosa."}}
+{"id":"task-b941709525f38b7d0eed74a3","set":{"es":"Persona pobre; pobre (sustantivo)","example_es":"A veces una persona pobre llega a hacerse muy rica."}}
+{"id":"task-8e48b9fdb98b94f8c4dd5c7a","set":{"es":"Computadora portátil; laptop","example_es":"La laptop que uso habitualmente se puede guardar aquí debajo.","pos":"Sustantivo"}}
+{"id":"task-bae424d5bf5cd15c9949f53c","set":{"es":"Inteligente; listo; astuto","example_es":"Ese perro es muy inteligente, ¿verdad?"}}
+{"id":"task-c51d5d20fdb0396b4b4f8018","set":{"es":"Sala de visitas; salón de recepción","example_es":"Acompañé al invitado a la sala de visitas."}}
+{"id":"task-4ddf67d99166727c00e64a5c","set":{"es":"Disco de vinilo; grabación; récord","example_es":"Puse un disco de jazz."}}
+{"id":"task-a31bbbaeb00997419d52d629","set":{"es":"Cereal de la familia del trigo o la cebada","example_es":"En este campo cultivamos trigo.","en":"Wheat; barley and related cereal grains","nuance":"小麦 especifica trigo; 大麦 especifica cebada."}}
+{"id":"task-69948cf49340dec7e6c6cd50","units":[{"id":"src-3825679dfdcef0df3b5bdc2a","es":"Hojas caídas; hojarasca","example_es":"Ha llegado la época de la caída de las hojas, ¿verdad?","pos":"Sustantivo"}],"remove":["src-46dcaea34c911b518325b04f"],"reason":"Consolidated equivalent learning objectives, preserving the clearest example and relevant orthographic variants."}
