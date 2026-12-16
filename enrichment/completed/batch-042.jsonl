@@ -1,0 +1,40 @@
+{"id":"task-b604041eb7990dcd58bead6f","set":{"es":"Cómoda; armario para ropa","variant":"箪笥","example_es":"Ayer compré una cómoda."}}
+{"id":"task-735e52fe126e0c13c20dbaab","set":{"es":"Temporada invernal; invierno","example_es":"Los próximos Juegos Olímpicos de Invierno serán dentro de dos años."}}
+{"id":"task-72a93332707eb4e29ae8fc1c","set":{"es":"Mensualidad de clases o enseñanza","example_es":"¿Le entregaste la mensualidad al profesor?"}}
+{"id":"task-287a69211ca6d900e7bdf8a2","set":{"es":"Fuera de los límites de la ciudad; zona exterior a la ciudad","en":"outside the city limits","example_es":"Mi abuelo acude a un hospital fuera de la ciudad."}}
+{"id":"task-30fc3a485e06d54b0f30c2db","set":{"es":"Tema; asunto","pos":"Sustantivo","example_es":"Es un tema un poco difícil, pero esforcémonos todos."}}
+{"id":"task-b669bd67522ab8aca708ebb9","set":{"es":"Fécula de papa; almidón de papa","pos":"Sustantivo","example_es":"Aquí añadimos agua a dos cucharaditas de fécula de papa."}}
+{"id":"task-ac06984dda7a262531585703","set":{"es":"Correo urgente; entrega exprés","example_es":"Quisiera enviar esto por correo urgente."}}
+{"id":"task-a29fdc4d299328c1f6e78f8d","set":{"es":"Tiempo lluvioso; condiciones de lluvia","example_es":"El partido se suspende en caso de lluvia.","example_en":"The match will be canceled in case of rain."}}
+{"id":"task-107c3ff37d87926c293fffa6","set":{"es":"Huesos de cerdo; caldo preparado con huesos de cerdo","en":"pork bones; pork-bone broth","pos":"Sustantivo","example_es":"Tiene un sabor bastante intenso. ¿La base de esta sopa es caldo de huesos de cerdo?"}}
+{"id":"task-a3b4da1968679e0b6b6da7c7","set":{"es":"Día de la Madre","pos":"Locución nominal","example_es":"Así que el regalo del Día de la Madre es un curry casero."}}
+{"id":"task-a8f188cbaf878431dbcd0a55","set":{"es":"Muy; muchísimo; extremadamente","example_es":"Es carísimo."}}
+{"id":"task-d1e77ce24740addedb18f712","set":{"es":"Excursión recreativa; paseo de ocio","example_es":"El otoño es una buena época para las excursiones."}}
+{"id":"task-b2b54bd75a57862e213e6920","set":{"es":"Subida y bajada de un vehículo; subir y bajar","example_es":"En esta estación sube y baja mucha gente."}}
+{"id":"task-27b62a9a91392944712abbb3","set":{"es":"Puesto de policía; destacamento","example_es":"No hay nadie en el puesto de policía."}}
+{"id":"task-3554f15260fa391fcbe6e313","set":{"es":"Lento; torpe; que tarda demasiado","pos":"Adjetivo い","variant":"鈍い","example_es":"Este tren es realmente lento."}}
+{"id":"task-f99ad69b42e876378a3b8dd3","set":{"es":"Germen; microbio (coloquial)","example_es":"Entraron gérmenes en la herida."}}
+{"id":"task-6a5e5716da20469ef4c020b6","set":{"es":"Hardware; componentes físicos de un equipo","example_es":"Este problema se debe a una falla de hardware."}}
+{"id":"task-3a9e73d1286090e08340cca3","set":{"es":"Pescaditos hervidos y secos, usados para preparar caldo","en":"small boiled and dried fish; dried sardines","pos":"Sustantivo","example_es":"Extraer el umami únicamente con agua y sardinas secas."}}
+{"id":"task-8477d38c5ea8f021b0c45ad6","units":[{"id":"src-87e41b3c9de2f147d2f18a1b","es":"Color; a color","en":"color; full color","pos":"Sustantivo","example_es":"¿Cuánto cuesta una copia a color?"}],"remove":["src-4a93125c87040375bc3aff13"],"reason":"Both examples use the color sense of カラー; the collar gloss was misaligned. Retained the clearer example."}
+{"id":"task-a5a2344865fe8746ac275945","set":{"es":"Mayoría de edad; persona adulta","example_es":"Al alcanzar la mayoría de edad, puedes crear un registro familiar independiente."}}
+{"id":"task-2d106dbf59f34bf6f11f3ccf","set":{"es":"Depósito de garantía de un alquiler","en":"security deposit","example_es":"Pagué el depósito de garantía del departamento.","nuance":"Se distingue de 礼金, pago de cortesía no reembolsable al propietario."}}
+{"id":"task-d62f9514c055f380cbc9f04e","set":{"es":"Aeropuerto internacional","pos":"Sustantivo","example_es":"Voy al Aeropuerto Internacional O'Hare en un Lyft."}}
+{"id":"task-0b1ba2fc47a4b337aaba1b96","set":{"es":"Municipal; administrado por la ciudad","example_es":"Mi hija asiste a una escuela municipal."}}
+{"id":"task-51fa097fa62a5b414e4c813a","set":{"es":"Habitación de estilo occidental","example_es":"Esta mesa no combina con una habitación de estilo occidental."}}
+{"id":"task-9e178dcc9871dd58addd1ae4","set":{"es":"Contaminación ambiental; daño ambiental a la población","example_es":"Nos esforzamos por reducir la contaminación ambiental."}}
+{"id":"task-2141a7ef3441fea8877783d5","set":{"es":"Matsutake; hongo aromático japonés","pos":"Sustantivo","example_es":"También hay una razón por la que los matsutake prefieren ese entorno."}}
+{"id":"task-0166080a901142947f50ab64","set":{"es":"Cortauñas","example_es":"Pásame el cortauñas, por favor."}}
+{"id":"task-7aa1f1a22e704a6f2646f528","set":{"es":"A grandes tragos; beber con avidez","pos":"Adverbio onomatopéyico","example_es":"Bebió el agua a grandes tragos."}}
+{"id":"task-0684a7f6974726f4bd9b45a4","set":{"es":"Dopamina","pos":"Sustantivo","example_es":"Muchos de ustedes han oído hablar de la dopamina, ¿verdad?"}}
+{"id":"task-1b6072b8d122a4fcba513220","set":{"es":"Ingresos; renta","example_es":"Indique aquí los ingresos del año pasado, por favor."}}
+{"id":"task-d592ae007088efa36316f963","set":{"es":"Discusión verbal; pelea de palabras","variant":"口喧嘩","example_es":"Ayer discutí con mi hermano menor."}}
+{"id":"task-d58e4016e136b3e4bbc60198","set":{"es":"Capitán de aeronave; piloto al mando","example_es":"Hubo un anuncio del capitán."}}
+{"id":"task-9057c15c703975f346515448","set":{"es":"De estilo occidental","pos":"Sustantivo · Modificador con の","example_es":"El inodoro de su casa es de estilo occidental."}}
+{"id":"task-f25923dda9608effd3e2de14","set":{"es":"Lavado de cara; lavarse la cara","example_es":"Olvidé mis artículos de aseo personal."}}
+{"id":"task-266c1b0a18a9428b59060d9b","set":{"es":"Miopía; miope","example_es":"Ella es miope."}}
+{"id":"task-645a162234cdaf673e8017ca","set":{"es":"Coreano (idioma)","pos":"Sustantivo","example_es":"Aunque tengo que estudiar español, también me interesa el coreano."}}
+{"id":"task-4c46e9a666bac1885a4fea76","set":{"es":"Mosca","variant":"蝿・蠅","example_es":"Hay una mosca volando de manera molesta."}}
+{"id":"task-39472767a55cd21ccc207682","set":{"es":"Dictado; transcripción escrita","example_es":"Todas las mañanas hacemos dictado de kanji."}}
+{"id":"task-bd2a2f2687c8ab8be0c2e4fc","set":{"es":"Periodismo","example_es":"Se especializa en periodismo."}}
+{"id":"task-5e25914f0e758f523938f06a","set":{"es":"Absurdo; ridículo; insensato","variant":"馬鹿らしい","example_es":"Es absurdo angustiarse por cosas tan pequeñas."}}
