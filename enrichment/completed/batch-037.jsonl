@@ -38,3 +38,43 @@
 {"id":"task-50a29c0b7c36a91b4c49ee69","units":[{"id":"src-4315bd077e848a32fde8b55a","es":"Encurtidos; verduras encurtidas","variant":"漬物","example_es":"Mi abuela prepara sus propios encurtidos."}],"remove":["src-4e0bdb3e3eef7e718ad80448"],"reason":"Consolidated equivalent meanings and spelling variants; retained the clearest aligned example."}
 {"id":"task-c297948dd8e0a9aba2544c0b","set":{"es":"Cierre temporal; suspensión de actividades","en":"temporary closure; suspension of business","example_es":"Mañana permaneceremos cerrados de manera excepcional."}}
 {"id":"task-31f9366ce95f1791582a390d","set":{"es":"Práctico; de utilidad real","example_es":"Todos sus inventos son prácticos."}}
+{"id":"task-6b1968ff4c601ece59a038a3","set":{"es":"Correo; servicio postal","example_es":"El correo acaba de llegar."}}
+{"id":"task-5a1a7579cbacc7790a1d3c5c","set":{"es":"Pescado asado o a la parrilla","pos":"Sustantivo","example_es":"También me gusta el pescado a la parrilla."}}
+{"id":"task-7c5933c4431ed789b852b70f","set":{"es":"Lanzamiento; publicación; lanzar al público","en":"release; to release","pos":"Sustantivo · Verbo con する","example_es":"No sé qué hacer, estoy dudando si lanzarlo."}}
+{"id":"task-512f6a0858127ce4d35be020","set":{"es":"Morder; atacar a mordiscos; aferrarse con los dientes","example_es":"El perro me mordió la mano."}}
+{"id":"task-d8663380e5cbaf0be959c258","set":{"es":"Campo abierto; pradera","example_es":"Recogimos flores en el campo."}}
+{"id":"task-b92629e9f0e89cf0e25c5c63","set":{"es":"Trigo","pos":"Sustantivo","example_es":"El trigo se utiliza en muchos alimentos."}}
+{"id":"task-f4d4ddd7db1af33c4538dbcb","set":{"es":"Paso de un año a otro; recibir el Año Nuevo","pos":"Sustantivo · Verbo con する","example_es":"Sí, después de terminar esto recibiremos el Año Nuevo."}}
+{"id":"task-e0978e6316de076fb58845fa","set":{"es":"Cierre; conclusión; unión o nudo","example_es":"Pronunció un discurso para cerrar la reunión."}}
+{"id":"task-e5110ce4532e939686fb9ef1","units":[{"id":"src-c0b21c437c551887460eb330","es":"Farmacia","example_es":"Compré gotas para los ojos en la farmacia."}],"remove":["src-056fdb8f67c0a7e841cb1986"],"reason":"Merged equivalent lexical objectives; retained a representative example."}
+{"id":"task-86a5af81a5f1faf4b8ea6324","set":{"es":"Económico; de bajo precio","pos":"Adjetivo な · Sustantivo","example_es":"También es posible tener una vivienda en un entorno tranquilo a un precio relativamente bajo."}}
+{"id":"task-5a6e77259a50d4b3a757191a","set":{"es":"Especialidad académica; especializarse en","en":"academic major; specialization; to major in","example_es":"En la universidad me especialicé en física."}}
+{"id":"task-d41e6ae234df064e9ea70390","set":{"es":"Sabor salado; salinidad del sabor","pos":"Sustantivo","example_es":"Después de comerlo todo, noté que el sabor salado era bastante intenso."}}
+{"id":"task-208760198d42a48bc5ae5b58","set":{"es":"Auditorio; salón de actos","example_es":"Reúnanse todos en el auditorio, por favor."}}
+{"id":"task-bcad0f115664b407fa129c97","set":{"es":"Iniciación; ingreso como discípulo; introducción a una disciplina","en":"initiation; entering a school as a disciple; introduction","pos":"Sustantivo · Verbo con する · Intransitivo","example_es":"Ingresé como aprendiz en una escuela de sumo."}}
+{"id":"task-22cfe769fc3464abd2996a91","set":{"es":"Gesto corporal; gesticulación","example_es":"Me lo explicó acompañando sus palabras con gestos."}}
+{"id":"task-ea69fb51de73d54815e547c6","set":{"es":"Identificador con el nombre; gafete","example_es":"Los estudiantes llevan identificadores con su nombre dentro de la escuela."}}
+{"id":"task-f5af1608089252e6b2ac500b","set":{"es":"Gobierno en el poder; poder político","example_es":"Hubo un cambio de gobierno."}}
+{"id":"task-117bb6be68ee5d9b185d2767","set":{"es":"Pañuelo ligero; fular","pos":"Sustantivo","example_es":"La tela de un pañuelo es más fina que la de una bufanda de abrigo."}}
+{"id":"task-c0e11ffa5962c006ba1bdb0d","set":{"es":"Chimenea; conducto de humo","example_es":"Sale humo de la chimenea de la fábrica."}}
+{"id":"task-9dd35d360a13dcf2e2be8905","set":{"es":"De estilo occidental","example_es":"Vivo en una casa de estilo occidental."}}
+{"id":"task-7b4747c5ff156a545ae1523c","units":[{"id":"src-4b94a2fb691f6132286c367d","es":"Opinión pública (lectura よろん)","example_es":"La opinión pública se opone a la nueva ley."},{"id":"src-ba26cffc8a9a83456fa4276c","es":"Opinión pública (lectura alternativa せろん)","example_es":"La opinión pública está de tu lado."}],"remove":[]}
+{"id":"task-c3e4087f20fd13d926c51cf0","set":{"es":"Áspero; rugoso; granuloso","pos":"Adverbio onomatopéyico · Adjetivo な · Verbo con する","example_es":"El escritorio está áspero por el polvo arenoso."}}
+{"id":"task-0f61b125c9b456a203e3a3b3","set":{"es":"Llegar al final de una vía; chocar con algo; encontrarse con un obstáculo","example_es":"Al llegar al final de la calle, gira a la derecha."}}
+{"id":"task-183c7ed95fb3567da67e06e8","set":{"es":"Sobrina","example_es":"Mi sobrina tiene tres años.","example_en":"My niece is three years old."}}
+{"id":"task-a91505add30b975cc21b95a5","set":{"es":"Informal; casual","pos":"Adjetivo な · Sustantivo","example_es":"Es una manera informal de decirlo."}}
+{"id":"task-c22c54a96f3bd9b751d1ad86","set":{"es":"Público; espectadores","example_es":"El estadio estaba lleno de espectadores."}}
+{"id":"task-95e4bfeaa4dde3242daddc2c","set":{"es":"Sala de espera confortable; salón lounge","pos":"Sustantivo","example_es":"Como era de esperar de la sala VIP de ANA, no quiero marcharme."}}
+{"id":"task-f98f83aca902ec7484897233","set":{"es":"Las cuatro estaciones del año","pos":"Sustantivo","example_es":"En Japón hay cuatro estaciones."}}
+{"id":"task-196528e7c335fcbb58c9ddcb","set":{"es":"Sureste","example_es":"Se ve la luna hacia el sureste."}}
+{"id":"task-99196be24a2e7e64ec7e85c3","set":{"es":"Nombre y apellido; nombre completo (formal)","example_es":"Escriba aquí su dirección y su nombre completo."}}
+{"id":"task-267c25f1763d9a85f4490550","set":{"es":"Perder un medio de transporte por llegar tarde","en":"to miss a train, bus, etc.","example_es":"Me quedé dormido y perdí el tren bala."}}
+{"id":"task-765d723f62e4b34ac3bafef4","set":{"es":"Chequeo médico; examen de salud","pos":"Sustantivo","example_es":"¿Sueles hacerte chequeos médicos?"}}
+{"id":"task-ac9618fae72807478be12369","set":{"es":"Ingresos anuales","example_es":"El importe de los impuestos varía según los ingresos anuales."}}
+{"id":"task-b907ff6bac2228b16bfd3f2f","set":{"es":"Autonomía; iniciativa propia","pos":"Sustantivo · Modificador con の","example_es":"Ese deportista empezó a entrenar por su cuenta.","example_en":"That athlete started training independently."}}
+{"id":"task-163690709fd3a02717212683","set":{"es":"Contenedor; recipiente","pos":"Sustantivo","example_es":"Pongamos este recipiente sobre la mesa."}}
+{"id":"task-0a3eaff07eb0eef5a55ee0b7","units":[{"id":"src-5ad51644f9ce0dcbe84e8405","es":"Paso peatonal; cruce de peatones","example_es":"Allá hay un paso peatonal."}],"remove":["src-ee91a55519f55b46069902fc"],"reason":"Merged equivalent lexical objectives; retained a representative example."}
+{"id":"task-8a018fbc54ecde654b2bb716","set":{"es":"Humor","example_es":"Ella tiene sentido del humor."}}
+{"id":"task-944216bc6225d78954149def","set":{"es":"Palomitas de maíz","pos":"Sustantivo","example_es":"Hay palomitas de muchos sabores, ¿verdad?"}}
+{"id":"task-31bf56a78027281e3fd1c29b","set":{"es":"Hijo menor; el menor de los hermanos","example_es":"Es el menor de cinco hermanos."}}
+{"id":"task-61d01d4da3e1aa11233045be","set":{"es":"Pie de una montaña; falda de una montaña","variant":"麓","example_es":"Vive al pie de una montaña."}}
