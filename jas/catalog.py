@@ -103,6 +103,14 @@ class Catalog:
         lex=Lexicon(load_jmdict(dictionaries["jmdict_en"]),wanted,
                     load_jmdict(dictionaries["jmdict_es"]))
         ranks={k:frequency(dictionaries[k]) for k in ("jiten","jpdb","bccwj")}
+        # Normalize source readings before retaining media references as well as
+        # before deduplication, so corrected readings can reuse native audio.
+        repaired = 0
+        for u in raw:
+            before = u.reading
+            lex.complete(u)
+            repaired += bool(before and before != u.reading)
+        print(f"Source readings repaired: {repaired}", flush=True)
         pairs=consolidate(raw,authored,lex,ranks)
         with self.db:
             for table in ("units","media","metadata","imports"):

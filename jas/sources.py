@@ -80,7 +80,7 @@ def pick(fields, key):
 MORE = {
     "word": ("Vocabulary Kanji", "Word Kanji", "Japanese Word", "Word Japanese", "Kanji", "Vocabulary Expression", "Vocab Word", "Word Form", "Head Word", "Lemma"),
     "reading": ("Vocabulary Kana", "Vocabulary Furigana", "Word Kana", "Vocab Furigana", "Word Furigana", "Word Reading Kana", "Word Pronunciation", "Kana Reading", "Yomi"),
-    "en": ("Vocabulary English", "Word English", "Word Definition", "Word Meaning EN", "Meaning EN", "English Meaning", "English Definition", "Gloss", "Translation", "Meaning English", "Word Gloss"),
+    "en": ("Glossary", "Vocabulary Glossary", "Word Glossary", "Vocabulary Definition", "Vocabulary English Meaning", "Vocabulary English", "Word English", "Word Definition", "Word Meaning EN", "Meaning EN", "English Meaning", "English Definition", "Gloss", "Translation", "Meaning English", "Word Gloss"),
     "es": ("Word Spanish", "Spanish Meaning", "Spanish Definition", "Significado", "Significado Español", "Word Meaning Spanish"),
     "example": ("Sentence 1", "Sentence1 Japanese", "Example 1", "Example Sentence 1", "Example Japanese", "Sentence Japanese 1", "Sentence Kanji", "Sentence 1 Japanese", "Sentence Text", "Sentence Furigana", "Example Sentence Japanese"),
     "example_en": ("Sentence English 1", "Sentence 1 English", "Sentence1 Translation", "Sentence Translation 1", "Sentence Meaning 1", "Sentence 1 Translation", "Example English", "Example Sentence English", "Example 1 English", "English Sentence", "Example Meaning EN"),
@@ -124,6 +124,7 @@ def extract_collection(package, work, source, store, package_hash):
     col = Collection(str(db))
     rows, unmapped = [], Counter()
     missing_fields = Counter()
+    populated_source_fields = Counter()
     mappings = source.get("fields", {})
     excluded_notes = source.get("exclude_notes", {})
     language = source.get("language", "en")
@@ -132,7 +133,10 @@ def extract_collection(package, work, source, store, package_hash):
         ids = col.db.list("select id from notes order by id")
         for position, nid in enumerate(ids, 1):
             note = col.get_note(nid)
-            f = field_map(dict(note.items()))
+            original_fields = dict(note.items())
+            populated_source_fields.update(k for k, v in original_fields.items()
+                                           if plain(v) or SOUND.search(v or "") or IMAGE.search(v or ""))
+            f = field_map(original_fields)
             def get(k):
                 if k in mappings:
                     return f.get(re.sub(r"[^a-z0-9]", "", mappings[k].lower()), "")
@@ -169,6 +173,12 @@ def extract_collection(package, work, source, store, package_hash):
             raise ValueError(f"{package.name}: {details}. Map the fields in config.toml; no notes silently discarded.")
         if not rows:
             raise ValueError(f"{package.name}: no mapped Japanese notes")
+        # Every selected English source is a vocabulary deck with meanings.
+        # A completely empty target field indicates a mapping failure, not an AI job.
+        if language == "en" and missing_fields["missing:en"] == len(rows):
+            raise ValueError(f"{package.name}: no English meanings mapped. "
+                             f"Populated source fields (name: count): {dict(populated_source_fields)}. "
+                             "Set the correct en field in config.toml before enrichment.")
     finally:
         col.close()
     print(f"{source['name']}: {len(rows)} notes; missing fields: {dict(missing_fields)}", flush=True)
@@ -260,8 +270,21 @@ class Lexicon:
     def complete(self, u):
         if u.kind not in {"vocabulary","expression"}:
             return
-        if not u.reading and len(self.readings[u.word]) == 1:
-            u.reading = next(iter(self.readings[u.word]))
+        known = self.readings[u.word]
+        # Some source fields contain the same kana twice (e.g. visible reading
+        # plus pitch-accent representation). Repair only a dictionary-confirmed
+        # duplicate; do not shorten genuine reduplication such as いろいろ.
+        current = kana(u.reading)
+        half = current[:len(current)//2]
+        if (half and current == half + half and current not in known
+                and (half in known or (is_reading(u.word) and kana(u.word) == half))):
+            u.reading = half
+        elif not u.reading and len(known) == 1:
+            u.reading = next(iter(known))
+        elif (u.id.startswith("src-") and half and current == half + half
+              and current not in known and kana(u.word) != current):
+            # Unknown or genuinely ambiguous readings are left for linguists.
+            u.issues = sorted(set(u.issues + ["review:possible_repeated_reading"]))
         pos = self.pos[(u.word, kana(u.reading))]
         if not u.pos and len(pos) == 1:
             u.pos = pos_label(next(iter(pos)))

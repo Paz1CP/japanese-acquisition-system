@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 from jas.catalog import Catalog, tasks_for
 from jas.model import Unit, dump_jsonl
-from jas.sources import Lexicon, reading_text, written
+from jas.sources import Lexicon, reading_text, written, field_map, pick
 from jas.transform import consolidate, exact_match
 
 def unit(uid, **kwargs):
@@ -17,6 +17,42 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(reading_text("食[た]べる"),"たべる")
         self.assertEqual(reading_text("推[すい] 薦[せん]"),"すいせん")
         self.assertEqual(written("食[た]べる"),"食べる")
+
+    def test_core_glossary_mapping(self):
+        fields = field_map({"Word":"季節","Reading":"きせつ","Glossary":"season",
+                            "Sentence-English":"My favorite season is spring."})
+        self.assertEqual(pick(fields,"en"),"season")
+        self.assertEqual(pick(fields,"example_en"),"My favorite season is spring.")
+
+    def test_dictionary_confirmed_repeated_reading(self):
+        lex = Lexicon([], {"季節","色々","柿"})
+        lex.readings["季節"].add("きせつ")
+        lex.readings["色々"].update(("いろいろ","いろ"))
+        lex.readings["柿"].add("かき")
+        for word,reading,expected in (("季節","きせつきせつ","きせつ"),
+                                      ("柿","かきかき","かき"),
+                                      ("色々","いろいろ","いろいろ"),
+                                      ("ますます","ますます","ますます")):
+            u=unit("src-fixture",word=word,reading=reading,audio="native.mp3")
+            lex.complete(u)
+            self.assertEqual(u.reading,expected)
+            self.assertEqual(u.audio,"native.mp3")
+        u=unit("src-unknown",word="架空",reading="かくうかくう")
+        lex.complete(u)
+        self.assertEqual(u.reading,"かくうかくう")
+        self.assertIn("review:possible_repeated_reading",u.issues)
+
+    def test_repaired_reading_deduplicates_before_tasks(self):
+        lex=Lexicon([], {"季節"})
+        lex.readings["季節"].add("きせつ")
+        a=unit("src-a",word="季節",reading="きせつきせつ",en="season",es="",
+               example="季節が変わる。",example_es="")
+        b=unit("src-b",word="季節",reading="きせつ",en="season",es="Estación",
+               example="季節が変わる。",example_es="Cambia la estación.")
+        rows=consolidate([a,b],[],lex,{})
+        self.assertEqual(len(rows),1)
+        self.assertEqual(rows[0][0].reading,"きせつ")
+        self.assertEqual(rows[0][0].es,"Estación")
 
     def test_latin_abbreviation_requires_japanese_reading_and_matching_example(self):
         jr = unit("jr", word="ＪＲ", reading="じぇいあーる", example="通勤にJRを使う。")
