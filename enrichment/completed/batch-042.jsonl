@@ -78,3 +78,43 @@
 {"id":"task-70cfe824b8b50d875ba75df8","set":{"es":"Administrado por el Gobierno Metropolitano de Tokio","example_es":"Este hospital depende del Gobierno Metropolitano de Tokio."}}
 {"id":"task-ec674856c14d4fd1d6144251","set":{"es":"Odontología; especialidad dental","example_es":"Es odontólogo."}}
 {"id":"task-fe227a9cff646cfe459deb0f","set":{"es":"Tuberculosis","example_es":"Antiguamente muchas personas morían de tuberculosis."}}
+{"id":"task-05901f9e7c016e57fb379c28","set":{"es":"Balanza; báscula","variant":"秤","example_es":"Uso una balanza cuando preparo un pastel."}}
+{"id":"task-bf9365b35b0d6267280ed8ac","set":{"es":"Centro de la ciudad; zona céntrica","pos":"Sustantivo","example_es":"Al parecer, el centro no suele ser tan peligroso siempre que no vayas a lugares oscuros."}}
+{"id":"task-f3ca00e605d1f51a0bed0f86","set":{"es":"Plantación de arroz; trasplante de plántulas de arroz","example_es":"Mayo es la temporada de plantación del arroz."}}
+{"id":"task-ba388e85293fa95319a4d3bf","set":{"es":"Comunismo","example_es":"Ese es un país comunista."}}
+{"id":"task-473f6c4e75524a405c084201","set":{"es":"Pelar; quitar la cáscara o la piel","pos":"Verbo godan · Transitivo","variant":"剥く","example_es":"Pelé la zanahoria."}}
+{"id":"task-1cfa7a4c73f61d3826d3fcc7","set":{"es":"Gobierno Metropolitano de Tokio; sede de dicho gobierno","en":"Tokyo Metropolitan Government; its headquarters","example_es":"Aquel edificio alto es la sede del Gobierno Metropolitano de Tokio."}}
+{"id":"task-26983635bca4a2b3dbb8ee41","set":{"es":"Día festivo; feriado (originalmente festividad ritual)","example_es":"En nuestra empresa no trabajamos los días festivos."}}
+{"id":"task-50f85b74796cd50fb8390152","set":{"es":"Escribir; redactar una obra; ser autor de","example":"彼は日本の歴史についての本を著しました。","example_es":"Escribió un libro sobre la historia de Japón.","example_en":"He authored a book about the history of Japan."}}
+{"id":"task-29df7639c03fef9918858d68","set":{"es":"Boleto de transporte; billete de tren o autobús","example_es":"Procura no perder el boleto."}}
+{"id":"task-3d012d2fa892ca6fe1bd98dc","set":{"es":"Hoja de shiso verde; hoja de perilla","pos":"Sustantivo","example_es":"Retira los tallos de diez hojas de shiso y pícalas finamente."}}
+{"id":"task-2158ec0bf5db71321d2eae9f","set":{"es":"Abedul blanco japonés","pos":"Sustantivo","example_es":"Estas marcas oscuras son características del abedul blanco."}}
+{"id":"task-f5162d61ba01124504cb1d94","set":{"es":"Párrafo","en":"paragraph","example_es":"Lee el siguiente párrafo, por favor."}}
+{"id":"task-6fd75a5346085bec9762b3e7","set":{"es":"A cántaros; torrencialmente (sonido de lluvia intensa)","pos":"Adverbio onomatopéyico","example_es":"Está lloviendo a cántaros."}}
+{"id":"task-6321438d2161ce70f0238811","set":{"es":"Equipo para la lluvia; impermeables y otros accesorios","example_es":"No olvides preparar el equipo para la lluvia."}}
+{"id":"task-1425383556a236a8fce623ac","set":{"es":"Cucharadita (medida de cocina); cuchara medidora pequeña","pos":"Sustantivo · Unidad de medida","example_es":"La mayonesa cumple la función del aceite, así que usamos dos cucharaditas."}}
+{"id":"task-b0a918efd3b388b3a5d06c5d","set":{"es":"Anotar; transcribir lo que se oye","example_es":"Anoté los puntos principales de lo que se dijo."}}
+{"id":"task-dd2120b36c01f60101eeec14","set":{"es":"El mes siguiente al próximo; dentro de dos meses","example_es":"Está todo reservado hasta dentro de dos meses."}}
+{"id":"task-f75bebfc2513c325dd91ecd9","set":{"es":"Fuego medio; temperatura media de cocción","pos":"Sustantivo","example_es":"Mantenemos el fuego aproximadamente a temperatura media y salteamos un poco."}}
+{"id":"task-e248806e66167b17b0db3d7d","set":{"es":"Máquina de escribir","example_es":"Mi madre tiene una máquina de escribir antigua."}}
+{"id":"task-497cb0abaa22495e7cef0c02","set":{"es":"Mezcla de atún y mayonesa","pos":"Sustantivo","example_es":"Mis onigiri favoritos son los de atún con mayonesa y los de kombu."}}
+{"id":"task-ddd2c586ba8184e9d350b7f4","set":{"es":"Fin de la temporada de lluvias de Japón","example_es":"Al parecer, la temporada de lluvias terminará la próxima semana."}}
+{"id":"task-fb0a5cd45df7bb46b0b55fc8","set":{"es":"Descontar; rebajar un precio","example_es":"Te descontaré dos mil yenes del precio de lista."}}
+{"id":"task-f97578ac98f8c05dbc77d31c","set":{"es":"Canoa","pos":"Sustantivo","example_es":"También se puede practicar canotaje, kayak y cosas así, sí."}}
+{"id":"task-c42a3ef638ebf404f4065eff","set":{"es":"Amistad; relaciones amistosas entre grupos o países","example_es":"Sigamos estrechando los lazos de amistad entre ambos países."}}
+{"id":"task-e4f166baf38b4e7a0f24cd93","set":{"es":"Semiconductor","example_es":"Los semiconductores se utilizan en diversos productos."}}
+{"id":"task-c118dd25a485493e03309c83","set":{"es":"Escritura horizontal; texto escrito horizontalmente","example_es":"Este libro está escrito horizontalmente."}}
+{"id":"task-ab97787c9ab3464e002e001d","set":{"es":"Descanso semanal; días libres por semana","en":"weekly days off; weekly rest","example_es":"En nuestra empresa tenemos dos días libres a la semana."}}
+{"id":"task-ad23722c4900f986b00c5807","set":{"es":"Palabra de moda; expresión popular del momento","pos":"Sustantivo","example_es":"Hoy presenté las expresiones de moda de 2025."}}
+{"id":"task-971cba244908de991a014581","set":{"es":"Perfectamente cuadrado; cuadrado exacto","example_es":"En su habitación había una ventana perfectamente cuadrada."}}
+{"id":"task-c161e4edd02089f8cf752608","set":{"es":"Cebada","example_es":"La cebada se utiliza como materia prima para la cerveza."}}
+{"id":"task-65b92b78f1987c85612016e0","set":{"es":"Primera clase (de transporte)","pos":"Sustantivo","example_es":"Sí, una primera clase muy lujosa. ¡Qué suerte!"}}
+{"id":"task-7bfb7ca3c1d0156cbc0741fc","set":{"es":"Cadena de islas; archipiélago","example_es":"Japón es un archipiélago."}}
+{"id":"task-bdb322ade790b7589eee137a","set":{"es":"Deslizar el dedo sobre una pantalla; gesto de deslizamiento","en":"swipe; to swipe on a touchscreen","pos":"Sustantivo · Verbo con する","example_es":"Suzuki está deslizando el dedo por la pantalla de su celular."}}
+{"id":"task-8980dd5d34b516790311b363","set":{"es":"Teleférico; transporte por cable aéreo","pos":"Sustantivo","example_es":"Allá está la estación del teleférico."}}
+{"id":"task-73c7a7fa459a39e88efb21da","set":{"es":"Circular despacio; marcha lenta","en":"slow driving; to proceed slowly","example_es":"Circule despacio a partir de aquí, por favor."}}
+{"id":"task-16788a5caf8e5f71946b5dd6","set":{"es":"Puesta del sol; ocaso","example_es":"Hoy el sol se puso a las seis de la tarde."}}
+{"id":"task-eaa08adc1740a1cfdda04248","set":{"es":"Seguro que; sin duda; tiene que ser (afirmación enfática)","pos":"Construcción modal","example_es":"¡Mentira! ¡Seguro que fueron ustedes!","nuance":"Expresa una convicción fuerte del hablante, no una certeza comprobada."}}
+{"id":"task-846af90b365b2ac87de116e3","set":{"es":"Dentro de tres días; el día después de pasado mañana","example_es":"La reunión se pospuso hasta dentro de tres días."}}
+{"id":"task-15b312524ba3bbb8da4379aa","set":{"es":"Expresión de opiniones; discurso público","example_es":"La libertad de expresión es un derecho de los ciudadanos."}}
+{"id":"task-83f1e11fa6011222c8caecbe","set":{"es":"¡Listo!; ¡lo conseguí! (forma pasada de できる)","pos":"Verbo ichidan · Intransitivo · Forma pasada","example_es":"¡Listo!"}}
