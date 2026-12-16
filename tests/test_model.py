@@ -1,11 +1,11 @@
 import unittest
 from jas.model import Unit,plain,kana,validate_units,stable_id
-from jas.prepare import merge_sources
+from jas.transform import merge, exact_match
 from jas.render import make_fields,grammar_templates
 
 def vocab(id="x",**kw):
     d=dict(id=id,word="置く",reading="おく",es="Poner",en="To put",
-           example="本を置く。",example_es="Dejo el libro.",pos="v5k",status="accept")
+           example="本を置く。",example_es="Dejo el libro.",pos="v5k")
     d.update(kw)
     return Unit(**d)
 
@@ -29,13 +29,14 @@ class ModelTests(unittest.TestCase):
     def test_missing(self):
         with self.assertRaises(ValueError):
             validate_units([vocab(es="")])
-    def test_candidate(self):
+    def test_flagged_unit(self):
         with self.assertRaises(ValueError):
-            validate_units([vocab(status="candidate")])
+            validate_units([vocab(issues=["review:semantic_conflict"])])
     def test_no_cross_sentence_media(self):
         a=vocab("a",audio="a.mp3",example="本を置く。",example_audio="")
         b=vocab("b",example="荷物を置く。",example_audio="b.mp3",audio="")
-        u=merge_sources([a,b])[0]
+        self.assertTrue(exact_match(a,b))
+        u=merge(a,b)
         self.assertEqual(u.example,"本を置く。")
         self.assertEqual(u.example_audio,"")
     def test_render_escaped(self):

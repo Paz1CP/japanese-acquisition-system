@@ -26,16 +26,16 @@ if (-not (Test-Path $stamp) -or (Get-Content $stamp -Raw).Trim() -ne $hash) {
     if ($LASTEXITCODE -ne 0) { throw 'Error al instalar dependencias.' }
     Set-Content $stamp $hash
 }
-$approved = $false
-if (Test-Path 'review\approval.json') {
-    $approved = (Get-Content 'review\approval.json' -Raw | ConvertFrom-Json).approved -eq $true
-}
-if ($approved) {
+# Run regression tests only when the actual code or test fixtures change.
+$testStamp = '.venv\tests.sha256'
+$hashes = Get-ChildItem jas,tests,templates -Recurse -File |
+    Where-Object { $_.Extension -in '.py','.css' } |
+    Sort-Object FullName | ForEach-Object { (Get-FileHash $_.FullName -Algorithm SHA256).Hash }
+$testHash = ($hashes -join '') + $hash + (Get-FileHash config.toml -Algorithm SHA256).Hash
+if (-not (Test-Path $testStamp) -or (Get-Content $testStamp -Raw).Trim() -ne $testHash) {
     & $python -m unittest discover -s tests -v
-} else {
-    # Text-only preparation; no repeated Anki round-trip or audio generation.
-    & $python -m unittest discover -s tests -p 'test_bulk.py' -v
+    if ($LASTEXITCODE -ne 0) { throw 'Pruebas fallidas.' }
+    Set-Content $testStamp $testHash
 }
-if ($LASTEXITCODE -ne 0) { throw 'Pruebas fallidas.' }
 & $python -m jas
 if ($LASTEXITCODE -ne 0) { throw "Build detenido (codigo $LASTEXITCODE)." }

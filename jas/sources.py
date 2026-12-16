@@ -1,51 +1,32 @@
+"""Read local source packages. No network, no legacy collection, no semantic inference."""
 from __future__ import annotations
-
-import bz2
-import hashlib
 import json
+import math
 import re
 import shutil
-import subprocess
-import urllib.request
 import urllib.parse
 import zipfile
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
-
 from .model import JP, SOUND, IMAGE, Unit, kana, is_reading, plain, nfc, sha_file, stable_id
 
-def download(url: str, dest: Path, expected: str = "") -> Path:
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    if dest.exists():
-        if not expected or sha_file(dest) == expected:
-            return dest
-        raise ValueError(f"Checksum mismatch: {dest}")
-    tmp = dest.with_suffix(dest.suffix + ".part")
-    print("Downloading", dest.name, flush=True)
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "JAS local personal study/1.0"})
-        with urllib.request.urlopen(req, timeout=120) as r, tmp.open("wb") as f:
-            shutil.copyfileobj(r, f, length=1024*1024)
-        if expected and sha_file(tmp) != expected:
-            raise ValueError(f"Checksum mismatch: {dest}")
-        tmp.replace(dest)
-    finally:
-        tmp.unlink(missing_ok=True)
-    return dest
-
-def input_packages(root: Path):
-    paths = sorted(set(root.glob("*.colpkg")) | set((root/"data/sources").glob("*.colpkg")) |
-                   set((root/"data/sources").glob("*.apkg")))
-    if not paths:
-        raise FileNotFoundError("Put the original .colpkg in the repository root.")
-    for p in paths:
-        with p.open("rb") as f:
-            pointer = f.read(128).startswith(b"version https://git-lfs.github.com/spec/v1")
-        if pointer:
-            subprocess.run(["git", "lfs", "pull", "--include", p.relative_to(root).as_posix()], cwd=root, check=True)
-        if not zipfile.is_zipfile(p):
-            raise ValueError(f"{p.name}: missing or invalid LFS package. Run git lfs pull.")
-    return paths
+def input_packages(root, cfg):
+    folder = root / "data" / "sources"
+    found = {p.name.casefold(): p for p in folder.glob("*.apkg")}
+    result = []
+    missing = []
+    for source in cfg["decks"]:
+        name = source["file"]
+        p = found.get(name.casefold())
+        if p is None:
+            missing.append(name)
+        else:
+            if not zipfile.is_zipfile(p):
+                raise ValueError(f"{p.name}: not a local Anki package (no Git LFS download attempted)")
+            result.append((p, source))
+    if missing:
+        raise FileNotFoundError("Missing local source packages in data/sources: " + ", ".join(missing))
+    return result
 
 def media_store(path: Path, store: Path) -> str:
     if not path.is_file() or not path.stat().st_size:
@@ -94,84 +75,99 @@ def pick(fields, key):
             return value
     return ""
 
-def extract_collection(package: Path, work: Path, prefixes: list[str], store: Path):
+
+# Field names used by the approved source decks, including Core and video decks.
+MORE = {
+    "word": ("Vocabulary Kanji", "Word Kanji", "Japanese Word", "Word Japanese", "Kanji", "Vocabulary Expression", "Vocab Word", "Word Form", "Head Word", "Lemma"),
+    "reading": ("Vocabulary Kana", "Vocabulary Furigana", "Word Kana", "Vocab Furigana", "Word Furigana", "Word Reading Kana", "Word Pronunciation", "Kana Reading", "Yomi"),
+    "en": ("Vocabulary English", "Word English", "Word Definition", "Word Meaning EN", "Meaning EN", "English Meaning", "English Definition", "Gloss", "Translation", "Meaning English", "Word Gloss"),
+    "es": ("Word Spanish", "Spanish Meaning", "Spanish Definition", "Significado", "Significado Español", "Word Meaning Spanish"),
+    "example": ("Sentence 1", "Sentence1 Japanese", "Example 1", "Example Sentence 1", "Example Japanese", "Sentence Japanese 1", "Sentence Kanji", "Sentence 1 Japanese", "Sentence Text", "Sentence Furigana", "Example Sentence Japanese"),
+    "example_en": ("Sentence English 1", "Sentence 1 English", "Sentence1 Translation", "Sentence Translation 1", "Sentence Meaning 1", "Sentence 1 Translation", "Example English", "Example Sentence English", "Example 1 English", "English Sentence", "Example Meaning EN"),
+    "example_es": ("Sentence 1 Spanish", "Spanish Sentence", "Example Sentence Spanish", "Sentence Meaning Spanish", "Traduccion Oracion"),
+    "audio": ("Vocabulary Sound", "Word Sound", "Vocab Sound", "Audio Word", "Word Audio File", "Audio Vocab"),
+    "example_audio": ("Sentence Audio 1", "Sentence 1 Audio", "Sentence1 Audio", "Example Audio 1", "Example 1 Audio", "Audio Sentence", "Sentence Sound", "Example Sentence Audio"),
+    "image": ("Sentence 1 Image", "Sentence Image 1", "Thumbnail", "Sentence Picture", "Vocabulary Image"),
+    "pos": ("POS Tag", "Word POS", "Word Class", "PartOfSpeech", "Part of speech EN"),
+}
+for k, names in MORE.items():
+    ALIASES[k] += names
+
+def reading_text(raw):
+    # Anki's kanji[kana] notation; ruby <rt> contains the actual reading.
+    value = SOUND.sub("", raw or "")
+    value = re.sub(r"<ruby[^>]*>.*?<rt[^>]*>(.*?)</rt>.*?</ruby>", r"\1", value, flags=re.I|re.S)
+    value = plain(value)
+    value = re.sub(r"[^ \[\]]+\[([^\]]+)\]", r"\1", value)
+    return kana(re.sub(r"\s+", "", value))
+
+def written(raw):
+    return nfc(re.sub(r"\[[\u3040-\u30ffー・]+\]", "", plain(raw)))
+
+def extract_collection(package, work, source, store, package_hash):
     from anki.collection import Collection
-    from anki._backend import RustBackend
     from anki.import_export_pb2 import ImportAnkiPackageRequest, ImportAnkiPackageOptions
-    dest = work/"extract"/sha_file(package)[:20]
-    dest.mkdir(parents=True, exist_ok=True)
-    db = dest/"collection.anki2"
-    media = dest/"collection.media"
-    ready = dest/"ready"
-    if not ready.exists():
-        # Only paths in the isolated workspace are passed to Anki's backend.
-        if package.suffix.lower() == ".colpkg":
-            RustBackend().import_collection_package(col_path=str(db), backup_path=str(package),
-                media_folder=str(media), media_db=str(dest/"collection.media.db2"))
-        else:
-            col = Collection(str(db))
-            try:
-                col.import_anki_package(ImportAnkiPackageRequest(package_path=str(package),
-                    options=ImportAnkiPackageOptions(with_scheduling=False)))
-            finally:
-                col.close()
+    dest = work / "extract" / package_hash[:20]
+    db, ready = dest / "collection.anki2", dest / "ready"
+    if not (ready.exists() and db.is_file()):
+        # Only the isolated, derived extraction directory can be replaced.
+        if dest.exists():
+            shutil.rmtree(dest)
+        dest.mkdir(parents=True)
+        col = Collection(str(db))
+        try:
+            col.import_anki_package(ImportAnkiPackageRequest(package_path=str(package),
+                options=ImportAnkiPackageOptions(with_scheduling=False)))
+        finally:
+            col.close()
         ready.touch()
     col = Collection(str(db))
-    result = []
-    counts = defaultdict(int)
-    unmapped_models = defaultdict(int)
+    rows, unmapped = [], Counter()
+    missing_fields = Counter()
+    mappings = source.get("fields", {})
+    language = source.get("language", "en")
     try:
-        decks = [d.name for d in col.decks.all_names_and_ids() if
-                 any(p.casefold() in d.name.casefold() for p in prefixes)]
-        if not decks:
-            raise ValueError(f"No configured source decks in {package.name}")
-        visited = set()
-        for deck in decks:
-            escaped = deck.replace("\\", "\\\\").replace('"', '\\"')
-            for note_id in col.find_notes(f'deck:"{escaped}"'):
-                if note_id in visited:
-                    continue
-                visited.add(note_id)
-                note = col.get_note(note_id)
-                if any("yomitan" in t.lower() for t in note.tags):
-                    continue
-                f = field_map(dict(note.items()))
-                word = nfc(plain(pick(f, "word")))
-                if not JP.search(word) or len(word) > 65:
-                    counts["unmapped_or_non_japanese"] += 1
-                    model = note.note_type()
-                    unmapped_models[(model["name"], tuple(note.keys()))] += 1
-                    continue
-                reading = kana(pick(f, "reading"))
-                if not is_reading(reading):
-                    reading = kana(word) if is_reading(word) else ""
-                en = plain(pick(f, "en"))
-                es = plain(pick(f, "es"))
-                example = plain(pick(f, "example"))
-                example_en = plain(pick(f, "example_en"))
-                example_es = plain(pick(f, "example_es"))
-                # Spanish variants can be supplied separately in data/sources.
-                if re.search(r"\b(esp|español|spanish)\b", deck, re.I):
-                    es, en = es or en, ""
-                    example_es, example_en = example_es or example_en, ""
-                u = Unit(id=stable_id("source", word, reading, en.casefold(), es.casefold()),
-                    word=word, reading=reading, es=es, en=en, example=example,
-                    example_es=example_es, example_en=example_en,
-                    audio=media_ref(pick(f,"audio"),media,store),
-                    example_audio=media_ref(pick(f,"example_audio"),media,store),
-                    image=media_ref(pick(f,"image"),media,store,True),
-                    pos=plain(pick(f,"pos")), pitch=plain(pick(f,"pitch")),
-                    sources=["deck:"+deck])
-                result.append(u)
-                counts[deck] += 1
+        # The selected APKG is the scope. All notes, not only deck-name matches.
+        ids = col.db.list("select id from notes order by id")
+        for position, nid in enumerate(ids, 1):
+            note = col.get_note(nid)
+            f = field_map(dict(note.items()))
+            def get(k):
+                if k in mappings:
+                    return f.get(re.sub(r"[^a-z0-9]", "", mappings[k].lower()), "")
+                return pick(f, k)
+            word = written(get("word"))
+            if not JP.search(word):
+                unmapped[(note.note_type()["name"], tuple(note.keys()))] += 1
+                continue
+            reading = reading_text(get("reading"))
+            if not is_reading(reading):
+                reading = kana(word) if is_reading(word) else ""
+            en, es = plain(get("en")), plain(get("es"))
+            example_en, example_es = plain(get("example_en")), plain(get("example_es"))
+            if language == "es":
+                es, en = es or en, ""
+                example_es, example_en = example_es or example_en, ""
+            u = Unit(id="src-"+stable_id(source["name"], str(note.guid)),
+                     word=word, reading=reading, en=en, es=es,
+                     example=written(get("example")), example_en=example_en, example_es=example_es,
+                     pos=plain(get("pos")), pitch=plain(get("pitch")),
+                     audio=media_ref(get("audio"), dest/"collection.media", store),
+                     example_audio=media_ref(get("example_audio"), dest/"collection.media", store),
+                     image=media_ref(get("image"), dest/"collection.media", store, True),
+                     level=source["level"], order=source["priority"]*100000+position,
+                     sources=["deck:"+source["name"]])
+            rows.append(u)
+            missing_fields.update(u.problems())
+        if unmapped:
+            details = "; ".join(f"{n} notes in {model}: {fields}" for (model,fields),n in unmapped.items())
+            raise ValueError(f"{package.name}: {details}. Map the fields in config.toml; no notes silently discarded.")
+        if not rows:
+            raise ValueError(f"{package.name}: no mapped Japanese notes")
     finally:
         col.close()
-    print("Extracted:", dict(counts), flush=True)
-    for (name, fields), count in unmapped_models.items():
-        print(f"Unmapped {count} notes: {name}, fields={fields}", flush=True)
-    if not result:
-        raise ValueError("No mapped Japanese notes. Check the source deck fields.")
-    return result
+    print(f"{source['name']}: {len(rows)} notes; missing fields: {dict(missing_fields)}", flush=True)
+    return rows
 
 def load_jmdict(path: Path):
     with zipfile.ZipFile(path) as z:
@@ -207,48 +203,6 @@ def pos_label(codes):
     return " · ".join(dict.fromkeys(POS_ES.get(c, "Verbo godan" if c.startswith("v5") else c)
                     for c in codes.split(", ") if c))
 
-class Dictionary:
-    def __init__(self, en, es):
-        self.en = {str(e["id"]): e for e in en}
-        self.es = {str(e["id"]): e for e in es}
-        self.index = defaultdict(set)
-        self.readings = defaultdict(set)
-        for eid,e in self.en.items():
-            for r in e.get("kana", []):
-                reading = kana(r["text"])
-                forms = [r["text"]]
-                allowed = r.get("appliesToKanji", ["*"])
-                forms += [k["text"] for k in e.get("kanji", []) if "*" in allowed or k["text"] in allowed]
-                for form in forms:
-                    self.index[(nfc(form),reading)].add(eid)
-                    self.readings[nfc(form)].add(reading)
-    def lookup(self, word, reading):
-        ids = sorted(self.index.get((nfc(word),kana(reading)), set()))
-        en, es = [], []
-        for eid in ids:
-            en.extend(senses_for(self.en[eid], word, reading))
-            if eid in self.es:
-                es.extend(senses_for(self.es[eid], word, reading))
-        return en, es
-    def enrich(self,u):
-        if not u.reading and len(self.readings.get(u.word,set())) == 1:
-            u.reading = next(iter(self.readings[u.word]))
-        en, es = self.lookup(u.word,u.reading)
-        if not u.en and len(en) == 1:
-            u.en = en[0]["gloss"]
-        if not u.pos and len({x["pos"] for x in en}) == 1 and en:
-            u.pos = pos_label(en[0]["pos"])
-        # Separate language exports can omit senses. Never align by array index.
-        if not u.es and len(en) == len(es) == 1 and en[0]["entry"] == es[0]["entry"]:
-            u.es = es[0]["gloss"]
-        if len(en) > 1 or len(es) > 1:
-            u.issues.append("sense_selection")
-        if en or es:
-            u.sources.append("JMdict:EDRDG")
-            u.candidates += [{"kind":"dictionary_en",**s} for s in en[:8]]
-            u.candidates += [{"kind":"dictionary_es",**s} for s in es[:8]]
-        return u
-
 def frequency(path: Path):
     ranks = {}
     with zipfile.ZipFile(path) as z:
@@ -267,64 +221,51 @@ def frequency(path: Path):
                 if isinstance(data,dict):
                     data = data.get("value")
                 try:
-                    rank = int(str(data).replace(",",""))
+                    rank = float(str(data).replace(",",""))
                 except (TypeError, ValueError):
                     continue
-                if rank > 0:
+                if math.isfinite(rank) and rank > 0:
+                    rank = int(rank) if rank.is_integer() else rank
                     key=(nfc(word),reading)
                     ranks[key] = min(rank,ranks.get(key,rank))
     if not ranks:
         raise ValueError("Empty Jiten rank table")
     return ranks
 
-def bz_rows(path):
-    with bz2.open(path,"rt",encoding="utf-8") as f:
-        for line in f:
-            yield line.rstrip("\n").split("\t")
 
-def tatoeba_examples(cfg, cache, keys):
-    from sudachipy import dictionary, tokenizer
-    base = cfg["base"]
-    paths = {}
-    for lang in ("jpn","spa","eng"):
-        paths[lang] = download(f"{base}/{lang}/{lang}_sentences_detailed.tsv.bz2",cache/f"tatoeba-{lang}.bz2")
-    pairs = defaultdict(dict)
-    wanted = {"spa":set(),"eng":set()}
-    for lang in ("spa","eng"):
-        p = download(f"{base}/jpn/jpn-{lang}_links.tsv.bz2",cache/f"tatoeba-jpn-{lang}.bz2")
-        for row in bz_rows(p):
-            if len(row)>=2:
-                ja, tr = row[:2]
-                # Deterministic first linked translation; candidates undergo human review.
-                if lang not in pairs[ja]:
-                    pairs[ja][lang]=tr
-                    wanted[lang].add(tr)
-    translations = {}
-    for lang in wanted:
-        for row in bz_rows(paths[lang]):
-            if len(row)>=4 and row[0] in wanted[lang]:
-                translations[row[0]]=(row[2],row[3])
-    tok = dictionary.Dictionary().create()
-    best = {}
-    for row in bz_rows(paths["jpn"]):
-        if len(row)<4 or row[0] not in pairs or not 5 <= len(row[2]) <= 45:
-            continue
-        sid,_,text,author = row[:4]
-        if not JP.search(text):
-            continue
-        esid=pairs[sid].get("spa","")
-        enid=pairs[sid].get("eng","")
-        es,esauthor=translations.get(esid,("",""))
-        en,enauthor=translations.get(enid,("",""))
-        if not es and not en:
-            continue
-        tokens = tok.tokenize(text,tokenizer.Tokenizer.SplitMode.C)
-        for t in tokens:
-            key=(nfc(t.dictionary_form()),kana(t.reading_form()))
-            if key not in keys:
-                continue
-            score=(not bool(es),len(tokens),len(text),int(sid))
-            if key not in best or score<best[key][0]:
-                best[key]=(score,{"example":text,"example_es":es,"example_en":en,
-                    "source":f"Tatoeba:{sid} ({author}); ES:{esid} ({esauthor}); EN:{enid} ({enauthor}); CC BY 2.0 FR"})
-    return {k:v[1] for k,v in best.items()}
+class Lexicon:
+    """Exact form/reading metadata. Meanings remain the source deck's or AI's."""
+    def __init__(self, entries, wanted, spanish=()):
+        self.readings = defaultdict(set)
+        self.pos = defaultdict(set)
+        self.entries = defaultdict(set)
+        from itertools import chain
+        for e in chain(entries, spanish):
+            forms = {nfc(k["text"]) for k in e.get("kanji", [])}
+            for r in e.get("kana", []):
+                reading = kana(r["text"])
+                allowed = r.get("appliesToKanji", ["*"])
+                spellings = {nfc(r["text"])} | {w for w in forms if "*" in allowed or w in allowed}
+                for w in spellings & wanted:
+                    self.readings[w].add(reading)
+                    self.entries[w].add(str(e["id"]))
+                    for s in senses_for(e, w, reading):
+                        if s["pos"]:
+                            self.pos[(w, reading)].add(s["pos"])
+    def complete(self, u):
+        if u.kind not in {"vocabulary","expression"}:
+            return
+        if not u.reading and len(self.readings[u.word]) == 1:
+            u.reading = next(iter(self.readings[u.word]))
+        pos = self.pos[(u.word, kana(u.reading))]
+        if not u.pos and len(pos) == 1:
+            u.pos = pos_label(next(iter(pos)))
+    def family(self,u):
+        if u.kind not in {"vocabulary","expression"}:
+            return u.id
+        entries = self.entries[u.word]
+        # Explicit dictionary spelling relationship only; no automatic semantic merge.
+        return "entry:"+next(iter(entries)) if len(entries)==1 else "word:"+u.word
+
+def rank_for(ranks, u):
+    return ranks.get((u.word,kana(u.reading)),ranks.get((u.word,""),999999))

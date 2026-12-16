@@ -1,38 +1,81 @@
 [project]
-candidate_limit = 10500
-foundation_limit = 1500
-core_limit = 5000
-fluency_limit = 10000
-review_shard_size = 80
 deck_root = "Japanese"
-source_decks = ["Kaishi", "Refold", "Core 2.3k"]
+batch_size = 200
 
 [study]
 new_per_day = 100
 review_per_day = 9999
 desired_retention = 0.90
 maximum_interval = 36500
+immersion_new_per_day = 10
 
 [voicevox]
 url = "http://127.0.0.1:50021"
 character = "春日部つむぎ"
 style = "ノーマル"
-speaker = 8
 speed = 1.0
 pitch_scale = 0.0
 intonation_scale = 1.0
 
-[sources.jmdict_en]
-url = "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/jmdict-eng-3.6.2%2B20261208010459.json.zip"
-sha256 = "7588faf8783b5b99f3b8da6c0e2a6219038e38369081c36a25c81b1a58bbfa32"
+[resources]
+jmdict_en = "jmdict_en.zip"
+jmdict_es = "jmdict_es.zip"
+jiten = "jiten.zip"
+jpdb = "JPDB_v2.2_Frequency_2024-10-13.zip"
+bccwj = "BCCWJ_SUW_LUW_combined.zip"
 
-[sources.jmdict_es]
-url = "https://github.com/scriptin/jmdict-simplified/releases/download/3.6.2%2B20261208010459/jmdict-spa-3.6.2%2B20261208010459.json.zip"
-sha256 = "b28bb7f978e9ad5733c332bcbca0c28b7495d16ed6df30bd015d4964e2958c62"
+[[decks]]
+name = "Kaishi 1.5k"
+file = "Kaishi.1.5k.v2.4.3.apkg"
+language = "en"
+level = 1
+priority = 1
 
-[sources.jiten]
-url = "https://api.jiten.moe/api/frequency-list/download?downloadType=yomitan"
+[[decks]]
+name = "Manabi 2.7k"
+file = "Manabi.v.1.9.1.apkg"
+language = "en"
+level = 2
+priority = 2
 
-[sources.tatoeba]
-enabled = true
-base = "https://downloads.tatoeba.org/exports/per_language"
+[[decks]]
+name = "Kaishi ESP"
+file = "Kaishi.1.5k.Espanol.apkg"
+language = "es"
+level = 1
+priority = 3
+
+[[decks]]
+name = "Refold"
+file = "refold_1-5k.apkg"
+language = "en"
+level = 1
+priority = 4
+
+[[decks]]
+name = "Core 2.3k"
+file = "Core2.3k Version 3.apkg"
+language = "en"
+level = 2
+priority = 5
+
+[[decks]]
+name = "LingoDew YouTube 2k"
+file = "lingodew-youtube-japanese-2k-v3.apkg"
+language = "en"
+level = 2
+priority = 6
+
+[[decks]]
+name = "LingoDew YouTube 2001–5000"
+file = "lingodew-youtube-japanese-2001-5000-v2.apkg"
+language = "en"
+level = 3
+priority = 7
+
+[[decks]]
+name = "Core 2k/6k Optimized"
+file = "Core 2k_6k Optimized JP Vocab (JouzuJuls).apkg"
+language = "en"
+level = 3
+priority = 8

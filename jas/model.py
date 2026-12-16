@@ -104,9 +104,15 @@ class Unit(BaseModel):
     rank: int = Field(default=999999, ge=1)
     prerequisites: list[str] = Field(default_factory=list)
     sources: list[str] = Field(default_factory=list)
-    candidates: list[dict] = Field(default_factory=list)
+    canonical_form: str = ""
+    sense_id: str = ""
+    frequency_jiten: int | float | None = None
+    frequency_jpdb: int | float | None = None
+    frequency_bccwj: int | float | None = None
+    jlpt: str = ""
+    audio_source: str = ""
+    image_source: str = ""
     issues: list[str] = Field(default_factory=list)
-    status: Literal["candidate", "accept", "drop", "defer"] = "candidate"
 
     def problems(self) -> list[str]:
         required = ["word", "example", "example_es"]
@@ -147,7 +153,7 @@ def validate_units(units: list[Unit]) -> list[Unit]:
         if u.id in by_id:
             raise ValueError("Duplicate UnitID: " + u.id)
         by_id[u.id] = u
-    selected = {u.id: u for u in units if u.status == "accept"}
+    selected = by_id
     seen = {}
     cues = {}
     for u in selected.values():
@@ -168,8 +174,6 @@ def validate_units(units: list[Unit]) -> list[Unit]:
                 raise ValueError(f"{u.id}: unavailable prerequisite {pre}")
             if selected[pre].level > u.level:
                 raise ValueError(f"{u.id}: prerequisite in later level")
-    if any(u.status == "candidate" for u in units):
-        raise ValueError("Unreviewed candidates remain; explicitly accept, drop or defer them.")
     import heapq
     degree = {uid: 0 for uid in selected}
     edges = {uid: [] for uid in selected}

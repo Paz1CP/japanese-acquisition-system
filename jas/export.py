@@ -47,7 +47,7 @@ def config_decks(col,cfg):
         return c["id"]
     active=preset("JAS - Active",study["new_per_day"])
     locked={l:preset("JAS - "+l,0) for l in LEVELS[1:]}
-    locked["05. Immersion"]=preset("JAS - Immersion",0)
+    locked["05. Immersion"]=preset("JAS - Immersion",study.get("immersion_new_per_day",10))
     grammar=preset("JAS - Foundation Grammar",25)
     vocabulary=preset("JAS - Foundation Vocabulary",65)
     expression=preset("JAS - Foundation Expressions",10)

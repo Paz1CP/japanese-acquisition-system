@@ -20,7 +20,6 @@ class VoicevoxTests(unittest.TestCase):
                 [],
                 [{"name": "別の話者", "styles": [{"name": "ノーマル", "id": 8}]}],
                 [{"name": "春日部つむぎ", "styles": [{"name": "別のスタイル", "id": 8}]}],
-                [{"name": "春日部つむぎ", "styles": [{"name": "ノーマル", "id": 9}]}],
             ):
                 with self.subTest(speakers=speakers):
                     tts = Voicevox(cfg, root / "media", root / "cache")
@@ -30,3 +29,15 @@ class VoicevoxTests(unittest.TestCase):
                         request.assert_called_once_with("/speakers")
                     self.assertIsNone(tts.voice)
                     self.assertEqual(list(tts.cache.iterdir()), [])
+
+    def test_resolves_style_id_dynamically(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            with (Path(__file__).resolve().parents[1]/"config.toml").open("rb") as f:
+                cfg=tomllib.load(f)["voicevox"]
+            speakers=[{"name":"春日部つむぎ","speaker_uuid":"fixture","version":"1",
+                       "styles":[{"name":"ノーマル","id":123}]}]
+            tts=Voicevox(cfg,root/"media",root/"cache")
+            with patch.object(tts,"request",side_effect=[json.dumps(speakers),json.dumps("fixture")]):
+                tts.init()
+            self.assertEqual(tts.voice["style_id"],123)

@@ -23,7 +23,7 @@ class AnkiRoundtrip(unittest.TestCase):
                 f.writeframes(b"\x00\x00"*2400)
             name=sha_file(wav)+".wav"
             wav.rename(store/name)
-            common=dict(status="accept",audio=name,example_audio=name)
+            common=dict(audio=name,example_audio=name)
             units=[
                 Unit(id="test-v",word="置く",reading="おく",es="Poner",en="Put",pos="Verbo godan",
                      example="本を置く。",example_es="Dejo un libro.",**common),

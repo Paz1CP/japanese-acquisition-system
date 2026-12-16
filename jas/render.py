@@ -7,7 +7,8 @@ from .model import Unit
 
 COMMON = ["Word","Reading","MeaningES","MeaningEN","Context","Audio","AudioFile",
           "Example","ExampleES","ExampleEN","ExampleAudio","ExampleAudioFile","Image",
-          "UnitID","Level","Module","Order","Sources"]
+          "UnitID","CanonicalForm","SenseID","Level","Module","Order","Prerequisites",
+          "FrequencyJiten","FrequencyJPDB","FrequencyBCCWJ","JLPT","Sources","AudioSource","ImageSource","QualityStatus","SchemaVersion"]
 VOCAB = COMMON+["POS","Pattern","Collocations","Pitch"]
 EXPRESSION = COMMON+["Intent","Register","Variant","Nuance"]
 GRAMMAR = COMMON+["InterpretPrompt","TransformPrompt","Question","Answer","Formula",
@@ -26,7 +27,7 @@ def details(name, rows):
         "{{#"+f+"}}<div class='detail-row'><div class='detail-label'>"+label+
         "</div><div>{{"+f+"}}</div></div>{{/"+f+"}}" for f,label in rows)+"</details>"
 def example():
-    return "{{#Example}}<div class='block'>"+block("Example","ja sentence")+block("ExampleES","translation")+audio("ExampleAudio","ExampleAudioFile")+"</div>{{/Example}}"
+    return "{{#Example}}<div class='block'>"+block("Example","ja sentence")+block("ExampleES","translation")+block("ExampleEN","secondary")+audio("ExampleAudio","ExampleAudioFile")+"</div>{{/Example}}"
 def frame(body):
     return "<main class='jas'>"+body+"</main>"
 def guarded(field,body):
@@ -71,7 +72,14 @@ def make_fields(u:Unit,position:int):
         "ExampleAudio":"[sound:"+u.example_audio+"]" if u.example_audio else "",
         "ExampleAudioFile":u.example_audio,
         "Image":"<img src='"+u.image+"' alt=''>" if u.image else "",
-        "UnitID":u.id,"Level":str(u.level),"Module":escape(u.module),"Order":str(position),
+        "UnitID":u.id,"CanonicalForm":escape(u.canonical_form or u.word),"SenseID":escape(u.sense_id),
+        "Level":str(u.level),"Module":escape(u.module),"Order":str(position),
+        "Prerequisites":escape("; ".join(u.prerequisites)),
+        "FrequencyJiten":str(u.frequency_jiten) if u.frequency_jiten is not None else "",
+        "FrequencyJPDB":str(u.frequency_jpdb) if u.frequency_jpdb is not None else "",
+        "FrequencyBCCWJ":str(u.frequency_bccwj) if u.frequency_bccwj is not None else "",
+        "JLPT":escape(u.jlpt),"AudioSource":escape(u.audio_source),"ImageSource":escape(u.image_source),
+        "QualityStatus":"complete","SchemaVersion":"1",
         "Sources":"<br>".join(escape(x) for x in u.sources),
         "POS":escape(u.pos),"Pattern":escape(u.pattern),"Collocations":escape(u.collocations).replace("\n","<br>"),
         "Pitch":escape(u.pitch),"Intent":escape(u.intent),"Register":escape(u.speech_register),
