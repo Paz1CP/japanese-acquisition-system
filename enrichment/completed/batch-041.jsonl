@@ -48,3 +48,53 @@
 {"id":"task-19dcafdd53ea439c282fe52f","set":{"es":"Ekiben; comida en caja vendida en estaciones de tren","pos":"Sustantivo","example_es":"Me encantan los ekiben de Hokkaido."}}
 {"id":"task-adaba5483ac97d68577edd8a","set":{"es":"Postura sentada con las piernas cruzadas","example_es":"Está hablando sentado con las piernas cruzadas, ¿verdad?","variant":"胡坐","en":"cross-legged sitting position","pattern":"あぐらをかく"}}
 {"id":"task-9404eb4ffd08958d0d04d9e9","set":{"es":"Persona registrada; suscriptor","pos":"Sustantivo","example_es":"Hace unos días, el número de suscriptores del canal superó los cincuenta mil."}}
+{"id":"task-b0f59a165f5153d698242442","set":{"es":"Huelga laboral","pos":"Sustantivo · Verbo con する","example_es":"Los empleados estarán en huelga a partir de mañana."}}
+{"id":"task-fbbc6aa4346c9fc6f0ca4b1d","set":{"es":"Conservación; mantenimiento; conservadurismo","pos":"Sustantivo · Verbo con する","example_es":"Ese pueblo conserva sus tradiciones.","en":"maintenance; preservation; conservatism","collocations":"システムの保守・保守的","nuance":"En informática y equipos indica mantenimiento; en política, conservadurismo."}}
+{"id":"task-38f1715c96849774407275b9","set":{"es":"Enfoque; centrarse en algo","pos":"Sustantivo · Verbo con する","example_es":"Al centrarte así en tu yo actual, puedes darte cuenta de ciertas cosas."}}
+{"id":"task-c0b7ce75345c653d5a0e1d57","set":{"es":"Película occidental o extranjera","example_es":"Veo tres películas extranjeras a la semana.","nuance":"En cine, películas extranjeras, especialmente occidentales; en arte, pintura de estilo occidental."}}
+{"id":"task-c8b563b7f2959e36c59d53ec","set":{"es":"Teoría académica; doctrina científica","example_es":"Esa es la teoría más reciente."}}
+{"id":"task-64880c0ddd424e6cb4db5e87","set":{"es":"Mochila","pos":"Sustantivo","example_es":"Esta mujer lleva una mochila a la espalda."}}
+{"id":"task-23835320b448ad8ea8f2c3f7","set":{"es":"Lana","example_es":"Este suéter de lana es abrigado."}}
+{"id":"task-79c48cadff268f60f5423119","set":{"es":"Nombre completo (apellido y nombre)","example_es":"Dígame su nombre completo, por favor."}}
+{"id":"task-c18bda363835c6b56d35ff11","set":{"es":"Saltar desde un lugar elevado; saltar hacia abajo","example_es":"Un gato saltó desde el tejado.","variant":"飛び降りる"}}
+{"id":"task-456a7d97ef5d45d053aeace0","set":{"es":"Desembocadura de un río","pos":"Sustantivo","example_es":"Este río desemboca en el océano Pacífico.","en":"river mouth; estuary","example_en":"This river flows into the Pacific Ocean."}}
+{"id":"task-1272d890d05d2a197e43b349","set":{"es":"Calculadora","example_es":"Esta calculadora cabe en el bolsillo."}}
+{"id":"task-b71e9f662dcfc653dbe95de7","set":{"es":"Lengua estándar; japonés estándar","pos":"Sustantivo","example_es":"La expresión dialectal なんしよーと equivale literalmente a 何をしているの？ en japonés estándar.","example_en":"The dialect phrase なんしよーと literally corresponds to 何をしているの？ in standard Japanese."}}
+{"id":"task-94a80d1cd0683c9898fb4309","set":{"es":"Estéreo; equipo de sonido estereofónico","pos":"Sustantivo","example_es":"Escuchó música en el equipo de sonido.","example_en":"He listened to music on the stereo."}}
+{"id":"task-ecdaf0abdd605a8a0c17e1be","set":{"es":"Enciclopedia","example_es":"Busqué información sobre un gato poco común en la enciclopedia."}}
+{"id":"task-422dd79d4662258a8a1d7578","set":{"es":"Caída brusca de precios; desplome","pos":"Sustantivo · Verbo con する","example_es":"Ayer se desplomó la cotización de las acciones."}}
+{"id":"task-d104187daf7ae50f79316037","set":{"es":"Masculino; varonil","example_es":"Es una persona muy masculina."}}
+{"id":"task-2748fedb36a9c68778331403","set":{"es":"Etiqueta; normas de cortesía","example_es":"Es importante respetar las normas de cortesía."}}
+{"id":"task-f84d90b4d8f67a4bd83305e4","set":{"es":"Gran estatua de Buda","pos":"Sustantivo","example_es":"En Kamakura también está esa enorme estatua de Buda, ¿verdad?"}}
+{"id":"task-0d399f09b9fc224ac19beaf5","set":{"es":"Sección de comentarios; campo de comentarios","pos":"Sustantivo","example_es":"Me alegraría mucho que me lo contaras en los comentarios.","en":"comments section; comment field"}}
+{"id":"task-5c20b122d7ed9666f39f7cba","set":{"es":"Resta; sustracción","pos":"Sustantivo · Verbo con する","example_es":"Mi hija está aprendiendo a restar en la escuela."}}
+{"id":"task-8dfdfc4c2638d4125b7e38d5","set":{"es":"Adjetivo","example_es":"大きい (grande) es un adjetivo.","example_en":"大きい (big) is an adjective."}}
+{"id":"task-82e1b4b686eb3fa624557223","set":{"es":"Edición vespertina de un periódico","example_es":"Vi esa noticia en el periódico de la tarde."}}
+{"id":"task-19b037ada1e8fd2f995d029b","set":{"es":"Sintoísmo","example_es":"La religión de su familia es el sintoísmo."}}
+{"id":"task-f7ea7fedb1f151cca4fbb45d","set":{"es":"Pantalla táctil; panel táctil","pos":"Sustantivo","example_es":"Para jugar al Tetris hacen falta botones; con una pantalla táctil es imposible, ¿verdad?"}}
+{"id":"task-05f8f2eed9148a8bc20b3863","set":{"es":"Institución de educación superior de ciclo corto","example_es":"Mi hermana menor se graduó en una institución de educación superior de ciclo corto.","en":"junior college; short-cycle college","nuance":"Abreviatura de 短期大学, generalmente de dos o tres años."}}
+{"id":"task-c056fdbaa80be59e23a61c18","set":{"es":"Motocicleta; moto","example_es":"Él va en moto."}}
+{"id":"task-3455394d69b5801677c7de91","set":{"es":"Número par","pos":"Sustantivo","example_es":"Los números pares son divisibles entre dos.","example_en":"Even numbers are divisible by two.","contrast":"奇数: número impar."}}
+{"id":"task-905d898c90deffa7d882483d","set":{"es":"Ponzu; salsa japonesa a base de cítricos","pos":"Sustantivo","example_es":"Aquel plato marinado en ponzu también se hizo viral, ¿verdad?","example_en":"That ponzu-marinated dish went viral too.","nuance":"Condimento de zumo cítrico; la versión habitual con salsa de soja se llama ポン酢醤油."}}
+{"id":"task-25d435688f2706d3c5ce660d","set":{"es":"Oyente; miembro de la audiencia","pos":"Sustantivo","example_es":"¿Están durmiendo bien, queridos oyentes?"}}
+{"id":"task-65b97349cba937446ae902da","set":{"es":"Descalzo; pies descalzos","pos":"Sustantivo","example_es":"Corrió descalzo por la playa.","variant":"裸足"}}
+{"id":"task-cd08bf99546c049aa33124c6","set":{"es":"Español (idioma)","pos":"Sustantivo","example_es":"Sé hablar inglés, español y chino."}}
+{"id":"task-14ca055a3fc3a498670c368b","set":{"es":"Nailon; nylon","example_es":"Esta chaqueta está hecha de nailon."}}
+{"id":"task-3c7f0c2205b1e1604bf4fdfe","set":{"es":"Ministerio de Asuntos Exteriores","example_es":"Consulté al Ministerio de Asuntos Exteriores sobre el visado."}}
+{"id":"task-e1abe97a3f1c044975a76845","set":{"es":"Asamblea general","example_es":"La asamblea general del próximo mes se celebrará en Tokio."}}
+{"id":"task-5644f32b85c25661df926b72","set":{"es":"Estación de bomberos","example_es":"En esta ciudad solo hay una estación de bomberos."}}
+{"id":"task-4f63a8b5a52b1afd28f5f3eb","set":{"es":"Pasar casualmente por un lugar","pos":"Verbo godan · Intransitivo","example_es":"Cuando pasé por casualidad frente a esa tienda, estaban de rebajas.","variant":"通りかかる"}}
+{"id":"task-e0c590431e903bcd3168d3d6","set":{"es":"Carne magra; carne roja del pescado","pos":"Sustantivo","example_es":"Pida, en lo posible, un corte que tenga bastante carne magra."}}
+{"id":"task-3560d0bcbd0a8917cbad2a32","set":{"es":"Avión a reacción","example_es":"Hay un avión a reacción volando."}}
+{"id":"task-a5e77ae76227cd2a481f3d26","set":{"es":"Fácil; sencillo","example_es":"Este problema es bastante fácil.","contrast":"優しい: amable, gentil; 易しい: fácil."}}
+{"id":"task-df2c6987bb72ea5948b2e1c7","set":{"es":"Seta shiitake","pos":"Sustantivo","example_es":"Lleva shiitake, kombu y demás ingredientes, y está realmente rico.","variant":"椎茸・シイタケ"}}
+{"id":"task-383d85d00f4c1726361c963d","set":{"es":"Almeja japonesa; almeja de Manila","pos":"Sustantivo","example_es":"Me pusieron abundantes almejas.","variant":"浅蜊・あさり"}}
+{"id":"task-5d73b2c44ee2eddc025639e8","set":{"es":"Órgano (instrumento musical)","example_es":"Cantamos himnos acompañados por un órgano."}}
+{"id":"task-cd5bd33bd1690f1cfd0f239b","set":{"es":"Arrozal inundado","example_es":"Fuera de la ventana se extendían los arrozales."}}
+{"id":"task-dfbe89e93772264f64435646","set":{"es":"Recién horneado; recién asado","pos":"Sustantivo · Modificador con の","example_es":"Esto está recién hecho a la plancha, ¿verdad?","variant":"焼きたて","pattern":"Verbo en base de ます + たて: 焼く → 焼きたて"}}
+{"id":"task-b6570a3365cee506b0c2b590","set":{"es":"Interrupción de un servicio de transporte o comunicación","example_es":"Esta mañana se interrumpió el servicio de trenes por un corte eléctrico.","en":"service disruption; suspension of service","example_en":"Train service was suspended this morning due to a power outage.","contrast":"普通（ふつう）: normal, habitual."}}
+{"id":"task-b5526b29da70e5c5deb92070","set":{"es":"Verbo","pos":"Sustantivo","example_es":"食べる (comer) es un verbo.","example_en":"食べる (to eat) is a verb."}}
+{"id":"task-1390e83268d74761cc276bea","set":{"es":"Entrada; boleto de acceso","example_es":"La entrada cuesta 3000 yenes."}}
+{"id":"task-a18774c705dcdb6851353ec6","set":{"es":"Borrasca; zona de baja presión atmosférica","example_es":"Se acerca una zona de baja presión.","example_en":"A low-pressure system is approaching."}}
+{"id":"task-874eceb933f521831bc81000","set":{"es":"Higiénico; salubre","example_es":"Este restaurante es higiénico y da tranquilidad."}}
+{"id":"task-89956953460c3691fe4e57e7","set":{"es":"Viento frío de finales de otoño o principios de invierno","example_es":"Fuera sopla un viento frío de principios de invierno.","variant":"木枯し・凩"}}
