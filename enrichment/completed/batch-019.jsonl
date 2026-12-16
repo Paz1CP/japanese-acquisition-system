@@ -48,3 +48,53 @@
 {"id":"task-bfd7a1d3cc119679b71c860c","set":{"es":"Audaz; atrevido","example_es":"Ella dice cosas bastante atrevidas, ¿verdad?","pos":"Adjetivo な · Sustantivo"}}
 {"id":"task-c16c6e5ff96d35cace9e7012","set":{"es":"Anuncio; presentación; anunciar","example_es":"Se anunciaron los nombres de quienes aprobaron.","pos":"Sustantivo · Verbo con する · Transitivo"}}
 {"id":"task-c1e637252d1262eeaae64d13","set":{"es":"Repaso; repasar lo estudiado","example_es":"Es mejor repasar antes del examen.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-c3e7704793d3014569b2fc5c","set":{"es":"Victoria en un torneo; ganar el campeonato","example_es":"Ganamos el campeonato gracias a su actuación.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-c4c7be04dd96582baf5c6c13","set":{"es":"No mucho; no demasiado (con negación)","example_es":"Esto no me gusta mucho.","pos":"Adverbio","nuance":"あんまり es una variante coloquial de あまり."}}
+{"id":"task-c4d8af1025e4990984a8a315","set":{"es":"Esfuerzo; esforzarse","example_es":"Esforcémonos más.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-c58a5618cb7faa28892cc787","set":{"es":"Hábil; diestro; mañoso","example_es":"Es una persona bastante hábil.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-c7a25299a52d955bada43479","set":{"es":"Explicación; comentario explicativo","example_es":"¿Podrías explicarme este problema?","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-c8153391124fc385a2976dc5","set":{"es":"Responsabilidad; encargarse de algo","example_es":"¿Quién se encargará de este asunto?","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-ca5b23522bf9127ba7225302","set":{"es":"Emoción profunda; conmoverse","example_es":"Me conmovió su amabilidad.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-cba17a401a43eb5939bb095e","set":{"es":"Descanso; pausa; descansar","example_es":"Descansemos un poco.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-cbea28cb808871dac13cd73e","set":{"es":"Excusa; poner excusas","example_es":"No pongas excusas. Está claro que te equivocas.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-cbf1f38b57ac962864858ee1","set":{"es":"Adecuado; apropiado; hecho sin cuidado (según contexto)","example_es":"No encuentro una respuesta adecuada a esa pregunta.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-cc03130d39fbcd19b0fc71e4","set":{"es":"Perdón; lo siento","example_es":"Perdóname, hermana.","pos":"Interjección · Expresión","nuance":"ごめんなさい es más cortés; ごめん es familiar."}}
+{"id":"task-cdf3f14be938991e68f35289","set":{"es":"Concentración; concentrarse","example_es":"Concéntrate en estudiar.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-ce702d3c5c65ca1720a0a46a","set":{"es":"Diverso; variado; de distintos tipos","example_es":"Experimenté muchas cosas diferentes.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-d44d929e93a99d37b662740f","set":{"es":"Quieto; sin moverse; permanecer inmóvil","example_es":"Por favor, quédate quieto. No te muevas.","pos":"Adverbio","pattern":"じっとする; じっと + verbo"}}
+{"id":"task-d463bb854ba041d78eb764ef","set":{"es":"Solo; nada más que; acabar de hacer algo (verbo en た + ばかり)","example_es":"Acabo de comer.","pos":"Partícula adverbial","nuance":"ばっかり es coloquial. Vたばかり expresa una acción reciente; Nばかり indica exclusividad."}}
+{"id":"task-d4730040f91fa0fdb9b1105a","set":{"es":"Reconciliación; hacer las paces","example_es":"Hice las paces con el amigo con el que me había peleado.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-d68100924581637a440f4d3f","set":{"es":"Desafío; afrontar un reto; intentar algo nuevo","example_es":"Está probando cosas nuevas.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-d6c2dca97a421c6beb9a1fec","set":{"es":"Observación; observar","example_es":"Observar el comportamiento de los gorilas.","pos":"Sustantivo · Verbo con する · Transitivo","example_en":"To observe the gorillas' behavior."}}
+{"id":"task-d6c92483b1f9995c03c11b34","set":{"es":"Contrato; celebrar un contrato","example_es":"Quisiera hacer un contrato nuevo…","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-d7b0fd301e30ce283be55ecf","set":{"es":"Tensión; nerviosismo; ponerse nervioso","example_es":"Me pone nervioso encontrarme con esa persona.","pos":"Sustantivo · Verbo con する · Intransitivo","example_en":"I'm nervous about meeting them."}}
+{"id":"task-d7f57fdacf92b2e5972aa4b9","set":{"es":"Excelente; sobresaliente","example_es":"Es un alumno excelente.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-d904620bcf2601f6f262b9f3","set":{"es":"Secuestro; secuestrar","example_es":"Secuestraron a esa niña.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-da9723b253dc0cdf22d7e7e7","set":{"es":"Ejecución; llevar a cabo","example_es":"Él llevó a cabo aquel plan.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-dc8a5781aa5b85697c26dcee","set":{"es":"Gratitud; agradecimiento; agradecer","example_es":"Estoy agradecido con mi familia.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-dcc400c2fdbb9544e7552f72","set":{"es":"Evacuación; ponerse a salvo; refugiarse","example_es":"¡Hay un incendio! Evacuemos rápido.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-dd37cc1c1017837dfe009e97","set":{"es":"Contacto; entrar en contacto","example_es":"El espía entró en contacto con el enemigo.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-dd7a45cb86c7b3d82e456ab3","set":{"es":"Alarde; presumir de algo; orgullo","example_es":"Suele presumir de sus calificaciones, ¿verdad?","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-ddf6b664d1ef4ab8f2cd8452","set":{"es":"Atención; precaución; tener cuidado","example_es":"Tenga cuidado con los autos, por favor.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-deff97c4db56158d67d85d6c","set":{"es":"Especial; excepcional","example_es":"Eres una persona especial para mí.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-e00c09f7049fa9be1883daab","set":{"es":"Varios; diversos; de diversas maneras","example_es":"Él sabe de muchas cosas.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-e099a2af1b798337c11ec1a9","set":{"es":"Llamativo; vistoso; ostentoso","example_es":"Siempre lleva ropa llamativa.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-e10250bdce34a8d84873825b","set":{"es":"Investigación; indagación; investigar","example_es":"Estamos investigando ese problema.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-e138e664c28d6f1f95afe393","set":{"es":"Teléfono; llamada telefónica; llamar por teléfono","example_es":"Te llamaré más tarde.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-e3444d2d1ca23fceb8606eef","set":{"es":"Puro; genuino; inocente","example_es":"No debemos herir el corazón inocente de los niños.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-e3bd0f67e344fb6f75f50bf3","set":{"es":"Amor romántico; enamorarse; tener una relación amorosa","example_es":"Nunca te has enamorado, ¿verdad?","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-e4058277796af7099621ff3e","set":{"es":"Suicidio; morir por suicidio","example_es":"El autor del delito murió por suicidio antes de que la policía lo detuviera.","pos":"Sustantivo · Verbo con する · Intransitivo","example_en":"The perpetrator died by suicide before the police could arrest him."}}
+{"id":"task-e43e1f75bd581ac2a0cf9296","set":{"es":"Presentación; introducción; presentar a alguien","example_es":"Les presenté a mi novia a mis padres.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-e44d4855ffc7924ba7cd54b7","set":{"es":"Desplazamiento; traslado; desplazarse","example_es":"Nos desplazamos en un auto alquilado.","pos":"Sustantivo · Verbo con する · Transitivo · Intransitivo"}}
+{"id":"task-e4f3981184176c1500c6d1fb","set":{"es":"Identificación; identificar; especificar","example_es":"Al parecer, la policía identificó al culpable.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-e536d2606234dd5034e281e5","set":{"es":"Aceptación razonada; quedar convencido","example_es":"Su explicación me convenció.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-e5b86e9fdc0ef5292f1f3f19","set":{"es":"Simple; sencillo; poco complicado","example_es":"Es una persona sencilla.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-e5ba26a525fdb2ff56f2c453","set":{"es":"Interpretación musical; tocar un instrumento","example_es":"Ella tocó el violín magníficamente.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-e5ff2b2716893800785e59ce","set":{"es":"Retiro; retirarse de una actividad profesional","example_es":"Se retiró del béisbol profesional.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-e7d1c7909e63527df0bf8998","set":{"es":"Serio; responsable; aplicado","example_es":"Es una persona seria y responsable.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-e88e115338c9d75f8b22a6cc","set":{"es":"Reencuentro; volver a encontrarse","example_es":"Ella se sintió muy feliz al reencontrarse con él.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-e9709ed510c28413f4f8f7d6","set":{"es":"Misterioso; extraño; inexplicable","example_es":"Es una historia muy misteriosa, ¿verdad?","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-e98697b298c85c277361621b","set":{"es":"Descortés; grosero","example_es":"Era una persona descortés, ¿verdad?","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-e98e4f40f3c276d618ae2243","set":{"es":"Destrucción; destruir","example_es":"La destrucción de la naturaleza sigue avanzando.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-ec8fd821d0f262f24bdec251","set":{"es":"Aliviarse; sentirse aliviado","example_es":"Me sentí aliviado al llegar a casa.","pos":"Adverbio","pattern":"ほっとする"}}
+{"id":"task-ed692df18afd36321b0e7bdc","set":{"es":"Imposibilidad; exceso; forzarse más de la cuenta","example_es":"No te esfuerces más de la cuenta, ¿sí?","pos":"Sustantivo · Verbo con する · Intransitivo","nuance":"無理だ significa «es imposible»; 無理をする significa excederse o forzarse."}}
