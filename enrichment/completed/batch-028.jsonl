@@ -38,3 +38,53 @@
 {"id":"task-cf8e94b84c9d8fcfcebfd63f","set":{"es":"Navidad"}}
 {"id":"task-0a70c5d947ba865c55f0055d","set":{"es":"Compañero de clase","example_es":"Habla inglés mejor que cualquiera de sus compañeros de clase.","example_en":"Her spoken English is better than that of any of her classmates."}}
 {"id":"task-fbaadf380aac807416b1225a","set":{"es":"Consejo; asesoramiento; aconsejar"}}
+{"id":"task-28877b2f61c91d536671153a","set":{"es":"Placer; goce","example_es":"Se entregó al placer."}}
+{"id":"task-30c5534c2cbdaa1c353bd753","set":{"es":"Autoridad; facultad; competencia; permiso","example_es":"Los despojaron de su autoridad.","example_en":"They were stripped of their authority."}}
+{"id":"task-7411b2906e1b5d8a562df969","set":{"es":"Poder ganar dinero; poder obtener ingresos","en":"To be able to earn money","pos":"Verbo ichidan · Potencial de 稼ぐ","example":"この仕事なら十分に稼げる。","example_es":"Con este trabajo puedo ganar suficiente dinero.","example_en":"I can earn enough with this job.","nuance":"Forma potencial de 稼ぐ."}}
+{"id":"task-ecdbae3235b8b2d43331d48c","set":{"es":"Lo mejor; máximo esfuerzo","example_es":"Hizo todo lo que pudo."}}
+{"id":"task-9433ddc0efa26538c373f9ff","set":{"es":"Amigo de la infancia","example_es":"Somos amigos desde la infancia.","example_en":"We are childhood friends.","variant":"幼馴染"}}
+{"id":"task-d79421bb4b0104c44f2b6f05","set":{"es":"Cincuenta","en":"Fifty","example":"この箱には五十個入っています。","example_es":"Esta caja contiene cincuenta unidades.","example_en":"There are fifty items in this box."}}
+{"id":"task-5b95ceaf3afc3f357a8e6ac2","set":{"es":"Cómodo; agradable; confortable"}}
+{"id":"task-581fa67a6832423b0e9cac69","set":{"es":"Cielo azul"}}
+{"id":"task-158f8be92f4d8058e8e89f36","set":{"es":"Domingo","variant":"日曜日"}}
+{"id":"task-ae8cd384eea09df935f07308","set":{"es":"Mortal; fatal; decisivo (en sentido negativo)","en":"Fatal; lethal; critical","example":"それは致命的なミスだった。","example_es":"Fue un error fatal.","example_en":"It was a fatal mistake."}}
+{"id":"task-87d3e3d4f418ab012fc76e4d","set":{"es":"Lago","example_es":"El lago es profundo en este punto."}}
+{"id":"task-1b92c76aab057e8257dbcca3","set":{"es":"Muebles; mobiliario","example_es":"Esos muebles son de mi madre."}}
+{"id":"task-1eba61bddd0686382d32efdb","set":{"es":"Consentimiento; aceptación; aceptar","example":"彼は私の提案を承諾した。","example_es":"Aceptó mi propuesta.","example_en":"He accepted my proposal."}}
+{"id":"task-ffb08f59d839f732f922c885","set":{"es":"Hambre; estómago vacío"}}
+{"id":"task-0f8c9493fb9dfe08341e9dc2","set":{"es":"Mujer hermosa; mujer bella","example":"彼女は町で評判の美女だ。","example_es":"Es conocida en el pueblo por su belleza.","example_en":"She is known around town for her beauty."}}
+{"id":"task-5ba59e17d97394161b99b6dc","set":{"es":"Interpretación musical; tocar un instrumento","en":"Musical performance; to play an instrument","example_es":"¿Tocas algún instrumento?"}}
+{"id":"task-78390aacc8c76c15d203c3b2","set":{"es":"Confesión; confesar; admitir","en":"Confession; to confess"}}
+{"id":"task-454b53f5c1f3b3b79582d55e","set":{"es":"Bruja"}}
+{"id":"task-17f9108b7481b7d901493d53","set":{"es":"Rey"}}
+{"id":"task-1043975af09d1f0351b23cda","set":{"es":"Abandono; dejar a alguien atrás","example_es":"Es importante saber cómo encender un fuego por si te dejan abandonado en una isla desierta."}}
+{"id":"task-0da7b2535612d050eec67809","set":{"es":"Arrogante; soberbio; arrogancia","example_es":"Además de ignorante, es arrogante.","example_en":"Besides being ignorant, he is arrogant."}}
+{"id":"task-14566e3ac30283a4c38ce2a0","set":{"es":"El mes pasado","example_es":"Me resfrié el mes pasado."}}
+{"id":"task-c95680376f498dcd756127d3","set":{"es":"Una noche; de la noche a la mañana","example_en":"He spent a night in jail."}}
+{"id":"task-e963461ff1d90ef944cc0aa0","set":{"es":"De la misma edad","example_en":"She is the same age as me."}}
+{"id":"task-8ef0a076ef6dcd7921024d84","set":{"es":"Quedarse mucho tiempo; estancia prolongada","example_es":"Hoy no puedo quedarme mucho tiempo."}}
+{"id":"task-c665363fbfbbaa9c32273d8e","set":{"es":"Impedimento; inconveniente; obstáculo","example_es":"En la época en que la ciencia no era tan importante como ahora, no había inconveniente en dejarla en manos de los científicos."}}
+{"id":"task-cf715966e64fe0056a7d04bb","set":{"es":"Búsqueda; perseguir un objetivo o ideal","example_es":"Los corredores de bolsa desesperados por obtener ganancias no siempre respetan las reglas."}}
+{"id":"task-07b2d3710d795e6c1c7988c3","set":{"es":"Teoría"}}
+{"id":"task-c172476506dedbcd14c506c6","set":{"es":"Cáncer (literal o figurado)","variant":"がん"}}
+{"id":"task-c3957cd7907305eff54bad82","set":{"es":"Comunicación"}}
+{"id":"task-53f76689859a61dd7919356b","set":{"es":"Traición; deslealtad"}}
+{"id":"task-dd377c1efb428f6966a3e0bd","set":{"es":"Un tanto; ligeramente; algo","pos":"Adverbio","example_es":"Eso es un tanto repentino.","example_en":"That is rather abrupt."}}
+{"id":"task-f9f3bda45043d9567815d08a","set":{"es":"Amenaza; intimidación; coacción","en":"Threat; intimidation; coercion"}}
+{"id":"task-8d2a92b1defc9b594ae211b9","set":{"es":"Ensalada"}}
+{"id":"task-8dfbd009cca7fd0782a685c8","set":{"es":"Cuerda"}}
+{"id":"task-ed67f6ed6851b01c26a7ad10","set":{"es":"Compañía; acompañar (forma humilde)","en":"Companion; accompanying someone","example_es":"Con mucho gusto lo acompañaré."}}
+{"id":"task-dd7b8bfaf8347a9ad057dca6","set":{"es":"Y; así como (registro formal)","example_es":"El descuento no se aplica a todos los productos ni a todos los restaurantes."}}
+{"id":"task-a35e0cb26adbe62b97667058","set":{"es":"Malvado; perverso; maldad"}}
+{"id":"task-6813f703c3ae879d15aacbbb","set":{"es":"Gravedad; fuerza gravitatoria"}}
+{"id":"task-90923bdd1c64622139143bb1","set":{"es":"Color plateado","example_es":"La reina lucía un espléndido vestido plateado."}}
+{"id":"task-3b1f2274b97ebabaa07e4858","set":{"es":"Vasto; extenso; inmenso","example":"目の前に広大な草原が広がっている。","example_es":"Ante nosotros se extiende una vasta pradera.","example_en":"A vast grassland stretches out before us."}}
+{"id":"task-e134824a2acc66e7df436860","set":{"es":"Matar (grafía coloquial de やる)","en":"To kill; to do someone in (slang)","nuance":"Grafía deliberada de tono violento o vulgar; no equivale al uso neutro de やる."}}
+{"id":"task-a926a8952c10ad646997f90f","set":{"es":"Envío; transmisión; enviar","example_en":"This email address is for outgoing messages only. Replies are not accepted."}}
+{"id":"task-411eb2badab47c4bbb0b2757","units":[{"id":"src-c13bd719e2be1873f0cffe36","es":"Mucho tiempo sin estar en contacto; ausencia prolongada","en":"Long absence; being out of touch","example_es":"He estado mucho tiempo sin ponerme en contacto con usted.","variant":"ご無沙汰","nuance":"ご無沙汰しています es una fórmula cortés al retomar el contacto."}],"remove":["a8a6a7487cefab71508a1661"],"reason":"Equivalent orthographic variants consolidated; retained compatible audio and recorded the alternative spelling."}
+{"id":"task-7e93e05056f7febbe565f589","set":{"es":"Quince","en":"Fifteen"}}
+{"id":"task-d7f56e19faf92c0da42ff6b2","set":{"es":"Procedimiento; pasos; orden de ejecución","example_es":"El abogado decidió los pasos que seguiría."}}
+{"id":"task-1052e5767e1572f59a2b7e7a","set":{"es":"Principiante; novato"}}
+{"id":"task-a5fed3f726df26b44fe1e737","set":{"es":"Fruta"}}
+{"id":"task-5168817fa8a901d000335bb4","set":{"es":"Sobre (para cartas)"}}
+{"id":"task-6965a94a249fbcb5184bfb6b","set":{"es":"Estanque","example_es":"El estanque está congelado."}}
