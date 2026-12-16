@@ -98,3 +98,53 @@
 {"id":"task-3aa2653fe4b7513ee39566a7","set":{"es":"Transferencia de dinero; remesa","example_es":"Ya hice la transferencia a nuestro socio comercial."}}
 {"id":"task-283a9b6a16ef3c550ed19a5c","set":{"es":"Organización de las Naciones Unidas; ONU","example_es":"La sede de las Naciones Unidas está en Nueva York."}}
 {"id":"task-ca4fb0ec45bba6308f27072e","set":{"es":"Bon odori; danza tradicional del festival Obon","example_es":"Fuimos todos al baile del festival Obon."}}
+{"id":"task-3e8901141fb2b071c6a01768","set":{"es":"Corriente marina; corriente oceánica","example_es":"Aquí confluyen dos corrientes marinas."}}
+{"id":"task-2abc97ba585164cf69c7d194","set":{"es":"Mirin; condimento japonés dulce elaborado con arroz","example_es":"Pon en la olla la carne cortada, salsa de soja, mirin, sake y azúcar.","pos":"Sustantivo"}}
+{"id":"task-44b61534bee73f2203b89ae0","set":{"es":"Periodo anterior; primera mitad de un periodo; primer semestre","example_es":"Las ventas del periodo anterior fueron muy buenas.","example_en":"Sales in the previous period were very good."}}
+{"id":"task-8b85387eb40fda87ff64f1c1","set":{"es":"Formal; de carácter formal","example_es":"Hay tres niveles de formalidad.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-6f07a2f223799c0c9e0c0269","set":{"es":"Reforma; modificación de una ley o norma","example_es":"Pronto se modificará la legislación de tránsito."}}
+{"id":"task-c64cd5e62b656af9da62b831","set":{"es":"Polo Norte; región ártica","example_es":"No hay pingüinos en el Polo Norte."}}
+{"id":"task-e110b2975814e6e11e65df33","set":{"es":"Bolso de mano","example_es":"Olvidé mi bolso."}}
+{"id":"task-1c03a4c7685e34a54e1dc82b","set":{"es":"Droguería; farmacia con productos de higiene y cuidado personal","example_es":"Por supuesto, venden hilo dental en las droguerías y farmacias.","pos":"Sustantivo"}}
+{"id":"task-002c9378afe2ac31e2f8e38d","set":{"es":"Haiku; poema japonés breve","example_es":"Escribí un haiku utilizando la palabra «sakura»."}}
+{"id":"task-1679d30ad7e96ee01bbdf23f","set":{"es":"Bandera nacional","example_es":"La bandera de Japón es fácil de dibujar.","pos":"Sustantivo"}}
+{"id":"task-0685524dda098c44a1146890","set":{"es":"Torno de acceso; barrera de control de billetes","example_es":"Encontrémonos en los tornos de acceso."}}
+{"id":"task-1a09da9e8067b3723b6459bf","set":{"es":"Suma; adición aritmética","example_es":"Mi hija aprendió a sumar en la escuela."}}
+{"id":"task-69e9c2c76440fefcef54788c","set":{"es":"Colirio; gotas para los ojos","example_es":"Como tenía los ojos cansados, me puse unas gotas."}}
+{"id":"task-ccd847db8944b8fee099b385","set":{"es":"Cierre temporal de una escuela; suspensión de clases","example_es":"La escuela está cerrada esta semana."}}
+{"id":"task-563acc24012f3a881350c3db","set":{"es":"White Day; día de devolución de regalos de San Valentín (14 de marzo)","example_es":"Esto se llama White Day.","pos":"Sustantivo","en":"White Day (March 14, when Valentine's gifts are reciprocated)"}}
+{"id":"task-5689cd62d28e648d42998d2d","set":{"es":"Pintura al óleo; cuadro al óleo","example_es":"Pinto al óleo como afición."}}
+{"id":"task-e8b7280cc77670b290d53e09","set":{"es":"Texto en inglés; escrito en inglés","example_es":"Escribió una carta en inglés."}}
+{"id":"task-adf55ce294f1d3a38471522b","set":{"es":"Zona tropical; trópicos","example_es":"En la tienda hay frutas tropicales expuestas."}}
+{"id":"task-4cfe61375e6dbf02d912afba","set":{"es":"Nombre de persona; antropónimo","example_es":"¿Es este un nombre japonés?"}}
+{"id":"task-686cf336d775ea557123e7f2","set":{"es":"Con soltura; sin dificultad; de manera fluida","example_es":"Pero ese arroz frito tan rico se come sin ningún esfuerzo, ¿verdad?","pos":"Adverbio mimético","variant":"すいすい"}}
+{"id":"task-177ad1c6697d35be733da5ba","set":{"es":"Exposición; muestra","example_es":"Ayer fui a una exposición de pintura.","example_en":"Yesterday I went to an art exhibition."}}
+{"id":"task-e144656f8de8aa3f97d4792c","set":{"es":"Continuar; sucederse; seguir a continuación","example_es":"Bien, sigan disfrutando del video.","pos":"Verbo godan · Intransitivo","nuance":"引き続き funciona como adverbio: «a continuación», «sin interrupción»."}}
+{"id":"task-9e311144aba59dc50f132048","set":{"es":"Espaguetis","example_es":"Y al parecer esos espaguetis llevan kétchup, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-06bd233d47be9c3d39995644","set":{"es":"Chikuwa; pastel de pescado de forma tubular","example_es":"Los chikuwa ya están completamente listos.","pos":"Sustantivo","variant":"竹輪"}}
+{"id":"task-6ca0cc2cd790a0efe5e2ed7d","set":{"es":"Esponjoso; tierno y harinoso (textura de alimentos cocidos)","example_es":"La textura esponjosa del camote y el queso fundido son una combinación excelente.","pos":"Adverbio mimético · Verbo con する","variant":"ほくほく"}}
+{"id":"task-75affb2dc54a9dc4ddfe2a6f","set":{"es":"Apertura; inauguración de un acto o reunión","example_es":"El festival deportivo comienza a las nueve."}}
+{"id":"task-ebcfc499a698559c639ea944","set":{"es":"Go; juego de estrategia de tablero","example_es":"Su afición es jugar al go."}}
+{"id":"task-58c6fc16347d73ce41c30703","set":{"es":"Surf; practicar surf","example_es":"Mucha gente está practicando surf.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-8c8696ef5249e9adf0e8442d","set":{"es":"Completamente duro; rígido; sonido de golpeteo","example_es":"El estanque está completamente congelado.","pos":"Adverbio mimético · Adjetivo な","variant":"カチカチ"}}
+{"id":"task-1d7895f8208f1edea6824ff8","set":{"es":"Comida china; cocina china","example_es":"Este parece más bien un plato chino, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-a2de72bae4f7bca6121899c4","set":{"es":"Casamentero; intermediario matrimonial; padrino de boda tradicional","example_es":"Aquella pareja fue la intermediaria de nuestro matrimonio.","example_en":"That couple acted as our matchmakers."}}
+{"id":"task-8de68aba25ca44df6229e458","set":{"es":"Depósito bancario; dinero depositado; depositar","example_es":"Tengo dinero depositado en este banco."}}
+{"id":"task-8b79e8684eb9cfd7e1aa99ef","set":{"es":"Oyente; persona que escucha","example_es":"Ella siempre adopta el papel de oyente.","example_en":"She always takes on the role of listener."}}
+{"id":"task-52721946f83d18f372c4aae0","set":{"es":"Ingresos y gastos; balance de cuentas","example_es":"Los ingresos y gastos del hogar no cuadran."}}
+{"id":"task-08feed9a58a6f81c28cb5497","set":{"es":"Yate; velero","example_es":"Disfruté de un paseo en yate."}}
+{"id":"task-46de551eb3198542c906f524","set":{"es":"Revisor de tren; conductor encargado de los pasajeros","example_es":"El revisor pasó por los vagones."}}
+{"id":"task-78c50ea51aec7d6ac9abfeec","set":{"es":"Año anterior","example_es":"Los beneficios aumentaron respecto al año anterior."}}
+{"id":"task-c0926c5eabc371e8e4ef31a4","set":{"es":"Barbería; barbero","example_es":"Ayer me corté el pelo en la barbería."}}
+{"id":"task-5392993ee8427aabbbd5cfc2","set":{"es":"Programa de estudios; curso formativo","example_es":"Completó el programa del primer año."}}
+{"id":"task-98ad54257abcb7108daa63f2","set":{"es":"Obstetricia y ginecología; departamento de ginecología y obstetricia","example_es":"Últimamente, la escasez de servicios de obstetricia y ginecología se ha convertido en un problema."}}
+{"id":"task-4be895cdc5c1be467d7a1251","set":{"es":"Península","example_es":"El tifón atravesó esa península."}}
+{"id":"task-27eb9c89a369da4fab14104d","set":{"es":"Industria pesquera; actividad pesquera","example_es":"Se dedican a la pesca comercial."}}
+{"id":"task-89aa0173a7b4566395108c6d","set":{"es":"Aumento de precio; encarecimiento","example_es":"Las verduras se están encareciendo, ¿verdad?","pos":"Sustantivo · Verbo con する","nuance":"値上がり describe la subida del precio; 値上げ, el acto de subirlo."}}
+{"id":"task-751f39c75f34aa9a2c072446","set":{"es":"Anuncio publicitario; comercial","example_es":"Ella aparece en un anuncio de televisión.","pos":"Sustantivo"}}
+{"id":"task-4000ba4817379250a5bd129f","set":{"es":"Salida de un país; salir del país","example_es":"Saldré del país dentro de una semana."}}
+{"id":"task-594b6552055fcc9cc76768b8","set":{"es":"Consumidor","example_es":"Esta ley tiene como finalidad proteger a los consumidores."}}
+{"id":"task-695e4c1f28a18465656bc8cf","set":{"es":"Kalbi; costilla de res o carne de costillar para yakiniku","example_es":"Así se consigue que la carne de costilla para yakiniku quede tierna y deliciosa.","pos":"Sustantivo","en":"Kalbi; short ribs or rib meat for grilling"}}
+{"id":"task-1611c06fea0726c4118fb295","set":{"es":"Apéndice; suplemento; regalo incluido con una revista","example_es":"El obsequio incluido este mes es un DVD de anime."}}
+{"id":"task-0059b40eafe57b5570b3b7b1","set":{"es":"Uva","example_es":"Me gustan las uvas.","pos":"Sustantivo","variant":"葡萄／ブドウ"}}
+{"id":"task-20d93febdd7f1c3bb972ea5c","set":{"es":"Lectura; comprensión lectora","example_es":"Estudié mucho la comprensión auditiva y lectora.","pos":"Sustantivo"}}
