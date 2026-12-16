@@ -1,0 +1,50 @@
+{"id":"task-fc7982b2533674c62c7f6729","set":{"es":"Pueblo; población (en sentido político)","example_es":"Ejerció la política en beneficio del pueblo."}}
+{"id":"task-e96128ac2cf177000cec37ed","set":{"es":"Público; administrado por una entidad pública","example_es":"Frente a la estación hay una biblioteca pública.","pos":"Sustantivo · Modificador con の"}}
+{"id":"task-3ff5cedb57131faa036d9a14","set":{"es":"Cargador (de baterías o dispositivos)","example_es":"Si no tienen un cargador con cable largo, les recomiendo que prueben a comprar uno.","pos":"Sustantivo"}}
+{"id":"task-4997a03a4d892fe6150d9228","set":{"es":"Gominola; gomita de dulce","example_es":"Te dicen cosas como «si buscas gomitas, son estas», ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-657e0819e7c561357e6c3794","set":{"es":"Pepino","example_es":"Comí pepino con miso.","variant":"胡瓜／キュウリ"}}
+{"id":"task-2d4ffdfc668fcedb2e014079","set":{"es":"Mentalidad; actitud mental","example_es":"Es la mentalidad que conviene adoptar cuando un reto te causa inquietud.","pos":"Sustantivo"}}
+{"id":"task-b5626b696b100a1eca6ffa16","set":{"es":"Hasta ahí; hasta ese punto; tanto","example_es":"Creo que no tardará tanto.","pos":"Expresión adverbial"}}
+{"id":"task-ca2eb47c86b59754fa2ae123","set":{"es":"Factura de electricidad; costo de la electricidad","example_es":"Ah, el aire acondicionado sale caro en electricidad.","pos":"Sustantivo"}}
+{"id":"task-69cedda7b9bb4871415cfe42","set":{"es":"Moderno; de estilo moderno","example_es":"Ese edificio es moderno, ¿verdad?","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-25b80e483beed022f67e5435","set":{"es":"Vía Láctea","example_es":"Esta noche se puede ver la Vía Láctea, ¿verdad?"}}
+{"id":"task-16c7fdac91f177574b711073","set":{"es":"Pulgada","example_es":"Bien, este tiene un tamaño de diez pulgadas, ¿verdad?","pos":"Sustantivo · Unidad de medida"}}
+{"id":"task-c6cbdf108a2e621dff4e4ea1","set":{"es":"Ropa interior; prenda que se lleva directamente sobre la piel","example_es":"Como tenía frío, me puse ropa interior abrigada."}}
+{"id":"task-afe571ecf02e1cd0190021a8","set":{"es":"Árbol de Navidad","example_es":"Aunque es verano, hay un árbol de Navidad.","pos":"Sustantivo"}}
+{"id":"task-f1c9ca0ae058098e17c5ad2f","set":{"es":"Ingeniería","example_es":"Estudió ingeniería en la universidad."}}
+{"id":"task-204e252cc892479c7a538692","set":{"es":"Sello postal; estampilla","example_es":"Compré una estampilla en la oficina de correos."}}
+{"id":"task-4157df1be6fc697e28742a14","set":{"es":"Emperador de Japón","example_es":"Japón tiene un emperador.","en":"Emperor of Japan"}}
+{"id":"task-9d70afbb272c4074cd7224f9","set":{"es":"Sólido; materia en estado sólido","example_es":"El hielo es un sólido."}}
+{"id":"task-140d6f732ddbb53435ee229e","set":{"es":"Primera salida de un servicio de transporte; primer tren","example_es":"Tomé el primer tren."}}
+{"id":"task-9099c46488357e19605b6b51","set":{"es":"Día habitual de cierre de un establecimiento","example_es":"Este establecimiento cierra los miércoles."}}
+{"id":"task-b7d5e035ef0214dadac9d1c3","set":{"es":"Guarnición; acompañamiento de un plato","example_es":"Y espinacas como guarnición.","pos":"Sustantivo"}}
+{"id":"task-f0c8b2625127011644dfe4f6","set":{"es":"Subida de archivos a Internet; cargar un archivo","example_es":"Por ejemplo, al principio subía contenido todos los días.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-024414f97a95cb4b1c478181","set":{"es":"Pollito; cría de ave (especialmente de gallina)","example_es":"Vaya, los pollitos están buscando a alguien.","pos":"Sustantivo","variant":"雛／ヒヨコ"}}
+{"id":"task-e6ddb83f925b90e69f9b1c7b","set":{"es":"Restaurante de fideos soba","example_es":"Fui a un restaurante de soba a almorzar."}}
+{"id":"task-79f4b946a8907dbf981fb5a8","set":{"es":"Medicina interna; departamento de medicina interna","example_es":"Me examinaron el estómago en medicina interna."}}
+{"id":"task-7fbc3fe24f88c9b269c7eb3f","set":{"es":"Diccionario; obra de consulta","example_es":"Busqué en el diccionario una palabra que no conocía."}}
+{"id":"task-d07f7cb7350f256bbd740da9","units":[{"id":"src-40a2c13489dd9d0fea91a707","es":"Wasabi; condimento picante japonés","example_es":"El wasabi es indispensable para el sashimi, ¿verdad?","variant":"山葵／ワサビ"}],"remove":["src-0ad05d39e74b2665701ab6ac"],"reason":"Merged equivalent vocabulary entries, retaining the audio-linked example and spelling variants."}
+{"id":"task-ddd9797400a9979bc5edccd8","set":{"es":"Salón de belleza; peluquería","example_es":"Fui a la peluquería.","pos":"Sustantivo"}}
+{"id":"task-2c0fa385686075ab7252fe0e","set":{"es":"Konnyaku; alimento gelatinoso elaborado con konjac","example_es":"Como indica su nombre, este es konnyaku rojo.","pos":"Sustantivo","variant":"蒟蒻"}}
+{"id":"task-44a8c06e2025c66b8bf6da7f","set":{"es":"Radiografía; rayos X","example_es":"Me hicieron una radiografía en el hospital."}}
+{"id":"task-96a778f8f26c3b2727ff9c6f","set":{"es":"Rector; presidente de una universidad","example_es":"El rector pronunció unas palabras en la ceremonia de ingreso.","example_en":"The university president gave a greeting at the entrance ceremony."}}
+{"id":"task-543b9b4a06e2dcd477459571","set":{"es":"Arándano azul","example_es":"¿Cultivan arándanos en la granja?","pos":"Sustantivo"}}
+{"id":"task-489423e3a1fe3893b0611a95","set":{"es":"Cierre al tránsito; paso prohibido","example_es":"Dicen que esa carretera está cerrada al tránsito.","pos":"Sustantivo"}}
+{"id":"task-d9b365707aa76040123a66dd","set":{"es":"Crayón; lápiz de cera","example_es":"Estoy haciendo un dibujo con crayones.","pos":"Sustantivo"}}
+{"id":"task-9791c5fef07c0656d68821f5","set":{"es":"JR; grupo de compañías ferroviarias japonesas","example_es":"Voy al trabajo en los trenes de JR.","pos":"Nombre propio · Sustantivo","variant":"JR"}}
+{"id":"task-587e049d8a02cee88c2162c7","set":{"es":"Era Reiwa (iniciada el 1 de mayo de 2019)","example_es":"Como mencioné antes, ahora estamos en la era Reiwa.","pos":"Nombre propio"}}
+{"id":"task-38da3b46c3201925eb60e4e1","set":{"es":"Cobro; gasto en compras dentro de una aplicación o juego","example_es":"Uy, parece que voy a acabar gastando mucho en llaveros.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-7fc957a00b9f70f6b73dd93c","set":{"es":"Tejido; producto textil","example_es":"Ese pueblo es famoso por su industria textil."}}
+{"id":"task-386edfeb2c9d5773b89a202a","set":{"es":"Zurdo; zurdera","example_es":"Mi hijo es zurdo."}}
+{"id":"task-e5ede08c4c2ae7228c7b515a","set":{"es":"Pescados y mariscos; productos del mar","example_es":"Sirven un ramen de caldo espeso de huesos de cerdo y productos del mar.","pos":"Sustantivo"}}
+{"id":"task-a815abfbc52e3b030515cd04","set":{"es":"Chubasco repentino de la tarde (especialmente en verano)","example_es":"Me sorprendió un chubasco de camino a casa."}}
+{"id":"task-b4f262aa5d2c7710f6273af2","set":{"es":"Momento oportuno; ocasión propicia","example_es":"Deberías esperar el momento oportuno sin precipitarte."}}
+{"id":"task-ef1965d70f40327121f649a7","set":{"es":"Salida de un hotel; registro de salida","example_es":"La hora límite de salida son las doce.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-46100e0e438870d1584b50c5","set":{"es":"Campo deportivo; patio de recreo","example_es":"Juguemos al fútbol en el campo deportivo."}}
+{"id":"task-7c9ed025b49e318298bc7479","set":{"es":"Pañal","example_es":"Hana, vamos a pedir que te cambien el pañal.","pos":"Sustantivo"}}
+{"id":"task-91974845949be4539578eca1","set":{"es":"Fabricación; elaboración de un objeto","example_es":"Hacer una copia de la llave tarda unos dos días."}}
+{"id":"task-5a5a6f08f71b47b08984e6f4","set":{"es":"Infelicidad; desdichado","example_es":"No hay nadie tan desdichado como él."}}
+{"id":"task-79af00789ad067b727257d1b","set":{"es":"Agua potable; agua para beber","example_es":"Antes se usaba el agua del río para beber."}}
+{"id":"task-26f40864713ab0f3cdc35777","set":{"es":"La semana siguiente a la próxima; dentro de dos semanas","example_es":"Estaré ocupado la semana siguiente a la próxima."}}
+{"id":"task-947280576ec3f6bac8cc4d29","set":{"es":"Picado fino; cortar en trocitos muy pequeños","example_es":"Retira los tallos de diez hojas de shiso y pícalas finamente.","pos":"Sustantivo · Verbo con する","variant":"微塵切り"}}
+{"id":"task-63509d8a83575a766ed80752","set":{"es":"Subjetivo","example_es":"Esa es una opinión subjetiva."}}
