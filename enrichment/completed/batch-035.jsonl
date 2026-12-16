@@ -98,3 +98,53 @@
 {"id":"task-bebfaa039e83de7b43566a99","set":{"es":"Armario empotrado japonés; espacio de almacenamiento","example_es":"Guardé el futón en el armario."}}
 {"id":"task-4b4cafdf343c71cd1bc58e0b","set":{"es":"Funcionario público; empleado público","example_es":"Mi padre es funcionario público."}}
 {"id":"task-fc60770a1eb3b6d45a1cff34","set":{"es":"Defensa; defender a alguien; defensa jurídica","example_es":"Un amigo me defendió."}}
+{"id":"task-7b085efa3fb130004a291301","set":{"es":"Juegos Olímpicos","example_es":"Los Juegos Olímpicos se celebran cada cuatro años."}}
+{"id":"task-274948b3d17f6141a2623bed","set":{"es":"Cocerse; quedar cocido","example_es":"Las papas estarán cocidas enseguida."}}
+{"id":"task-c0aef4bfc16424df3e0949ec","set":{"es":"Holgazanear; descuidar una obligación","example_es":"¡Deja de holgazanear y ayúdame!","pos":"Verbo ichidan · Transitivo · Intransitivo"}}
+{"id":"task-1d8f43da14f7f696aecc9e95","set":{"es":"Bañarse en el mar; baño de mar","example_es":"Durante las vacaciones de verano voy a bañarme al mar."}}
+{"id":"task-9a77e14af6829b98e2c9f41e","set":{"es":"Baño al aire libre (especialmente de aguas termales)","example_es":"Las aguas termales a las que suelo ir tienen un baño al aire libre.","pos":"Sustantivo"}}
+{"id":"task-d3a22c4e971a6fc199804a8b","set":{"es":"Seis días; día seis del mes","example_es":"Regresé a Japón hace seis días."}}
+{"id":"task-fc609ebcff166f570908815e","set":{"es":"Luz eléctrica; lámpara eléctrica","example_es":"Las luces se encienden a las cinco de la tarde."}}
+{"id":"task-d139377025828b379ce027dd","set":{"es":"Pelarse; desprenderse la piel o cáscara","example_es":"Se me peló la piel por una quemadura solar.","pos":"Verbo ichidan · Intransitivo","variant":"剥ける"}}
+{"id":"task-d014520d5ffaac187af564f6","units":[{"id":"src-52f96c529b33e78e857d30d3","es":"Cocinar para uno mismo; preparar la propia comida","example_es":"Cocino para mí todos los días.","pos":"Sustantivo · Verbo con する · Intransitivo"}],"remove":["src-12a2e05ea41e58039b2576a9"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
+{"id":"task-435f470cd1f577c0708577fe","set":{"es":"Mutuo; recíproco","example_es":"La confianza mutua dentro del equipo es importante."}}
+{"id":"task-15b3bfeac3033ef12202b006","set":{"es":"De textura elástica, suave y masticable (como el mochi)","example_es":"Al comerlos, tienen una textura elástica y masticable.","pos":"Adverbio mimético · Adjetivo な · Verbo con する"}}
+{"id":"task-4bad6799abeb3008231accec","set":{"es":"Pingüino","example_es":"Los pingüinos caminan sobre la nieve.","pos":"Sustantivo"}}
+{"id":"task-ec6a887d5c43472a6f5fcfdb","set":{"es":"Festival de fuegos artificiales; espectáculo pirotécnico","example_es":"Sí, en verano hay muchos festivales de fuegos artificiales en Japón.","pos":"Sustantivo"}}
+{"id":"task-b4806292fce042bafd64e738","set":{"es":"Año siguiente; al año siguiente","example_es":"Se casó al año siguiente de graduarse de la universidad."}}
+{"id":"task-8b150f0f185363bc566d48ed","set":{"es":"Compartir; participación o cuota","example_es":"Sí, perdón, solo era algo que había pensado, pero quería compartirlo.","pos":"Sustantivo · Verbo con する","en":"Sharing; share; market share"}}
+{"id":"task-49bb10daf1eae62cd0a7bd7e","set":{"es":"Ajo","example_es":"Como me gusta el ajo, le pongo bastante.","pos":"Sustantivo","variant":"にんにく／大蒜"}}
+{"id":"task-f43d26976d35b5c96e347fd2","set":{"es":"Chiba (prefectura japonesa y ciudad del mismo nombre)","example_es":"Pensaba que vivía en Chiba.","pos":"Nombre propio"}}
+{"id":"task-2209f84b9486aaf6ce44fc7c","set":{"es":"Objetos de valor; pertenencias valiosas","example_es":"Lleve consigo sus objetos de valor, por favor."}}
+{"id":"task-5f628abd91775de749aafc2d","set":{"es":"Disfraz; disfrazarse","example_es":"¿De qué te disfrazaste?","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-b4c67bafb9e836aa5e9c2c14","set":{"es":"Fecha fijada; fecha límite; vencimiento","example_es":"Pague el importe antes de la fecha límite, por favor."}}
+{"id":"task-06b629fe5117f105662089d3","units":[{"id":"src-e35fb0d2a7efba801ba51343","es":"Calentar (un ambiente o espacio); dar calor","example_es":"Ahora estoy calentando el auto.","nuance":"暖める suele referirse al ambiente; 温める, a objetos, alimentos o el cuerpo."}],"remove":["src-dc1506e2073c988d67f1eb74"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
+{"id":"task-496cf640d6fc1cb4437b24ec","set":{"es":"Discurso","example_es":"Su discurso fue excelente.","pos":"Sustantivo"}}
+{"id":"task-dad592b2e7859b4088fa640d","set":{"es":"Reloj despertador","example_es":"El despertador sonó a las siete."}}
+{"id":"task-a7bab4e21f6e73b958667b1b","set":{"es":"Temporizador","example_es":"Intenta concentrarse usando un temporizador.","pos":"Sustantivo"}}
+{"id":"task-b0175b1e1ee584e63616d318","set":{"es":"Llavero","example_es":"Los diseños de los llaveros son bastante bonitos.","pos":"Sustantivo"}}
+{"id":"task-7178ee3e667fd02f5b9d9341","set":{"es":"Temporada óptima; momento en que un alimento está en su mejor punto","example_es":"Es decir, se refiere a ingredientes de temporada.","pos":"Sustantivo · Modificador con の"}}
+{"id":"task-64868b2a105bde2e27d80fba","set":{"es":"Paisaje urbano; aspecto de las calles y edificios","example_es":"Se ve el paisaje urbano a lo lejos.","pos":"Sustantivo","variant":"街並み"}}
+{"id":"task-5bd54b56321edfbaf48f90d8","set":{"es":"Sin parar; repetidamente; en abundancia","example_es":"No paraban de entrar llamadas.","pos":"Adverbio mimético","example_en":"Calls kept coming in nonstop."}}
+{"id":"task-b3d0278b14edc95a21b0a71a","set":{"es":"Dashi; caldo base japonés","example_es":"Eso es casi todo dashi.","pos":"Sustantivo","variant":"だし"}}
+{"id":"task-39e1d6f1909039c6d00762f9","set":{"es":"Muerte en combate; morir en la guerra","example_es":"Mi abuelo murió en la guerra."}}
+{"id":"task-f1f97fc2294f60cc9618a0c1","set":{"es":"Opción; complemento opcional","example_es":"De verdad que hay muchas opciones para elegir.","pos":"Sustantivo"}}
+{"id":"task-8c1bef7015b1b1da1268467d","set":{"es":"Jabón","example_es":"Lávese las manos con jabón, por favor.","variant":"石けん"}}
+{"id":"task-c06cbbae95ccca35079f4c8d","set":{"es":"Energía eléctrica; potencia eléctrica","example_es":"Este aire acondicionado no consume mucha electricidad."}}
+{"id":"task-74b1cfef696eb91e25ac03aa","set":{"es":"Clásicos; obras clásicas","example_es":"Me gusta leer obras clásicas."}}
+{"id":"task-d12bdd7b9a51f78e7848c01f","set":{"es":"Amanecer; salida del sol","example_es":"El amanecer es muy hermoso, ¿verdad?"}}
+{"id":"task-7dfd2410feaa81a797fd0441","set":{"es":"Afeitar; rasurar","example_es":"Mi padre se afeita la barba todos los días.","pos":"Verbo godan · Transitivo"}}
+{"id":"task-efeccc07e6643ffc79d97a4b","set":{"es":"Té verde","example_es":"Pero ¿saben qué diferencia hay entre el matcha y el té verde normal?","pos":"Sustantivo"}}
+{"id":"task-a434c3fc36f2acc2fc8021f0","set":{"es":"Fiebre; generación de calor","example_es":"A mi hija le dio fiebre de repente."}}
+{"id":"task-26c5b586701377c75ad90a16","units":[{"id":"src-7f1b1d67e3bc6ccca284c665","es":"Agotado; sin existencias","example_es":"Dicen que las entradas ya se agotaron."}],"remove":["src-97a0ca32b1a241d488af569b"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
+{"id":"task-705e28e90bee74986f774b23","set":{"es":"Manifestación; demostración (de un producto)","example_es":"Ella participó en la manifestación."}}
+{"id":"task-d558a81ffd4b0ef3b63f2d5a","set":{"es":"Comida ilimitada; modalidad de comer cuanto se quiera","example_es":"El contexto más habitual en que se utiliza es el de la comida ilimitada.","pos":"Sustantivo"}}
+{"id":"task-6d1fa273a8a3cbb2a2087066","set":{"es":"Proceso","example_es":"Y también es importante disfrutar del proceso de mejora.","pos":"Sustantivo"}}
+{"id":"task-8ead2f47ea296e78230a37fc","set":{"es":"Tostar; dorar al fuego directo; calentar al fuego","example_es":"Parece que la grasa del chāshū dorado al fuego combinará muy bien con esta sopa.","pos":"Verbo godan · Transitivo"}}
+{"id":"task-79e914c92f4168136fbd323c","set":{"es":"Como puede ver; tal como se aprecia","example_es":"Y así, como pueden ver, ha quedado todo despejado.","pos":"Expresión adverbial"}}
+{"id":"task-a9d4178982601d05b5ece368","set":{"es":"Comida proporcionada por una institución; almuerzo escolar","example_es":"Normalmente nos dan el almuerzo en la escuela.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-d3f9bb53f9684aa34486d2a9","set":{"es":"Reunión formal; conversaciones entre representantes","example_es":"Se dio a conocer el contenido de las conversaciones."}}
+{"id":"task-d48ee4c65e3e6d9a62756c6b","set":{"es":"Percha; colgador de ropa","example_es":"Además, también se rompió la percha.","pos":"Sustantivo"}}
+{"id":"task-471a4a7d2a1b5001d8034788","units":[{"id":"src-dec56de3be4d5ce17859da4d","es":"Sumo; lucha tradicional japonesa","example_es":"Todos los luchadores de sumo son fuertes."}],"remove":["src-88476a682b47812554d3c0f5"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
+{"id":"task-302260d7428c9679576ae726","units":[{"id":"src-371dd19ba302053bcef62a73","es":"Forma de escribir; cómo se escribe algo","example_es":"No sabe cómo escribir ese kanji."}],"remove":["src-2f251a770e7097fc550c0c20"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
+{"id":"task-a0fe99c52a2faee9b11ced15","set":{"es":"Origen; principio; procedencia","example_es":"Me interesa mucho el origen de las palabras."}}
