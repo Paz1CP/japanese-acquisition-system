@@ -158,3 +158,43 @@
 {"id":"task-696bfb4eb7162e4d2a890588","set":{"es":"Aretes; pendientes (especialmente sin perforación en japonés)","example_es":"Lleva unos aretes preciosos.","nuance":"ピアス suele referirse a pendientes que requieren una perforación."}}
 {"id":"task-c3dca946f3beaa7824b6cf69","set":{"es":"Presión atmosférica","example_es":"En las montañas altas la presión atmosférica es baja."}}
 {"id":"task-cab9ee1d5fecfed7a2bf4864","set":{"es":"Estufa de calefacción; calefactor","example_es":"En casa todavía usamos una estufa de calefacción."}}
+{"id":"task-880ea91854460a7590345ded","set":{"es":"Grosor; espesor","example_es":"Medí el grosor de la tabla."}}
+{"id":"task-0ec7979e29aa94fb1bcd9fc0","set":{"es":"Alto directivo; ejecutivo de una empresa","example_es":"Mañana se celebrará una reunión de directivos."}}
+{"id":"task-a09ecfef6aba4eb6af9d0faa","set":{"es":"Agencia inmobiliaria; agente inmobiliario","example_es":"Mi padre es agente inmobiliario."}}
+{"id":"task-69d4b09133fd39bd2604e2dc","set":{"es":"Fresco; recién preparado","pos":"Adjetivo な · Sustantivo","example_es":"Esta vez estoy usando el ingrediente fresco, pero por supuesto también sirve el seco."}}
+{"id":"task-1b22b6268fc407ae9d13209d","set":{"es":"Querer y cuidar con cariño; mimar","example_es":"Ella cuida con mucho cariño a su gato."}}
+{"id":"task-8ac1d50909894f5108ea89ad","units":[{"id":"src-6e9edc1976e8329fb40f93e1","es":"Peluquería; salón de belleza","example_es":"Mi padre se corta el pelo en la peluquería."}],"remove":["src-94a784d2e1e95286d3c33dc7"],"reason":"Consolidated equivalent lexical objectives and retained the clearest aligned example."}
+{"id":"task-fb27e6beb6cfe378755561da","units":[{"id":"src-2fa0b1771e1e3b428f77e180","es":"Manga larga; prenda de manga larga","example_es":"Como hoy hace frío, me puse una prenda de manga larga."}],"remove":["src-c8bad1abe13963a0a54240f1"],"reason":"Consolidated equivalent lexical objectives and retained the clearest aligned example."}
+{"id":"task-4b67325c1eb7f5438cea3bf5","set":{"es":"Sal; contenido de sal de un alimento","pos":"Sustantivo","example_es":"Procuro no consumir demasiada sal."}}
+{"id":"task-5d5e301e7521716c9e939d4f","set":{"es":"Hundimiento de una embarcación; hundirse","en":"sinking; to sink (of a vessel)","example_es":"El barco se hundió."}}
+{"id":"task-781c68536e6a5125810ba237","units":[{"id":"src-00f5f393cc2a6418459583c3","es":"Tomacorriente; toma de corriente eléctrica","example_es":"Introduje la clavija en el tomacorriente."}],"remove":["src-9be258f84af813b0ee64ee9d"],"reason":"Consolidated equivalent lexical objectives and retained the clearest aligned example."}
+{"id":"task-1e7b6d187e9ab43daf03ccb6","set":{"es":"Vela","variant":"蝋燭","example_es":"Colocamos velas en el pastel de cumpleaños."}}
+{"id":"task-1c003f7d3a1c4667775d2106","units":[{"id":"src-8005056d37e66575bcdb6ed1","es":"Arroz con curry japonés","example_es":"A los niños les gusta el arroz con curry."}],"remove":["src-5d66141cacf33f339198b7f0"],"reason":"Consolidated equivalent lexical objectives and retained the clearest aligned example."}
+{"id":"task-44fdbf08149c1b0d2afd2b2c","set":{"es":"Terminar de hornearse, asarse o cocerse; quedar listo tras la cocción","en":"to finish baking, grilling or firing","pos":"Verbo godan · Intransitivo","example_es":"Ha quedado muy bien horneado."}}
+{"id":"task-6437959e1ee69b1a89d861cc","set":{"es":"Helicóptero","example_es":"Un helicóptero sobrevuela el lugar del accidente."}}
+{"id":"task-19f249c0ee9b18eb0ceb4d4e","set":{"es":"Zapatos; calzado deportivo","example_es":"Los zapatos para correr no son baratos."}}
+{"id":"task-dd72a55f175748df6f721767","set":{"es":"Traslado; mudanza de una sede; transferencia","example_es":"Su empresa se trasladó."}}
+{"id":"task-b6f88848c1017ed92dca6ceb","units":[{"id":"src-e36a31c4ae0989624ea734b3","es":"Contraste; comparación por oposición; contrastar","en":"contrast; comparison; to contrast","example_es":"El contraste entre el rojo y el negro en este cuadro es hermoso."}],"remove":["src-39591a0b9008846a0613894f"],"reason":"Consolidated equivalent lexical objectives and retained the clearest aligned example."}
+{"id":"task-a8e7c5a02e5c9268910a34ea","set":{"es":"Protector solar; bloqueador solar","pos":"Sustantivo","example_es":"Como ahora es verano, siempre me pongo protector solar."}}
+{"id":"task-0d8771dbf996b63b3f43a1d1","set":{"es":"Galleta; bizcocho seco","pos":"Sustantivo","example_es":"Todavía quedan galletas, así que las traeré."}}
+{"id":"task-f50fbf907ab2405f3eac5360","set":{"es":"Plano; superficie plana; dos dimensiones","en":"plane; flat surface; two-dimensional surface","example_es":"Al ponerte estos lentes, las superficies planas parecen tridimensionales."}}
+{"id":"task-d67f4add0039986f7be86a1e","set":{"es":"Dialecto de Kansai","pos":"Sustantivo","example_es":"Espera un momento, estoy hablando en dialecto de Kansai."}}
+{"id":"task-a8ff7dcf4c8201361825d8ea","set":{"es":"Escalera mecánica","pos":"Sustantivo","example_es":"Subamos al tercer piso por la escalera mecánica."}}
+{"id":"task-a18373d1e3f20c52166f2849","set":{"es":"Hiroshima (ciudad y prefectura de Japón)","pos":"Nombre propio","example_es":"Hay okonomiyaki al estilo de Osaka y al estilo de Hiroshima."}}
+{"id":"task-518419420da1905cdc06cedc","set":{"es":"Jugoso; con abundante jugo","pos":"Adjetivo な","example_es":"Sí, sí, ha quedado muy jugoso."}}
+{"id":"task-2ce98da7a1e3a7b6d63d2f15","set":{"es":"Defecto; punto débil","example_es":"Su punto débil es que se rinde demasiado pronto."}}
+{"id":"task-88fe28ea958f09ed477cebd8","set":{"es":"Rama de ciencias y tecnología en la educación","en":"science and technology academic track; STEM fields","example_es":"Es estudiante de la rama de ciencias."}}
+{"id":"task-02363ec42ebb807ac8bbdfb6","set":{"es":"Índice de contenidos; tabla de contenidos","example_es":"Busqué en el índice el capítulo que quería leer."}}
+{"id":"task-fb40ff6e424d33062fbc317d","units":[{"id":"src-5e429994a59281902bb3cccd","es":"Cuadrado; cuadrilátero; forma de cuatro lados","example_es":"Corta el papel en forma de cuadrado, por favor."}],"remove":["src-9ae5dfa43096d8c9adbaa8c2"],"reason":"Consolidated equivalent lexical objectives and retained the clearest aligned example."}
+{"id":"task-1dbd9a372690b3342331681c","set":{"es":"Retiro de una competición; abstención; renuncia","en":"withdrawal; abstention; forfeiture","pos":"Sustantivo · Verbo con する · Intransitivo","example_es":"Se retiró en mitad del partido.","example_en":"He withdrew in the middle of the match."}}
+{"id":"task-fed6c97b41b364d2b29470f4","units":[{"id":"src-00efe766282819fbc40a732b","es":"Día festivo oficial; feriado","example_es":"El tres de mayo es feriado."}],"remove":["src-eac5a7e4833dc473c33da0fc"],"reason":"Consolidated equivalent lexical objectives and retained the clearest aligned example."}
+{"id":"task-b186844727683908e7c680da","set":{"es":"Dar ganancias; ser rentable","variant":"儲かる","example_es":"Al parecer, su negocio está dando ganancias."}}
+{"id":"task-22cc1e32a4a7a338e2a13298","set":{"es":"Libros; obras bibliográficas","example_es":"Este es un libro infantil."}}
+{"id":"task-66c1b4ca606c19df990a7542","set":{"es":"Uso práctico; aplicación práctica","example_es":"Este es un sitio web muy práctico."}}
+{"id":"task-6c7a225bbb95479a7708907e","set":{"es":"Tienda de bebidas alcohólicas; licorería","example_es":"Ve a comprar cerveza a esa licorería."}}
+{"id":"task-9f84927e3c7f751ef83d4ee8","set":{"es":"Caramelo; dulce","pos":"Sustantivo","example_es":"Los caramelos son los más populares."}}
+{"id":"task-0f890cd844f4660588c9e7ba","set":{"es":"Despacho de mercancías; envío de productos","en":"shipment; dispatch; to ship","example_es":"Mañana enviaremos los productos de su pedido."}}
+{"id":"task-88dcd17995404f168c66a9b5","set":{"es":"Capacidad de memorizar o aprender","example_es":"Ella aprende las cosas rápidamente."}}
+{"id":"task-ffd4cf3547c8812de781b475","set":{"es":"Altiplano; meseta elevada; tierras altas","example_es":"Soplaba una brisa agradable en el altiplano."}}
+{"id":"task-a3effb5c829c4c8118c317d2","set":{"es":"Rico e intenso de sabor; adinerado (según contexto)","pos":"Adjetivo な","example_es":"Es dulce y tiene un sabor muy intenso."}}
+{"id":"task-c6ff27132248e785e5c8afa1","set":{"es":"Último tercio del mes (del día 21 al último día)","en":"last third of a month (21st onward)","example_es":"Este trabajo estará terminado a más tardar en el último tercio del próximo mes."}}
