@@ -1,0 +1,50 @@
+{"id":"task-6c19066b648dfc3424c0821f","set":{"es":"Despedida; despedir a quien se marcha","en":"Farewell; send-off","example_es":"¿A quién le pedimos que pronuncie el discurso de despedida?"}}
+{"id":"task-201d1f2980c0542d01e27ffb","set":{"es":"Corte del suministro de agua","en":"Water supply interruption","example_es":"Debido al terremoto, estuvimos una semana sin agua."}}
+{"id":"task-705fbdebcd22a86eb535a692","set":{"es":"Bajada de precio; abaratamiento","en":"Fall in price; price decrease","example_es":"Ha bajado el precio de la gasolina."}}
+{"id":"task-e2c9414690bc523f2a9b1b9c","set":{"es":"Vagón de primera clase de los trenes japoneses","en":"Green Car; first-class railway carriage","example_es":"Es un tren impresionante al que solo pueden subir pasajeros de primera clase.","pos":"Sustantivo"}}
+{"id":"task-bc43c32552fadf341454a2b2","set":{"es":"Onomatopeya; expresión mimética","en":"Onomatopoeia; mimetic expression","example_es":"Estas son expresiones miméticas que se pueden usar para describir alimentos.","pos":"Sustantivo"}}
+{"id":"task-c40ec349a0bba42b213c80a6","set":{"es":"Sida; síndrome de inmunodeficiencia adquirida","en":"AIDS","example_es":"En ese país, el sida es un grave problema social."}}
+{"id":"task-cad2211f3039c4e33fa8cb31","set":{"es":"Idea principal; resumen; puntos esenciales","en":"Gist; summary; main points","example_es":"El resumen de la reunión es el siguiente."}}
+{"id":"task-d5b5470a082f53db6cf4b3ff","set":{"es":"Bono de varios viajes; talonario de billetes","en":"Book of tickets; multiple-ride ticket","example_es":"Compré un bono de viajes en autobús."}}
+{"id":"task-b89bde7e09ca011dfd3e13e4","set":{"es":"Depreciación del yen; yen débil","en":"Weak yen; yen depreciation","example_es":"La razón más fácil de entender es la debilidad del yen.","pos":"Sustantivo","contrast":"円高"}}
+{"id":"task-d9c20471a884316d6008a748","set":{"es":"Apreciación del yen; yen fuerte","en":"Strong yen; yen appreciation","example_es":"Gracias a la fortaleza del yen, se pueden comprar productos extranjeros más baratos.","contrast":"円安"}}
+{"id":"task-d5d118d1d2af6a1e7eedff8b","set":{"es":"Retrasar; posponer","en":"To delay; to postpone","example_es":"Retrasamos nuestra salida un día.","variant":"遅らせる"}}
+{"id":"task-de6ca6fa2a6068eb95a67187","set":{"es":"Descuento para estudiantes","en":"Student discount","example_es":"Con el descuento para estudiantes sale bastante barato."}}
+{"id":"task-4faaa8147e3fdc42ae85aef4","set":{"es":"Olvido momentáneo; quedarse en blanco","en":"Momentary lapse of memory","example_es":"¡Se me ha olvidado por completo su nombre!"}}
+{"id":"task-aa5655d978740a746d0ee1e6","set":{"es":"Lengua materna; idioma nativo","en":"Mother tongue; native language","example_es":"Esto se debe a que el japonés es mi lengua materna.","pos":"Sustantivo"}}
+{"id":"task-39e87d5e4bc3e5a627508fe9","set":{"es":"Sección de descripción o resumen (de un video, página, etc.)","en":"Description box; summary section","example_es":"Dejaré la información del hotel en la descripción.","pos":"Sustantivo"}}
+{"id":"task-5ac2f268f108185fd4280b65","set":{"es":"Horario de clases","en":"Class timetable","example_es":"Las clases de mañana seguirán el horario habitual.","variant":"時間割"}}
+{"id":"task-85af8453d9f4f6b3005fd7d3","set":{"es":"Exención de impuestos; libre de impuestos","en":"Tax exemption; duty-free","example_es":"Este producto está exento de impuestos."}}
+{"id":"task-c6ce5e2d69b8f0d97b72e1dc","set":{"es":"Hora punta; hora pico","en":"Rush hour","example_es":"No me gustan los trenes en hora punta."}}
+{"id":"task-f14f916c42aa268c2b8d5c25","set":{"es":"Entrada comprada por adelantado; billete anticipado","en":"Advance ticket","example_es":"Conseguí una entrada anticipada para el concierto."}}
+{"id":"task-9a871f58f4bf8776d230edb0","set":{"es":"De todo corazón; sinceramente","en":"Wholeheartedly; sincerely","example_es":"Creer significa pensar de todo corazón que algo es verdad.","pos":"Expresión adverbial"}}
+{"id":"task-eb90687e60c6a7d4eb46c8a7","set":{"es":"Cinta de audio; cinta de grabación","en":"Audio recording tape","example_es":"La entrevista está grabada en esta cinta."}}
+{"id":"task-8746fd7001740c4fbcac6d8c","set":{"es":"Lectura sinojaponesa de un kanji","en":"Chinese-derived kanji reading; on-reading","example_es":"¿Cuál es la lectura sinojaponesa de este kanji?","contrast":"訓読み"}}
+{"id":"task-dc0d2c6c3262a6298564b0c5","set":{"es":"Clase ejecutiva (en un avión)","en":"Business class","example_es":"He tenido la oportunidad de viajar en clase ejecutiva por trabajo.","pos":"Sustantivo"}}
+{"id":"task-eccefc8fb09a1e711e2c06e8","set":{"es":"Inflación","en":"Inflation","example_es":"Se notan los efectos de la inflación en el mercado.","variant":"インフレ"}}
+{"id":"task-23b8ab07c829228038caafcb","set":{"es":"Préstamo lingüístico de origen extranjero","en":"Loanword","example_es":"Los préstamos lingüísticos suelen escribirse en katakana."}}
+{"id":"task-5f031f468afc7271d06e4b16","units":[{"id":"src-e56a7d12b980edeb1b6e3485","es":"Partícula gramatical japonesa","en":"Grammatical particle","example_es":"Si cambias la partícula, cambia el significado de la oración."}],"remove":["src-8d7e2a71e5b84c26ad4d6ae9"],"reason":"Equivalent lexical objectives consolidated; retained a representative example and compatible audio."}
+{"id":"task-9f2e8d0b42129ba7b686921c","set":{"es":"Antes que nada; en primer lugar","en":"First of all; before anyone else","example_es":"Les comuniqué primero a mis padres que había aprobado el examen."}}
+{"id":"task-6c2c05b387766acb56fc60b3","set":{"es":"Tanto como quieras; cuanto desees","en":"As much as one wants","example_es":"Significa que puedes comer cuanto quieras.","pos":"Expresión adverbial"}}
+{"id":"task-f3e1a912ada91041c01b8af3","set":{"es":"Interjección de escucha; señal verbal de atención","en":"Backchannel response; acknowledgment","example_es":"Asentí verbalmente mientras él hablaba.","variant":"相槌・相づち","collocations":"相槌を打つ"}}
+{"id":"task-8dab5aef254f386f1d1cc772","set":{"es":"Para empezar; primero que nada","en":"First of all; to begin with","example_es":"Para empezar, estudia sin falta los kanji.","pos":"Adverbio"}}
+{"id":"task-0f4d6d14e93d0c9588cf41a4","set":{"es":"Saludo estival; tarjeta de saludo durante el calor del verano","en":"Summer greeting card","example_es":"Le envié una tarjeta de saludo estival a mi profesor."}}
+{"id":"task-cdc729276817a0bb8f0b3221","set":{"es":"Pulpo","en":"Octopus","example_es":"Los pulpos tienen ocho brazos.","variant":"タコ・蛸","example_en":"An octopus has eight arms."}}
+{"id":"task-0fa0bb9265d318f28ee31c59","set":{"es":"Encogimiento; contracción","en":"Shrinkage","example_es":"Esta prenda se ha encogido muchísimo.","pos":"Sustantivo"}}
+{"id":"task-9add05c6fb1ba2b6a40ccd38","set":{"es":"Esquina de una calle","en":"Street corner","example_es":"Había una cafetería en la esquina."}}
+{"id":"task-fdf6891649dd7fc4091a88e2","set":{"es":"Elaboración de fideos","en":"Noodle making","example_es":"Y los fideos caseros, que están a la altura de ese sabor.","pos":"Sustantivo · Verbo con する","collocations":"自家製麺・製麺所"}}
+{"id":"task-76189a0a7dcf4643cd129d50","set":{"es":"Negación; desmentido; anulación","en":"Negation; denial","example_es":"Él desmintió el rumor.","collocations":"噂の打ち消し・打ち消しの表現"}}
+{"id":"task-2060826ba0014b15dddecd10","set":{"es":"Maquinilla de afeitar; navaja de afeitar","en":"Razor","example_es":"Me corté el dedo con la cuchilla de afeitar.","pos":"Sustantivo","variant":"剃刀"}}
+{"id":"task-9494a2f7ab164ec826c68f99","set":{"es":"Correo aéreo; envío por vía aérea","en":"Airmail","example_es":"Los documentos llegaron por correo aéreo."}}
+{"id":"task-0fb935362029ca19dae674ac","set":{"es":"Ministro de Asuntos Exteriores; canciller","en":"Foreign minister","example_es":"Está previsto que el ministro de Asuntos Exteriores visite Estados Unidos la próxima semana."}}
+{"id":"task-43d63392c7fac41afad2d80d","set":{"es":"Precios elevados; alto costo de los bienes","en":"High consumer prices","example_es":"Bueno, no se puede hacer mucho: los precios están altos.","pos":"Sustantivo"}}
+{"id":"task-811953c9fe517d28d2cf8ae5","set":{"es":"Orden de los trazos al escribir","en":"Stroke order","example_es":"Es importante respetar el orden de los trazos de los kanji.","pos":"Sustantivo"}}
+{"id":"task-95fff5973065ee9067d6f209","set":{"es":"Zona templada","en":"Temperate zone","example_es":"Japón se encuentra en la zona templada."}}
+{"id":"task-2e6cc61a513f0165dcc77404","set":{"es":"Ñame chino; nagaimo","en":"Chinese yam; nagaimo","example_es":"Bien, lo que vamos a preparar es ñame japonés.","pos":"Sustantivo"}}
+{"id":"task-e10ea715a5792c7c9e8cb1f9","set":{"es":"Inglés-japonés (por ejemplo, un diccionario)","en":"English-Japanese","example_es":"Uso a menudo un diccionario inglés-japonés.","contrast":"和英"}}
+{"id":"task-a0a07a46958685ea7acdb03f","set":{"es":"Adverbio","en":"Adverb","example_es":"En «ゆっくり歩く» (caminar despacio), «ゆっくり» es un adverbio."}}
+{"id":"task-8dc7b5ab87a5f51d45decb9e","set":{"es":"Ejemplo de uso","en":"Usage example","example_es":"Explícalo con ejemplos de uso, por favor."}}
+{"id":"task-80fccd96c31b3b95b5f45e2e","set":{"es":"Pilates","en":"Pilates","example_es":"Todavía no he practicado pilates.","pos":"Sustantivo"}}
+{"id":"task-5ca526e8dfcf8ed46bb01fd4","set":{"es":"Gastos propios; financiación particular","en":"Private expense; one's own expense","example_es":"Fue a estudiar al extranjero por su cuenta."}}
+{"id":"task-9cd23f7751a7ca1df29965b9","set":{"es":"Estantería para libros; librero","en":"Bookcase","example_es":"Puse la revista en la estantería."}}
+{"id":"task-42ef4af5ce8dd6c6d28b3d71","set":{"es":"Pódcast","en":"Podcast","example_es":"Bueno, nos vemos en el próximo pódcast.","pos":"Sustantivo"}}
