@@ -48,3 +48,53 @@
 {"id":"task-5bc475dcbba1f016d3356e5a","set":{"es":"Visión del mundo; cosmovisión; ambientación de una obra","example_es":"Esa ambientación de Shinsekai yori… de verdad, hacía mucho que una obra no me dejaba sin palabras.","pos":"Sustantivo"}}
 {"id":"task-4198310236902eaa610acf94","set":{"es":"¡Bum!; de golpe; en gran cantidad (enfático)","example_es":"Hoy en día hay bastante ramen al que le echan aceite a montones, ¿no?","pos":"Adverbio mimético · Interjección"}}
 {"id":"task-dc6c75a1760920c75d27e730","set":{"es":"Contaminación; contaminar","example_es":"El agua de ese río está contaminada."}}
+{"id":"task-4b5e0a0d1dd3ffcec896cb0a","set":{"es":"Difícil de entender; poco claro","example_es":"Eso quizá sea un poco difícil de entender.","pos":"Adjetivo い","variant":"分かりにくい"}}
+{"id":"task-14284b44cae7083b639bcebf","units":[{"id":"src-57b254bc111d47fb55d20b6c","es":"Quiosco; puesto de venta; tienda pequeña","example_es":"Compré una revista en el quiosco de la estación."}],"remove":["src-038110eed74be3031036ecae"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-6999bdcbb18200c5b2a36a61","set":{"es":"Casco protector","example_es":"Bien, pongámonos los cascos y vayamos.","pos":"Sustantivo"}}
+{"id":"task-1b779f911cf2857acf112032","units":[{"id":"src-e4277f96f27d9f359a3afb56","es":"Jamón","example_es":"Un sándwich de jamón, por favor.","example_en":"Could I have a ham sandwich, please?"}],"remove":["src-73c898f49d1f6d5096ce75e6"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-4496f079e32e409986bf31d7","set":{"es":"Añadir; agregar algo a lo existente","example_es":"¿Hay algo que añadir?"}}
+{"id":"task-69270d2232e18f218198e42c","set":{"es":"Tema de debate; asunto del orden del día","example_es":"El tema de hoy parece interesante."}}
+{"id":"task-f25636e491e2a7d7e6a8ca42","set":{"es":"De un golpecito; de un salto; ¡plop!","example_es":"Un huevo frito de aspecto delicioso; ponemos aquí el arroz de un golpe.","pos":"Adverbio mimético","example_en":"A delicious-looking fried egg; plop the rice right here."}}
+{"id":"task-a336d5094e3d52643e136df2","units":[{"id":"src-21e5c558d4d57dcd4c888929","es":"Hamburguesa (en pan)","example_es":"Hoy almorcé una hamburguesa."}],"remove":["src-b8fadc854dbf236714d123e1"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-e38bbacfab9c801f7a59e5c8","units":[{"id":"src-16494bb8be0f091e786af87b","es":"Comer fuera de casa; comer en restaurantes","example_es":"Comamos fuera de vez en cuando."}],"remove":["src-80146bd02fb94911cdad2266"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-7fd5ba29a6754a8f7b0678fa","set":{"es":"Final de una calle o pasillo; lugar donde termina el camino","example_es":"Más adelante termina la calle.","example_en":"The street ends up ahead."}}
+{"id":"task-c050e3c5a3f9c342a88b8987","set":{"es":"Lengua nacional; asignatura de lengua japonesa","example_es":"La primera clase de hoy es de lengua japonesa."}}
+{"id":"task-ec80ddedb5069123d2b2a4ff","set":{"es":"Pico; punto máximo; apogeo","example_es":"Quizá ahora mismo esté llegando a su punto máximo.","pos":"Sustantivo"}}
+{"id":"task-0c94094202df251474b3b91a","set":{"es":"Cementerio","example_es":"Hay un cementerio al lado del templo."}}
+{"id":"task-babd20da7178ba1321a65451","set":{"es":"Reunión social para beber; encuentro informal con bebidas","example_es":"Mucha gente come ramen después de una reunión para beber.","pos":"Sustantivo"}}
+{"id":"task-c25766193913ae75721c9959","set":{"es":"Gastos; costos de funcionamiento","example_es":"A partir de ahora, reduzcamos los gastos."}}
+{"id":"task-a09f96a94de102c1e002a04a","units":[{"id":"src-2d1f6372cf8c9620538486c4","es":"Amplio; extenso; de gran variedad","example_es":"Tiene conocimientos muy amplios.","example_en":"He has a broad range of knowledge."}],"remove":["src-413fa15b7855bff13dccdc3b"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-f54f8770139a8827a2ac860e","set":{"es":"Calendario","example_es":"Anoté mis planes en el calendario.","pos":"Sustantivo"}}
+{"id":"task-57000a6020a26ccaf9adc350","set":{"es":"Aplazamiento; postergación; aplazar","example_es":"La jornada deportiva se aplazó por la lluvia."}}
+{"id":"task-ca9a1330a915aec4b933be46","set":{"es":"Medicina; ciencia médica","example_es":"Estudia medicina."}}
+{"id":"task-0f2a67599d261cf76327c025","set":{"es":"Editorial; empresa editora","example_es":"Trabaja en una editorial."}}
+{"id":"task-3564f3e2cb87778366030809","set":{"es":"Torre","example_es":"¡Hay una torre allí!","pos":"Sustantivo"}}
+{"id":"task-c942c69634d03da05f9b04c5","set":{"es":"Grosor; espesor; profundidad","example_es":"Tiene bastante grosor y se aprecia bien el sabor del trigo.","pos":"Sustantivo"}}
+{"id":"task-a80fffdb2c6ab1ea7cf2e7d6","set":{"es":"Ministro","example_es":"El ministro fue detenido por corrupción."}}
+{"id":"task-4d251c5d7c3289f66da87176","set":{"es":"Visita a una tumba; visitar la tumba de un ser querido","example_es":"Mañana iré con mi familia a visitar una tumba.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-176c3a2473af01c4b2c894b4","set":{"es":"Computadora; ordenador","example_es":"Compré una computadora nueva.","pos":"Sustantivo"}}
+{"id":"task-d51d8f17bf06ff01355d57bb","set":{"es":"Activos; patrimonio; bienes","example_es":"Se hizo público el patrimonio del ministro."}}
+{"id":"task-d7e52c53d251b02d0ec5ca94","set":{"es":"Hospitalidad; atención esmerada al invitado","example_es":"Es importante recibir a los invitados con atención y cortesía.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-ae7e562d70b7118e28c8facb","set":{"es":"Asignatura; materia; categoría contable","example_es":"Hoy rendí exámenes de tres asignaturas."}}
+{"id":"task-c069adc89162a578d05b1a6c","set":{"es":"Cazador","example_es":"Y quienes se encargan realmente del control de los osos son cazadores con licencia.","pos":"Sustantivo"}}
+{"id":"task-e5a8b9ff971dcad1ea482472","set":{"es":"Tienda; comercio; establecimiento comercial","example_es":"En esta calle hay muchos comercios."}}
+{"id":"task-ca23e1158b59f8d23e54cd52","set":{"es":"Posguerra; después de la guerra","example_es":"Japón estaba sumido en el caos tras la guerra."}}
+{"id":"task-63b9ca6d3d531c0f6764f862","set":{"es":"Responsable; jefe de sección o área","example_es":"Es la responsable de contabilidad."}}
+{"id":"task-9703eda5f8bf9e3d9e0c32fe","set":{"es":"Medida; disposición; tomar medidas","example_es":"Se tomaron medidas especiales para ayudar a las víctimas del desastre."}}
+{"id":"task-4726f26bedfcf27de1d29413","set":{"es":"Tesis; artículo académico; trabajo de investigación","example_es":"No podrás graduarte si no terminas la tesis."}}
+{"id":"task-4ca1f00b4e82fb7034147428","set":{"es":"Gris","example_es":"Hay un gato naranja y un gato gris, ¿verdad?","pos":"Sustantivo · Adjetivo な"}}
+{"id":"task-b6c9f6a888871eebf75fbc58","set":{"es":"Transporte; traslado de mercancías o personas","example_es":"Esta mercancía se transportará en camión."}}
+{"id":"task-1f5bdce3b4825420fdb5ccf3","set":{"es":"Pantalla; expositor; presentación visual","example_es":"El número que aparece en la pantalla es cuatro.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-8b8c1817eb36ff8f8daf317a","units":[{"id":"src-eb4b6ec94fdf0a182e2709bc","es":"Corte de electricidad; apagón","example_es":"Hubo un apagón debido al tifón."}],"remove":["src-9c6391fc76a1fdc584f0d423"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-10d57ed3a6c084b72d4aae23","set":{"es":"Digital","example_es":"Al fin y al cabo, vivimos en una sociedad digital.","pos":"Sustantivo · Adjetivo な"}}
+{"id":"task-41b51c4cf1f9aa66aa4a1c73","set":{"es":"Batería; acumulador","example_es":"Hay una batería en cada lugar distinto.","pos":"Sustantivo"}}
+{"id":"task-310e2d0f9915a641b385ab8a","set":{"es":"Lado occidental; parte oeste","example_es":"En cuanto a su ubicación, está en la parte oeste de la prefectura de Saitama.","pos":"Sustantivo"}}
+{"id":"task-10f392ff3beec8753ac0461c","set":{"es":"Diámetro","example_es":"Este círculo tiene un diámetro de seis centímetros."}}
+{"id":"task-693b40522341f4ed8d30164b","set":{"es":"Moderado; justo en su punto; adecuado","example_es":"Es dulce, pero tiene un toque de sal justo en su punto.","pos":"Adjetivo い"}}
+{"id":"task-049918b9ae8ddbb4f6413994","set":{"es":"Charco; acumulación de agua","example_es":"A todos les encanta jugar en los charcos.","pos":"Sustantivo"}}
+{"id":"task-0810c967e0bf9cce62577e33","set":{"es":"Orilla; ribera; costa","example_es":"El barco por fin llegó a la orilla."}}
+{"id":"task-5f1208bd3ad0944c3ac48593","set":{"es":"Acuerdo mutuo; llegar a un acuerdo","example_es":"Las dos empresas acordaron fusionarse."}}
+{"id":"task-34f0611546ea8a893745eb8c","set":{"es":"Tiro; disparo a portería o canasta","example_es":"Intentaron tirar a portería una y otra vez.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-c9d21de899f0270733702322","set":{"es":"Cartón corrugado; caja de cartón","example_es":"Y también hicimos un castillo de cartón, ¿verdad?","pos":"Sustantivo","variant":"ダンボール"}}
+{"id":"task-da8acef64c533f61216eba1d","set":{"es":"Aniversario; día conmemorativo","example_es":"Hoy es el aniversario de boda de mis padres."}}
+{"id":"task-eedeaeffa44337009498f180","units":[{"id":"src-285dd6c5e598a3e0edb1d5b8","es":"Pronóstico del tiempo; previsión meteorológica","example_es":"Para mañana se pronostica lluvia."}],"remove":["src-f8713d9ca5819a3d81dda757"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
