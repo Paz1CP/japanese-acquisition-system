@@ -48,3 +48,53 @@
 {"id":"task-4ddf67d99166727c00e64a5c","set":{"es":"Disco de vinilo; grabación; récord","example_es":"Puse un disco de jazz."}}
 {"id":"task-a31bbbaeb00997419d52d629","set":{"es":"Cereal de la familia del trigo o la cebada","example_es":"En este campo cultivamos trigo.","en":"Wheat; barley and related cereal grains","nuance":"小麦 especifica trigo; 大麦 especifica cebada."}}
 {"id":"task-69948cf49340dec7e6c6cd50","units":[{"id":"src-3825679dfdcef0df3b5bdc2a","es":"Hojas caídas; hojarasca","example_es":"Ha llegado la época de la caída de las hojas, ¿verdad?","pos":"Sustantivo"}],"remove":["src-46dcaea34c911b518325b04f"],"reason":"Consolidated equivalent learning objectives, preserving the clearest example and relevant orthographic variants."}
+{"id":"task-62eff91b5efcf2cffa8d4e15","units":[{"id":"src-a3f03aba7916bd04eed87516","es":"Reseco; completamente seco; sediento","example_es":"Se me resecó la garganta de tanto hablar.","pos":"Adverbio mimético · Adjetivo な","context":"喉がからから","en":"Parched; completely dry"},{"id":"src-a938a48781e968a2927b153b","es":"Reír a carcajadas; con risa sonora","example_es":"Él soltó una carcajada.","pos":"Adverbio mimético","context":"からからと笑う","en":"With a loud, hearty laugh"}],"remove":[]}
+{"id":"task-8fbe286a1bba385ff5eb0549","set":{"es":"Ropa ligera; vestir poca ropa","example_es":"Los niños siguen vistiendo ropa ligera incluso en invierno."}}
+{"id":"task-fdeb619231fc05fc66b1a3f8","set":{"es":"Tortuga","example_es":"Encontré muchas tortugas.","pos":"Sustantivo","variant":"亀／かめ"}}
+{"id":"task-bcce0cbdc0ede7c01ad2cbac","set":{"es":"Manifestación; expresión visible de algo","example_es":"Eso es una manifestación de sus expectativas.","variant":"表れ"}}
+{"id":"task-30846814a720c992684cb9e6","set":{"es":"Doler oír algo porque es cierto; tocar un punto sensible","example_es":"Ya lo sé, pero oírlo de otra persona me duele porque tiene razón.","pos":"Expresión idiomática · Adjetivo い"}}
+{"id":"task-5bb1740c7946cb2586f39eb2","set":{"es":"Aspecto visual; imagen; elementos visuales","example_es":"Bueno, basta con ver las imágenes para entenderlo.","pos":"Sustantivo · Adjetivo な"}}
+{"id":"task-a98d01ce319eca2c7ec765c7","set":{"es":"Castaña","example_es":"El pan de chocolate y castañas es muy otoñal, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-f2f436967d0fc2d4c5a02764","set":{"es":"Castañeteo; traqueteo; máquinas de cápsulas sorpresa (coloquial)","example_es":"Como siempre, hay muchísimas máquinas de cápsulas sorpresa.","pos":"Onomatopeya · Sustantivo · Verbo con する","en":"Rattling; capsule toy machines (colloquial)"}}
+{"id":"task-12ecca541a70b6a6a288d2fc","set":{"es":"Prácticas; formación práctica","example_es":"Hoy tuvimos prácticas de cocina."}}
+{"id":"task-a87b9ade2960693ccf2b7924","set":{"es":"Sol (forma afectuosa)","example_es":"Si juntamos el sol y la luna, queda muy luminoso.","pos":"Sustantivo"}}
+{"id":"task-ddcb6f28d64d6988dcfd9259","set":{"es":"País de origen; país natal; metrópoli","example_es":"Regresó a su país de origen."}}
+{"id":"task-1912500407b58533cf01be3d","set":{"es":"Toque en pantalla; tocar una pantalla; grifo","example_es":"Además, en los textos de lectura puedes consultar el vocabulario con solo tocar cualquier parte de la pantalla.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-7ab76f5c9fed7d7262bbabd1","set":{"es":"Jengibre","example_es":"Ahora pondré el ajo y el jengibre en la sartén.","pos":"Sustantivo"}}
+{"id":"task-8894b04dffb8e7b73f390187","set":{"es":"Por uno mismo; personalmente; sin ayuda","example_es":"No se lo pidas a nadie; ve a comprarlo tú mismo.","pos":"Expresión adverbial"}}
+{"id":"task-f3822b531fae1edca28add3a","units":[{"id":"src-12f58c4b74f9d9798260eb8f","es":"Temporada de lluvias de Asia oriental","example_es":"La temporada de lluvias llega hacia junio."}],"remove":["src-de09f0e2107decb0730c78f7"],"reason":"Consolidated equivalent lexical objectives, preserving distinct senses and useful variants."}
+{"id":"task-113fc5a4b7caaf371656b9b7","set":{"es":"Herramienta (especialmente digital)","example_es":"Entiendo perfectamente eso de una herramienta para proteger la tranquilidad de la vida cotidiana.","pos":"Sustantivo"}}
+{"id":"task-feef7983f969e5db31fd7fd2","set":{"es":"Cóctel","example_es":"Era un cóctel muy rico.","pos":"Sustantivo"}}
+{"id":"task-c20cf6caad1082dac71b58d5","set":{"es":"Cruce; atravesar transversalmente","example_es":"Ten cuidado al cruzar la calle.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-dc35e7d6d9e12d53f71f790b","set":{"es":"Nori; alga comestible","example_es":"Y luego espolvoreamos aonori aquí.","pos":"Sustantivo","variant":"海苔"}}
+{"id":"task-e16fa98582aa6cbad6343c51","set":{"es":"Nori; alga comestible seca","example_es":"En el desayuno de la posada sirvieron algas nori.","variant":"のり"}}
+{"id":"task-2a5b3bd3159941bd9aa41a6e","set":{"es":"Festival de verano","example_es":"¿Cómo se llama el kimono ligero que se lleva en los festivales de verano?","pos":"Sustantivo"}}
+{"id":"task-4cee707d6189f653ba4808e2","set":{"es":"Frío; indiferente; distante","example_es":"Adoptó una actitud fría hacia ella."}}
+{"id":"task-1dd2c8c8e4d8809fba1946dd","set":{"es":"Yogur","example_es":"Quizá sepa un poco a yogur.","pos":"Sustantivo"}}
+{"id":"task-f0d8d81b96cc3bfe55c13235","set":{"es":"Princesa","example_es":"Érase una vez una princesita que vivía en un castillo y a la que le salió su primer diente.","pos":"Sustantivo"}}
+{"id":"task-2e68d5c436eb9ec07b41abc6","set":{"es":"Boca abajo; al revés; invertido","example_es":"Así lo de arriba y lo de abajo están invertidos."}}
+{"id":"task-e8a388038d38d0cf7213fa3a","set":{"es":"Quiebra; insolvencia empresarial; quebrar","example_es":"La empresa quebró."}}
+{"id":"task-2f2ffe9c3e6fead2755deaf1","units":[{"id":"src-6f29ef28e9ae32bc5efb08a5","es":"Aspiradora","example_es":"La aspiradora se averió."}],"remove":["src-d6b24c28e2485978eac92b36"],"reason":"Consolidated equivalent lexical objectives, preserving distinct senses and useful variants."}
+{"id":"task-7f87ff8abb62922f6cfe703b","units":[{"id":"src-5a0c88486fd91602382bf843","es":"Sake; bebida alcohólica japonesa de arroz","example_es":"Conseguí un sake poco común."}],"remove":["src-17065ac153e7bd95655a0749"],"reason":"Consolidated equivalent lexical objectives, preserving distinct senses and useful variants."}
+{"id":"task-11b2997ff1f565dd8aa54bb6","set":{"es":"Cierre; remate; plato final de una comida","example_es":"Bueno, gente, aquí están los udon para cerrar la comida.","pos":"Sustantivo","en":"Closing; finishing dish; fastening"}}
+{"id":"task-402a2eff59d03e813acebc1b","set":{"es":"Auriculares; audífonos (de oído)","example_es":"Estos son auriculares.","pos":"Sustantivo"}}
+{"id":"task-71aebee95db0c621815cb82a","units":[{"id":"src-23a11319c4663fd6b4304c0c","es":"Baño público japonés","example_es":"Hay menos baños públicos que antes, ¿verdad?"}],"remove":["src-cf3ba33922742a54d19df1a4"],"reason":"Consolidated equivalent lexical objectives, preserving distinct senses and useful variants."}
+{"id":"task-1637e752dd7f9acf5973e49b","set":{"es":"Pato (especialmente silvestre)","example_es":"Los soba con pato tienen una pinta deliciosa.","pos":"Sustantivo"}}
+{"id":"task-c5ff1327c57af5589d90383b","set":{"es":"Tímido; vergonzoso","example_es":"Además, los japoneses suelen ser bastante tímidos.","pos":"Adjetivo な"}}
+{"id":"task-29f784b81dc17118ff38d268","set":{"es":"El mejor; de la máxima calidad; el más alto","example_es":"En este hotel puedes recibir un servicio de primera."}}
+{"id":"task-3c0ceda01d625b42a5cb6932","set":{"es":"Champán","example_es":"Es un champán muy equilibrado y realmente delicioso.","pos":"Sustantivo"}}
+{"id":"task-db8abfed867174957e0bedd7","set":{"es":"Alfabeto (especialmente latino)","example_es":"Este niño sabe recitar todo el alfabeto.","pos":"Sustantivo"}}
+{"id":"task-f06937f42bc444508c61d5b0","set":{"es":"Antipatía; rechazo; animadversión","example_es":"Sentimos rechazo por sus palabras y acciones."}}
+{"id":"task-d22ebd78ec4fee1c7ebc1790","set":{"es":"Poner encima; colocar sobre algo (coloquial)","example_es":"Bien, basta con poner esto encima del arroz y listo.","pos":"Verbo ichidan · Transitivo","variant":"載っける"}}
+{"id":"task-47f4374e797d2225371d78ad","set":{"es":"Tío","example_es":"Mi tío trabaja en un banco.","variant":"叔父／伯父"}}
+{"id":"task-216bd4f60ab80afcae1fbc63","set":{"es":"Curso; ciclo de clases","example_es":"Este es un curso que Shibasaki imparte en línea.","pos":"Sustantivo"}}
+{"id":"task-a0b3409908effcb8782a8a28","set":{"es":"Arroz frito al estilo chino","example_es":"Sí, el arroz frito está delicioso, ¿verdad?","pos":"Sustantivo","variant":"炒飯"}}
+{"id":"task-32b5eec8518e721e0e313ca5","set":{"es":"Calzada; parte de la vía destinada a vehículos","example_es":"Comenzaron las obras de la calzada."}}
+{"id":"task-26f630cbc364dfd85f5cba0d","set":{"es":"Ganar dinero; obtener beneficios","example_es":"El mes pasado gané un millón de yenes con acciones.","variant":"儲ける"}}
+{"id":"task-9f061d809ae3d4b9f71fa2cf","set":{"es":"Barril; tonel","example_es":"A la derecha hay barriles de sake.","pos":"Sustantivo"}}
+{"id":"task-702571ff5227adf0ac30d777","set":{"es":"Orina; pis; orinar (informal)","example_es":"Voy un momento a hacer pis."}}
+{"id":"task-2ce4ade65eb58836463b05f6","set":{"es":"Propietario de una vivienda; casero","example_es":"El propietario vive en la planta baja.","example_en":"The landlord lives on the ground floor."}}
+{"id":"task-4818d28e78677f2362e32a04","set":{"es":"Tiza","example_es":"Escribí en la pizarra con tiza."}}
+{"id":"task-bebfaa039e83de7b43566a99","set":{"es":"Armario empotrado japonés; espacio de almacenamiento","example_es":"Guardé el futón en el armario."}}
+{"id":"task-4b4cafdf343c71cd1bc58e0b","set":{"es":"Funcionario público; empleado público","example_es":"Mi padre es funcionario público."}}
+{"id":"task-fc60770a1eb3b6d45a1cff34","set":{"es":"Defensa; defender a alguien; defensa jurídica","example_es":"Un amigo me defendió."}}
