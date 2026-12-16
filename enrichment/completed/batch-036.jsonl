@@ -98,3 +98,53 @@
 {"id":"task-3d6c9146a6944b897ce49f92","units":[{"id":"src-f54a143ef38f4259299f02b3","es":"Excursión de ida y vuelta en el día","pos":"Sustantivo · Verbo con する","example_es":"Fuimos a Kioto y volvimos el mismo día."}],"remove":["src-11678acc81717ea0f6d6ee9f"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
 {"id":"task-4bcb9b5a8fbe73cd407300cc","set":{"es":"Shōji; puerta corredera japonesa de papel translúcido","example_es":"El gato rompió el papel del shōji.","en":"shoji; Japanese translucent-paper sliding door"}}
 {"id":"task-4dda133289779cf44d8abe1b","units":[{"id":"src-32d76eafbb0bbbf68cf8ed5a","es":"Guardería; centro de cuidado infantil","example_es":"Voy a recoger a mi hija a la guardería.","nuance":"Centro de cuidado infantil, distinto de 幼稚園, que es un jardín de infancia de orientación educativa."}],"remove":["src-5fb81292bb32e0301a94fa17"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
+{"id":"task-4b547f25e3282d46a61ec539","set":{"es":"Administración pública; gestión administrativa","example_es":"El problema de las pensiones es uno de los mayores desafíos de la administración pública."}}
+{"id":"task-2f88255ceb9fbc740e4faa88","set":{"es":"Lavabo; mueble con lavabo","pos":"Sustantivo","example_es":"Por alguna razón, hay dos lavabos."}}
+{"id":"task-246f4fcf54a2611a75014579","set":{"es":"Decoración interior; interiorismo","pos":"Sustantivo","example_es":"¡Oh, qué bonita decoración interior!"}}
+{"id":"task-005874853c110cfcc887b1fa","set":{"es":"Recoger; arrancar con los dedos (flores, frutos)","pos":"Verbo godan · Transitivo","example_es":"Tú mismo recoges las fresas."}}
+{"id":"task-d06dd57bfc7733a208b2d559","set":{"es":"Calentamiento; aplicación de calor","pos":"Sustantivo · Verbo con する","example_es":"Bien, una vez calentado, sáquelo."}}
+{"id":"task-cb17280893ed2d04af56cb6d","set":{"es":"Congelador","pos":"Sustantivo","example_es":"Ahora está en el congelador."}}
+{"id":"task-eb4b9c852fbd0d978bcd6d8f","set":{"es":"Recubrimiento; revestimiento","pos":"Sustantivo · Verbo con する","example_es":"Lo recubrí con chocolate.","example":"チョコレートでコーティングしました。","example_en":"I coated it with chocolate."}}
+{"id":"task-dec2d56f395461416e152828","set":{"es":"Pastelería; tienda de pasteles","pos":"Sustantivo","example_es":"Por ejemplo, esa tienda de dulces o pastelería."}}
+{"id":"task-6fde832e8b7a713d5fb91175","set":{"es":"Cepillo de dientes","pos":"Sustantivo","example_es":"Necesito un cepillo de dientes nuevo."}}
+{"id":"task-135dd2d6e5aee24067b9803c","set":{"es":"Contenido (digital o mediático)","pos":"Sustantivo","example_es":"Es cierto que también están aumentando los profesores y los contenidos."}}
+{"id":"task-5df25de1727d174cf1a7fd06","set":{"es":"Embarque; subir a bordo","pos":"Sustantivo · Verbo con する","example_es":"Ha comenzado el embarque del avión."}}
+{"id":"task-88734b970db6ea5e0e8934a8","set":{"es":"Apertura; inicio; secuencia de apertura","pos":"Sustantivo","example_es":"La canción de apertura también estaba bien, ¿verdad?"}}
+{"id":"task-662df3fcfa189f1c7e9f7ee4","set":{"es":"Asignatura; departamento académico","example_es":"Su asignatura fuerte son las matemáticas."}}
+{"id":"task-888394601faf0187749685d8","set":{"es":"Remover; revolver; agitar","example_es":"Mi madre está removiendo el estofado en la olla."}}
+{"id":"task-33a55a5d8721277b4f9d84f7","set":{"es":"Carrito (de compras)","pos":"Sustantivo","example_es":"Entonces, pon eso en el carrito."}}
+{"id":"task-243d706ad87aa73936ece19a","set":{"es":"Salmón","pos":"Sustantivo","example_es":"Este caldo es tan delicioso que incluso bastaría con el salmón."}}
+{"id":"task-6b88d8016b17171d34b96d76","set":{"es":"Molestia; esfuerzo que supone hacer algo","example_es":"Disculpe las molestias y gracias de antemano por su ayuda.","example_en":"Sorry to trouble you, and thank you in advance for your help.","pattern":"お手数ですが、～","nuance":"Fórmula cortés al pedir algo que supone esfuerzo para otra persona."}}
+{"id":"task-444dc2a293e4f2f2ff00483f","set":{"es":"Agotado; rendido de cansancio","pos":"Adjetivo な · Sustantivo","example_es":"En fin, las caras de agotamiento de los animales son geniales.","variant":"へとへと"}}
+{"id":"task-98ddf21deb16f57a4df491fc","set":{"es":"Medusa","pos":"Sustantivo","example_es":"Todos los habitantes del pueblo se reúnen en la playa para ver las medusas.","variant":"海月・水母"}}
+{"id":"task-96b67a7f9885b308a232889c","set":{"es":"Vejez; etapa posterior a la jubilación","pos":"Sustantivo","example_es":"Sí, tenemos que ahorrar dinero para la vejez."}}
+{"id":"task-1ff709892a451fecf1f80f2d","set":{"es":"Cortarse el pelo; cortar el cabello","pos":"Locución verbal · Verbo godan · Transitivo","example_es":"Ayer me corté el pelo.","example":"昨日、髪を切りました。","example_en":"I got a haircut yesterday."}}
+{"id":"task-4d1116336ea717343605555c","units":[{"id":"src-895c59854b3618da79097c2f","es":"Yakitori; brocheta japonesa de pollo a la parrilla","example_es":"El yakitori combina bien con la cerveza."}],"remove":["src-73a47f4c84f9ae7264b22319"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
+{"id":"task-7abdc56678f634ece0c5cdb8","set":{"es":"Plano; horizontal; nivelado","pos":"Adjetivo な · Sustantivo","example_es":"¡Vaya, se reclinó hasta quedar completamente horizontal!"}}
+{"id":"task-7d4a2fca531466997d6dafa9","set":{"es":"Sala de espera","example_es":"La sala de espera estaba muy concurrida."}}
+{"id":"task-7fa428610b1a1cce0add518c","set":{"es":"Recibo; comprobante de pago","example_es":"Un recibo, por favor."}}
+{"id":"task-9ba60a6e4c7549a6594aa84b","set":{"es":"Corto plazo; de corta duración","pos":"Sustantivo","example_es":"A partir de mañana haré un trabajo temporal de dos semanas."}}
+{"id":"task-88a7bc2315683a3522b38bc9","set":{"es":"Rana","pos":"Sustantivo","example_es":"Las ranas croan a coro en el arrozal.","variant":"カエル・蛙","nuance":"También se escribe カエル o 蛙. No confundir con 帰る (regresar)."}}
+{"id":"task-6f40e045955b8a13f646bfbc","set":{"es":"Encuentro concertado con vistas al matrimonio","pos":"Sustantivo","example_es":"Mis padres se conocieron mediante un encuentro matrimonial concertado.","example_en":"My parents married after an arranged matchmaking meeting.","variant":"お見合い"}}
+{"id":"task-f246879137f2fe31463a07c9","set":{"es":"Asamblea legislativa; consejo","example_es":"En el consejo se debatió el plan del distrito para el próximo año."}}
+{"id":"task-49e215ad54aabf6944ff6ccb","set":{"es":"Suave; redondo; de sabor delicado","pos":"Adjetivo な · Sustantivo","example_es":"Se caracteriza por un sabor dulce y suave propio de las barricas de vino.","en":"mellow; mild; smooth (taste or voice)"}}
+{"id":"task-9e9e49ca744baabb269cc62e","set":{"es":"Diversos países; varias naciones","pos":"Sustantivo","example_es":"Viajó por varios países europeos."}}
+{"id":"task-069e7a6deb796b12e455262d","units":[{"id":"src-145c9faa1bf77651b126b0d2","es":"Flecha (símbolo direccional)","example_es":"Camine siguiendo las flechas, por favor."}],"remove":["src-6a25020224f5a9de73caac06"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
+{"id":"task-c64a8a6471935259f2077fa0","set":{"es":"Medidor; contador; taxímetro","example_es":"La compañía de gas vino a revisar el contador."}}
+{"id":"task-42f37bf8673da5b249bb1be5","set":{"es":"Descontento; queja; insatisfacción","pos":"Sustantivo","example_es":"Siempre estoy escuchando las quejas de mi compañero de trabajo."}}
+{"id":"task-1b019b862f435b8fa3494d8c","set":{"es":"Cinturón de seguridad","pos":"Sustantivo","example_es":"Con el cinturón de seguridad abrochado, ya estamos listos."}}
+{"id":"task-0102813d18d14d9dd3003eb3","units":[{"id":"src-61280d5024b8098d956d68ca","es":"Descuento; rebaja","pos":"Sustantivo","example_es":"¿Hay descuento para estudiantes?","variant":"割り引き"}],"remove":["src-285b38e8d08bcbe040478a74","src-33af38bc7df94d532bbba91e"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
+{"id":"task-9e5ff6323da58e53d0b4fd0f","set":{"es":"Países; naciones","example_es":"Atletas de muchos países se reunieron para aquel maratón."}}
+{"id":"task-81cd086c4cb760ba63ee943a","set":{"es":"Alimento; comida","example_es":"Para los seres humanos, el agua es más importante que los alimentos."}}
+{"id":"task-16d56d0015f7f6c6de009ce0","set":{"es":"Cita; citar una fuente","pos":"Sustantivo · Verbo con する","example_es":"Cité ese libro en mi tesis."}}
+{"id":"task-d5ccaf23d9a5cc28240b165b","set":{"es":"Tribunal; juzgado","example_es":"Están esperando noticias frente al tribunal."}}
+{"id":"task-7320bba1bb123c7c8146988c","set":{"es":"Jugo de la carne; jugos de cocción","pos":"Sustantivo","example_es":"Ahora mismo no ha salido nada de jugo de la carne.","en":"meat juices; juices from cooked meat"}}
+{"id":"task-8d3e70ab074e5881e969aa04","set":{"es":"Pistola","example_es":"El delincuente tiene una pistola."}}
+{"id":"task-e297dbfe35160f90b802dc0d","set":{"es":"Cuerda gruesa; soga","example_es":"Según dicen, esta cuerda tiene veinte centímetros de diámetro."}}
+{"id":"task-d9daca866dd0b3969218063a","set":{"es":"Mínimo; el más pequeño","pos":"Sustantivo","example_es":"Este es el ordenador más pequeño del mundo."}}
+{"id":"task-af10967f2a0b58ce3d93a9a0","set":{"es":"Comunidad","pos":"Sustantivo","example_es":"Salir y probar a participar en distintas comunidades, por ejemplo."}}
+{"id":"task-339b3d950321113932a1b3e6","set":{"es":"Arrendador; propietario de una vivienda de alquiler","example_es":"El propietario vive cerca de aquí."}}
+{"id":"task-b4830d35195600d78d6d635b","set":{"es":"Quedarse dormido más de lo previsto; pasarse de la hora","example_es":"Sin querer, me quedé dormido más de la cuenta."}}
+{"id":"task-8c32f42abd6928beb4130944","set":{"es":"Majestuoso; grandioso","example_es":"Me conmovió el paisaje majestuoso."}}
+{"id":"task-f593d7fc2962ad44fd172c21","set":{"es":"Carretera nacional","pos":"Sustantivo","example_es":"Si sigues recto por este camino, llegarás a la carretera nacional."}}
+{"id":"task-e35d8a6932f8736dba5d8268","units":[{"id":"src-855336a9e799009590d2e151","es":"Cepillado de dientes; cepillarse los dientes","pos":"Sustantivo · Verbo con する","example_es":"¿Te has cepillado los dientes?","en":"toothbrushing; brushing one's teeth","nuance":"歯磨き粉 se refiere específicamente al dentífrico."}],"remove":["src-3ff9ea791fe30481efa3ba42"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
