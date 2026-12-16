@@ -51,6 +51,16 @@ def kana(value: str) -> str:
 def is_reading(value: str) -> bool:
     return bool(re.fullmatch(r"[\u3041-\u309f\u30a1-\u30ffー・]+", value))
 
+def is_japanese_headword(word: str, reading: str, example: str) -> bool:
+    if JP.search(word):
+        return True
+    # Some Japanese vocabulary is written as a Latin abbreviation, e.g. ＪＲ.
+    abbreviation = unicodedata.normalize("NFKC", word)
+    return bool(re.fullmatch(r"[A-Z][A-Z0-9]+", abbreviation)
+                and is_reading(reading)
+                and JP.search(example)
+                and abbreviation in unicodedata.normalize("NFKC", example))
+
 def stable_id(*parts: str) -> str:
     return hashlib.sha256("\x1f".join(parts).encode("utf-8")).hexdigest()[:24]
 
@@ -129,7 +139,7 @@ class Unit(BaseModel):
             out.append("invalid_reading")
         if self.kind in {"vocabulary", "expression"} and self.reading and len(self.reading)>100:
             out.append("reading_too_long")
-        if not JP.search(self.word) or not JP.search(self.example):
+        if not is_japanese_headword(self.word, self.reading, self.example) or not JP.search(self.example):
             out.append("missing_japanese")
         if self.kind == "interpretation" and self.target and self.target not in self.word:
             out.append("target_not_in_prompt")

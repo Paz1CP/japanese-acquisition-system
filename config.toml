@@ -30,6 +30,7 @@ file = "Kaishi.1.5k.v2.4.3.apkg"
 language = "en"
 level = 1
 priority = 1
+exclude_notes = { "Ke[$Fd_Z1R" = "Deck welcome and setup instructions" }
 
 [[decks]]
 name = "Manabi 2.7k"
@@ -44,6 +45,7 @@ file = "Kaishi.1.5k.Espanol.apkg"
 language = "es"
 level = 1
 priority = 3
+exclude_notes = { "Bi}LnOvlwA" = "Deck welcome and setup instructions" }
 
 [[decks]]
 name = "Refold"

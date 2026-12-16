@@ -18,6 +18,12 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(reading_text("推[すい] 薦[せん]"),"すいせん")
         self.assertEqual(written("食[た]べる"),"食べる")
 
+    def test_latin_abbreviation_requires_japanese_reading_and_matching_example(self):
+        jr = unit("jr", word="ＪＲ", reading="じぇいあーる", example="通勤にJRを使う。")
+        self.assertEqual(jr.problems(), [])
+        self.assertIn("missing_japanese", jr.model_copy(update={"reading": ""}).problems())
+        self.assertIn("missing_japanese", jr.model_copy(update={"example": "電車で通う。"}).problems())
+
     def test_bilingual_exact_merge(self):
         en=unit("src-en",es="",example_es="",audio="native.mp3",example_audio="sentence.mp3")
         es=unit("src-es",en="",example_en="")

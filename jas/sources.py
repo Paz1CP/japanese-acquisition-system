@@ -8,7 +8,7 @@ import urllib.parse
 import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
-from .model import JP, SOUND, IMAGE, Unit, kana, is_reading, plain, nfc, sha_file, stable_id
+from .model import SOUND, IMAGE, Unit, kana, is_japanese_headword, is_reading, plain, nfc, sha_file, stable_id
 
 def input_packages(root, cfg):
     folder = root / "data" / "sources"
@@ -125,6 +125,7 @@ def extract_collection(package, work, source, store, package_hash):
     rows, unmapped = [], Counter()
     missing_fields = Counter()
     mappings = source.get("fields", {})
+    excluded_notes = source.get("exclude_notes", {})
     language = source.get("language", "en")
     try:
         # The selected APKG is the scope. All notes, not only deck-name matches.
@@ -137,10 +138,14 @@ def extract_collection(package, work, source, store, package_hash):
                     return f.get(re.sub(r"[^a-z0-9]", "", mappings[k].lower()), "")
                 return pick(f, k)
             word = written(get("word"))
-            if not JP.search(word):
+            reading = reading_text(get("reading"))
+            example = written(get("example"))
+            if not is_japanese_headword(word, reading, example):
+                if reason := excluded_notes.get(note.guid):
+                    print(f"{source['name']}: excluded note {note.guid} ({reason})", flush=True)
+                    continue
                 unmapped[(note.note_type()["name"], tuple(note.keys()))] += 1
                 continue
-            reading = reading_text(get("reading"))
             if not is_reading(reading):
                 reading = kana(word) if is_reading(word) else ""
             en, es = plain(get("en")), plain(get("es"))
@@ -150,7 +155,7 @@ def extract_collection(package, work, source, store, package_hash):
                 example_es, example_en = example_es or example_en, ""
             u = Unit(id="src-"+stable_id(source["name"], str(note.guid)),
                      word=word, reading=reading, en=en, es=es,
-                     example=written(get("example")), example_en=example_en, example_es=example_es,
+                     example=example, example_en=example_en, example_es=example_es,
                      pos=plain(get("pos")), pitch=plain(get("pitch")),
                      audio=media_ref(get("audio"), dest/"collection.media", store),
                      example_audio=media_ref(get("example_audio"), dest/"collection.media", store),
