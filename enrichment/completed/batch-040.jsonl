@@ -148,3 +148,53 @@
 {"id":"task-1611c06fea0726c4118fb295","set":{"es":"Apéndice; suplemento; regalo incluido con una revista","example_es":"El obsequio incluido este mes es un DVD de anime."}}
 {"id":"task-0059b40eafe57b5570b3b7b1","set":{"es":"Uva","example_es":"Me gustan las uvas.","pos":"Sustantivo","variant":"葡萄／ブドウ"}}
 {"id":"task-20d93febdd7f1c3bb972ea5c","set":{"es":"Lectura; comprensión lectora","example_es":"Estudié mucho la comprensión auditiva y lectora.","pos":"Sustantivo"}}
+{"id":"task-002f5efa71a618bc26fa7163","set":{"es":"Aumento y disminución; fluctuación; variar","example_es":"En los últimos años mi peso no ha variado."}}
+{"id":"task-365e8356d64465cd25534de4","set":{"es":"Multitud; aglomeración de personas","example_es":"No me gustan las aglomeraciones.","variant":"人混み"}}
+{"id":"task-a2fe5b2958e56c6786b0e862","set":{"es":"Latte; bebida a base de leche y café u otro ingrediente","example_es":"Los lattes de matcha y los frappés de matcha, entre otros, son populares.","pos":"Sustantivo"}}
+{"id":"task-b4d5956a61791c75d4e66c41","set":{"es":"Espátula; paleta","example_es":"Tritura la calabaza con una espátula hasta que quede lo más fina posible.","pos":"Sustantivo","variant":"箆"}}
+{"id":"task-d3527a1d02e85a59c0bab091","set":{"es":"Bufé; comida de autoservicio","example_es":"Es decir, se trata de un bufé.","pos":"Sustantivo"}}
+{"id":"task-44a434149fbf41d472586275","set":{"es":"Tacaño; avaro; tacañería","example_es":"Es rico, pero tacaño, ¿verdad?","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-bf8e76aa723d0b8b88290d85","set":{"es":"Fuego bajo; llama suave","example_es":"Déjalo a fuego bajo hasta que la sopa empiece a descongelarse.","pos":"Sustantivo","example_en":"Keep it on low heat until the soup starts to thaw."}}
+{"id":"task-e0097a81a5e68d4b2cafc522","set":{"es":"Ganancia; beneficio económico","example_es":"La ganancia de hoy fue de veinte mil yenes.","variant":"儲け"}}
+{"id":"task-5445cbb52cabcf55bd38477b","set":{"es":"Escritura vertical; escribir en columnas verticales","example_es":"Escribe la redacción en columnas verticales, por favor."}}
+{"id":"task-0390cfe75232c6841a819712","set":{"es":"Constitución; ley fundamental","example_es":"Es difícil reformar la Constitución, ¿verdad?"}}
+{"id":"task-d016a9357630c442df926a40","set":{"es":"Occidental; persona de un país occidental","example_es":"A los occidentales les cuesta sentarse en seiza.","nuance":"正座 (せいざ) es la postura tradicional japonesa de rodillas, con las nalgas sobre los talones."}}
+{"id":"task-4c50e0bc67c9540c26888154","set":{"es":"Trufa (hongo o bombón de chocolate, según el contexto)","example_es":"De alguna manera, se parece un poco a la trufa, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-4ada78efe09520b14e64853d","set":{"es":"Hidrógeno","example_es":"El agua está compuesta de hidrógeno y oxígeno."}}
+{"id":"task-5af7fb3608a5f5c74d68e3ac","set":{"es":"Ganar dinero; hacer dinero","example_es":"Ganar dinero es su afición.","variant":"金儲け"}}
+{"id":"task-ee20ec4cbb9dee913f0db825","set":{"es":"Fax; facsímil","example_es":"Enviaré los detalles por fax.","pos":"Sustantivo"}}
+{"id":"task-8acaa4a8fc20538c3725d807","set":{"es":"Gabinete ministerial; consejo de ministros","example_es":"Se ha formado un nuevo gabinete, ¿verdad?"}}
+{"id":"task-48f209f8c7fe3a83f0962208","set":{"es":"Ceremonia japonesa de celebración de la mayoría de edad","example_es":"En la ceremonia de mayoría de edad, los hombres suelen llevar traje.","pos":"Sustantivo"}}
+{"id":"task-1ed9b3befc49328fd214e610","set":{"es":"Pegamento; engrudo; almidón para tejidos","example_es":"Pegué dos hojas de papel con pegamento."}}
+{"id":"task-308c9a347c2e4b1a29a43961","set":{"es":"Apoyarse contra algo; recostarse","example_es":"Se apoyó contra la valla.","variant":"寄りかかる"}}
+{"id":"task-50f418e60916eb50086aba06","set":{"es":"Rugby","example_es":"Mi padre era jugador de rugby cuando era joven."}}
+{"id":"task-cd23272d5bb4d60f903e94b0","set":{"es":"Cambio de moneda; cambiar dinero","example_es":"Cámbieme diez mil yenes, por favor."}}
+{"id":"task-1dbb089a09cc28ae30a0a288","set":{"es":"Rebajas; liquidación; venta con descuentos","example_es":"Ayer compré un traje en las rebajas."}}
+{"id":"task-f701881cbc515d8b3a8a56b3","set":{"es":"Camote asado; batata asada","example_es":"Así que disfruten de unos deliciosos camotes asados.","pos":"Sustantivo"}}
+{"id":"task-fd69c94b6baca388c94d56b2","set":{"es":"Ostra","example_es":"Normalmente uno asocia las ostras con el invierno, ¿verdad?","pos":"Sustantivo","variant":"牡蠣","en":"Oyster"}}
+{"id":"task-606f60b3e60c271763953890","set":{"es":"Rutina; conjunto de actividades habituales","example_es":"¿Qué tipo de rutinas tienen ustedes?","pos":"Sustantivo"}}
+{"id":"task-1de0290a3867a2fc703aaffb","set":{"es":"Paso a nivel; cruce ferroviario","example_es":"Ese paso a nivel es largo.","example_en":"That railroad crossing is long."}}
+{"id":"task-5b476d594bfa40b2ca67bc06","set":{"es":"Queroseno; combustible para calefacción","example_es":"Se ha acabado el queroseno de la estufa."}}
+{"id":"task-8dd202f5c5d6b2a75ddeb237","set":{"es":"Espresso; café expreso","example_es":"Así que, sí, creo que el espresso estará bien.","pos":"Sustantivo"}}
+{"id":"task-70cb898e47d65e90436a2871","set":{"es":"Transporte de mercancías; envío; transportar","example_es":"Trabaja en una empresa de transporte."}}
+{"id":"task-b2ed28b2d05e1fcfc196fc23","set":{"es":"Hasta saciarse; con el estómago lleno","example_es":"Cené hasta quedar satisfecho.","pos":"Expresión adverbial","variant":"腹いっぱい"}}
+{"id":"task-8bfdd3f3fcad3e4649b1ab24","set":{"es":"Mitad de una superficie; una cara; un aspecto","example_es":"Jugamos un partido utilizando la mitad de la cancha de tenis.","pos":"Sustantivo · Conjunción","en":"Half of a surface; one side; on the other hand"}}
+{"id":"task-4e99c6e8351af3c2c5bb6fa4","set":{"es":"Autor de un texto; escritor","example_es":"Reflexiona sobre lo que quiere expresar el autor, por favor."}}
+{"id":"task-f040cdd5ca6c57e031faf9f5","set":{"es":"Viento otoñal; brisa de otoño","example_es":"Qué agradable es la brisa de otoño, ¿verdad?"}}
+{"id":"task-294879e066ba02132f03524e","set":{"es":"Superávit; beneficio; saldo positivo","example_es":"Nuestra empresa cerró este ejercicio fiscal con beneficios."}}
+{"id":"task-111b6d1a0139df8aa720d8a5","set":{"es":"Lomo de cerdo o de res; corte de lomo","example_es":"Bien, esto es lomo de cerdo a la parrilla.","pos":"Sustantivo"}}
+{"id":"task-b1954fb6d3830a20bb65c97d","set":{"es":"Béisbol profesional","example_es":"Últimamente el béisbol profesional se está poniendo interesante, ¿verdad?"}}
+{"id":"task-3025ff85b29bac81e4a4c37d","set":{"es":"Capitalismo","example_es":"Ese país adoptó gradualmente el capitalismo."}}
+{"id":"task-f901e72623e1f58ab861f8f0","set":{"es":"Ensayo; texto breve de carácter personal o reflexivo","example_es":"Creo que sería bueno que probaras a leer sus ensayos.","pos":"Sustantivo"}}
+{"id":"task-5ae5f2bb3c917d1c62c2de18","set":{"es":"Garaje; cochera","example_es":"Dejé el auto guardado en el garaje."}}
+{"id":"task-07481b0ccda97dd36e985704","set":{"es":"Templado; cálido (clima)","example_es":"Esta región tiene un clima templado y es agradable para vivir."}}
+{"id":"task-1793dc5abb793477d81a2ae7","set":{"es":"Corte en láminas finas; cortado en rodajas finas","example_es":"Como ya está cortado en láminas finas, podemos dejarlo tal cual.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-0e5703145992673bf983a891","set":{"es":"Cena; comida de la noche","example_es":"El total de la cena fue de tres mil ochocientos cincuenta y tres yenes.","pos":"Sustantivo","variant":"夜ごはん"}}
+{"id":"task-e4f933403e5f057266e93c73","set":{"es":"Agua potable; agua destinada al consumo humano","example_es":"En la zona afectada por el desastre escasea el agua potable."}}
+{"id":"task-a46e320a99daa8389236fd5a","set":{"es":"Dibujar; dibujo (expresión infantil o familiar)","example_es":"Vamos a dibujar ahora.","pos":"Sustantivo · Verbo con する","variant":"お絵かき"}}
+{"id":"task-8769bcf0cd18b011395b7f7d","set":{"es":"Brote de bambú comestible","example_es":"El arroz con brotes de bambú es un plato típico de primavera.","pos":"Sustantivo","variant":"筍／竹の子"}}
+{"id":"task-d62dcf11583e3065450e88e5","set":{"es":"Crujiente y fresco (textura); enérgicamente","example_es":"Shakishaki es el sonido de las verduras frescas al masticarlas.","pos":"Adverbio mimético · Verbo con する","variant":"しゃきしゃき"}}
+{"id":"task-53d0ecc8ab437226672b2d98","set":{"es":"Tramo; segmento; intervalo entre dos puntos","example_es":"Este tramo curvo justo antes de la estación de Nagoya, ¿ves?","pos":"Sustantivo"}}
+{"id":"task-e2dacca6b55b6b7dacc60331","set":{"es":"Zoom; acercar o alejar una imagen mediante el zoom","example_es":"Voy a acercar un poco la imagen de lo que hay allí.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-a85c072eb82823040f03075c","set":{"es":"Gobernador de una prefectura o región","example_es":"Es un gobernador competente, ¿verdad?"}}
+{"id":"task-32c2f92fe6b9e99826ad9078","set":{"es":"Calidad de imagen","example_es":"¿No creen que la calidad de imagen es muy buena?","pos":"Sustantivo"}}
