@@ -78,3 +78,43 @@
 {"id":"task-944216bc6225d78954149def","set":{"es":"Palomitas de maíz","pos":"Sustantivo","example_es":"Hay palomitas de muchos sabores, ¿verdad?"}}
 {"id":"task-31bf56a78027281e3fd1c29b","set":{"es":"Hijo menor; el menor de los hermanos","example_es":"Es el menor de cinco hermanos."}}
 {"id":"task-61d01d4da3e1aa11233045be","set":{"es":"Pie de una montaña; falda de una montaña","variant":"麓","example_es":"Vive al pie de una montaña."}}
+{"id":"task-b65ec48ecff4889593c740a0","set":{"es":"Traje de vestir masculino; traje formal","example_es":"Llevé mi traje a la tintorería."}}
+{"id":"task-32a6406af8fab9c7751c6292","set":{"es":"Estadística; datos estadísticos","example_es":"Estas son las estadísticas de ventas del año pasado."}}
+{"id":"task-590000677c6c8bf22f878749","set":{"es":"Ramen instantáneo en vaso","pos":"Sustantivo","example_es":"Me encanta ese ramen instantáneo en vaso."}}
+{"id":"task-ed66f1898f128053fed2a2c0","set":{"es":"Ronquido","example_es":"Mi padre ronca muy fuerte.","variant":"鼾"}}
+{"id":"task-580d30bfe499195a89114ca8","set":{"es":"Habla informal entre iguales; trato sin fórmulas de cortesía","pos":"Sustantivo","example_es":"Seguro que podrás aprender a hablar de manera informal.","nuance":"Se contrapone al habla cortés con です・ます; puede resultar descortés con desconocidos o superiores."}}
+{"id":"task-aa8fa988f22b236052ee64ee","set":{"es":"Horno microondas; microondas","pos":"Sustantivo","example_es":"Esto se llama 電子レンジ en japonés."}}
+{"id":"task-e11be9d0b6d92d6009c35a01","set":{"es":"Hamburguesa","pos":"Sustantivo","example_es":"Una hamburguesa increíblemente sencilla."}}
+{"id":"task-8703090c23add41c210c6b28","set":{"es":"Gran esfuerzo; afán; esforzarse mucho","en":"painstaking effort; to take pains","example_es":"Me esforcé mucho para terminar el cuadro."}}
+{"id":"task-1899e57f0e9937b436fd5509","set":{"es":"Publicación mensual; de periodicidad mensual","example_es":"¿Esta revista es mensual?"}}
+{"id":"task-5cedd4e55e4140f42fa7eb82","set":{"es":"Ventilador eléctrico","example_es":"Hace calor, así que encendamos el ventilador."}}
+{"id":"task-fa6ebf442695f825cee0d0c0","set":{"es":"Padre y madre; progenitores (registro formal)","example_es":"La escuela se puso en contacto con mis padres."}}
+{"id":"task-50ff2b6a825cbaf14309d169","set":{"es":"Capullo; botón floral","variant":"蕾","example_es":"Tiene muchos capullos de flores."}}
+{"id":"task-31f8ac1ded0a19fefbc5793f","set":{"es":"Sello personal; tampón de identificación","example_es":"Estampe aquí su sello personal, por favor.","variant":"はんこ"}}
+{"id":"task-15d71e659d6daea6b6332785","set":{"es":"Ocho días; día ocho del mes","example_es":"Me voy al Reino Unido a partir del día ocho.","example_en":"I'm going to the UK from the eighth."}}
+{"id":"task-733ceb1be942b2b422cabcde","set":{"es":"Alojamiento en casa ajena; hospedarse como inquilino","en":"lodging; boarding; to lodge","pos":"Sustantivo · Verbo con する · Intransitivo","example_es":"Me hospedé en casa de unos parientes durante cuatro años."}}
+{"id":"task-f0117f83c18071e45d267ebe","set":{"es":"Medalla","pos":"Sustantivo","example_es":"Y también hay medallas para ustedes dos por haberse esforzado tanto."}}
+{"id":"task-adca40489cfd83aef9e9d3c1","set":{"es":"Manual de instrucciones; folleto explicativo","pos":"Sustantivo","example_es":"Este es el manual de instrucciones."}}
+{"id":"task-79a4c1641123a22d805333a9","set":{"es":"Océano Pacífico","pos":"Nombre propio","example_es":"En particular, en la vertiente del Pacífico hay muchos días soleados."}}
+{"id":"task-af80c84594276895e7316099","set":{"es":"Venta a bajo precio; vender con descuento","en":"discount sale; selling cheaply","example_es":"En esa tienda tenían verduras en oferta."}}
+{"id":"task-df9fbe5fcd6987119b4ee6d8","set":{"es":"Alimentos fritos en abundante aceite; frituras","pos":"Sustantivo","example_es":"Además, me parece que este queso en polvo no combina con las frituras."}}
+{"id":"task-e7715a64865c308a5910524a","set":{"es":"Cría de ave; polluelo","pos":"Sustantivo","example":"卵から黄色いひなが生まれました。","example_es":"De un huevo salió un polluelo amarillo.","example_en":"A yellow chick hatched from an egg.","variant":"雛"}}
+{"id":"task-44e513fcc68711f1a5098b8f","units":[{"id":"src-e65dec3dba61d1948e374a0c","es":"Crianza de hijos; cuidado infantil","example_es":"Está ocupada cuidando a sus hijos."}],"remove":["src-da4a0b1b6b7807286428d311"],"reason":"Merged equivalent meanings and retained the clearest example."}
+{"id":"task-bc25ea2c950193e8576d9d74","set":{"es":"Barrio tradicional de una ciudad; zona popular histórica","example_es":"Ese niño creció en un barrio tradicional de la ciudad."}}
+{"id":"task-77c3a9ab0db8da4e63f6f640","set":{"es":"Preparación de comidas; cocinar como tarea doméstica","en":"cooking; to cook meals","example_es":"En nuestra casa, mi esposo también cocina."}}
+{"id":"task-b8e79aed277a9a957b54cc5c","set":{"es":"Asiento; taburete; banco","example_es":"¿No hay algún asiento?"}}
+{"id":"task-c4e693f136bd53b637084d4b","set":{"es":"Locutor; presentador de radio o televisión","example_es":"Quiero ser locutor."}}
+{"id":"task-2ce62d4196a98997eb223db9","set":{"es":"Caries dental; diente cariado","example_es":"Las caries se pueden prevenir."}}
+{"id":"task-3525b19d2b5d2d3306fb1347","set":{"es":"Kobe (ciudad japonesa)","pos":"Nombre propio","example_es":"He estado en Osaka, Kioto y Kobe."}}
+{"id":"task-174e3acc0fb59f0ce97d3716","set":{"es":"Fermentación; fermentar","en":"fermentation; to ferment","pos":"Sustantivo · Verbo con する · Intransitivo","example_es":"Y hay que dejar fermentar la masa del pan.","example_en":"And the bread dough has to be fermented."}}
+{"id":"task-29a3fa6ff8139d78999fa1bb","set":{"es":"Estudiante o practicante de nivel avanzado","pos":"Sustantivo","example_es":"Este es un texto para estudiantes de nivel avanzado, ¿verdad?"}}
+{"id":"task-833e37fc674a226200158d4b","set":{"es":"Mujer malvada; villana","example_es":"Una mujer malvada lo engañó.","example_en":"He was deceived by a wicked woman."}}
+{"id":"task-15eb06e9be07754544b563d8","set":{"es":"Papel de carta; papel para correspondencia","example_es":"Compré papel de carta porque pensaba escribirle a un amigo."}}
+{"id":"task-62ca9cd7c3eb7085848a0af0","set":{"es":"Zona urbana edificada; calles de la ciudad","example_es":"Al atardecer se congestiona el tráfico en la zona urbana."}}
+{"id":"task-3096d3a793d6055aab12601f","set":{"es":"Colindar; estar uno junto al otro","example_es":"En este pueblo, la montaña y el mar están uno junto al otro.","example_en":"In this town, the mountains and the sea lie next to each other."}}
+{"id":"task-150cc5e3a2e4ec08d585649a","set":{"es":"Bien dorado; dorarse al cocinar","pos":"Adverbio","example_es":"Bien, cuando esté dorado, retíralo con cuidado de no quemarte."}}
+{"id":"task-822bdadef89c69855b77eefb","set":{"es":"Shōchū; licor destilado japonés","pos":"Sustantivo","example_es":"Por ejemplo, cerveza, sake y shōchū."}}
+{"id":"task-4219f192f731b17e818dd8b1","set":{"es":"Autorización oficial; aprobación; autorizar","en":"authorization; approval; to authorize","example_es":"Este medicamento aún no ha sido autorizado."}}
+{"id":"task-b0c21d625d3ae2ae08c060f4","set":{"es":"Multa; sanción monetaria","example_es":"Me pusieron una multa de nada menos que treinta mil yenes."}}
+{"id":"task-ba5abaced721d0afec199985","set":{"es":"Mirador; plataforma de observación","pos":"Sustantivo","example_es":"Desde el mirador se puede apreciar bien un paisaje hermoso.","example_en":"You can get a good view of the beautiful scenery from the observation deck."}}
+{"id":"task-19d9853eb0a6e6b44fd93d07","set":{"es":"Duración prolongada; durar mucho tiempo","en":"lasting a long time; durability","pos":"Sustantivo · Verbo con する · Intransitivo","example_es":"Este abrigo me ha durado mucho tiempo."}}
