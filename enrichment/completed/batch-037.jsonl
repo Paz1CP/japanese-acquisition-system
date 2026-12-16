@@ -1,0 +1,40 @@
+{"id":"task-1fdc150a1b5b5679b6a34cb3","set":{"es":"Gráfico; gráfica","example_es":"Representó las ventas en un gráfico."}}
+{"id":"task-3126bfa37cbf4eb6fceac534","set":{"es":"Artículos; útiles; suministros para un fin determinado","pos":"Sustantivo","example_es":"Aquí tienen toda clase de utensilios de cocina; está muy bien surtido."}}
+{"id":"task-438438593a0d8346f5bb2532","set":{"es":"Interés (de un préstamo o depósito)","example_es":"Devolvió el préstamo con intereses."}}
+{"id":"task-85d91839b2d18fb5d383cd47","units":[{"id":"src-14c484540d612ef44df89cf7","es":"Arrozal; campo de arroz","example_es":"Por aquí hay muchos arrozales."}],"remove":["src-6c0caf3eb1c3d72da7dd7b3d"],"reason":"Consolidated equivalent meanings and spelling variants; retained the clearest aligned example."}
+{"id":"task-c30f73d150569b41f717c4e0","set":{"es":"Controlador; mando de videojuegos","pos":"Sustantivo","example_es":"No tengo mando."}}
+{"id":"task-bd70a1b4e4dc1a4b62d62572","set":{"es":"Nocivo; perjudicial","example_es":"Este material es nocivo."}}
+{"id":"task-f207f174fb21078fc81c8068","set":{"es":"A orillas del mar; zona costera","pos":"Sustantivo","example_es":"Qué bien, pasear en bicicleta junto al mar."}}
+{"id":"task-3131b34c1305fb35688a3f93","set":{"es":"Pasta dulce de frijoles (habitualmente azuki)","pos":"Sustantivo","example_es":"Lleva un relleno de pasta dulce de frijoles con matcha.","example_en":"It contains sweet bean paste flavored with matcha."}}
+{"id":"task-b98b2770e4a0c069430e2cc1","set":{"es":"Precio de lista; precio establecido","example_es":"El precio de lista de este libro es de 525 yenes."}}
+{"id":"task-db927222e1a92cb37377171f","units":[{"id":"src-734a951122e3d3c792b01e4b","es":"Extranjero (coloquial; puede sonar excluyente)","example_es":"En esta ciudad hay pocos extranjeros.","nuance":"外国人 es la opción más neutra."}],"remove":["src-a53564360de95cb78c0d2b0d"],"reason":"Consolidated equivalent meanings and spelling variants; retained the clearest aligned example."}
+{"id":"task-53043f975beabee337245ebb","set":{"es":"Día de la semana","pos":"Sustantivo","example_es":"Me equivoqué de día de la semana."}}
+{"id":"task-1978e32b57aec0bc6eadd1a2","set":{"es":"Nacional; administrado por el Estado","example_es":"Se terminó de construir el nuevo Teatro Nacional."}}
+{"id":"task-e725f462d819d472cfd40b69","set":{"es":"Randoseru; mochila rígida tradicional de escolares japoneses","pos":"Sustantivo","example_es":"Este niño lleva una mochila escolar randoseru."}}
+{"id":"task-0b8ae8ddb8a3b2617604b5ae","units":[{"id":"src-3ebbc900ccbe7dcff1bd26ac","es":"Litro","example_es":"Hoy bebí más de dos litros de agua."}],"remove":["src-015dc1b64ec44f5b93b154d0"],"reason":"Consolidated equivalent meanings and spelling variants; retained the clearest aligned example."}
+{"id":"task-5c3a06604b7fdff5fff8ac45","set":{"es":"Fin de mes","example_es":"Envíe el formulario de solicitud antes de que termine el mes, por favor."}}
+{"id":"task-bd6cf5e251750d03445677f9","set":{"es":"Cobre","example_es":"La moneda de diez yenes está hecha de cobre."}}
+{"id":"task-7561f60135c3ac3f77fd5ba9","set":{"es":"Sobrino","example_es":"Mi sobrino tiene tres años."}}
+{"id":"task-e10b5f7cec6797cabb22cba5","set":{"es":"Pepino","pos":"Sustantivo","variant":"きゅうり・胡瓜","example_es":"Masticar un pepino frío te aliviará."}}
+{"id":"task-a30e37fcc05461523f34e012","set":{"es":"Composición musical; componer música","en":"musical composition; to compose","pos":"Sustantivo · Verbo con する · Transitivo","example_es":"¿Quién compuso esta canción?"}}
+{"id":"task-ba15f80694906ef2186970f6","set":{"es":"Catálogo","example_es":"Hice el pedido después de consultar el catálogo."}}
+{"id":"task-6fb182413aaa503d2fac95ad","set":{"es":"Gran cantidad; abundante","example_es":"El accidente provocó una fuga de una gran cantidad de gas."}}
+{"id":"task-100a4346c51219dbe908bb70","set":{"es":"Aforo completo; todos los asientos ocupados","pos":"Sustantivo","example_es":"Durante Obon, los trenes bala se llenan de pasajeros que regresan a sus lugares de origen."}}
+{"id":"task-041c6069d1430f3de8c1ec0a","set":{"es":"Derrota bélica o deportiva; perder una contienda","example_es":"Me pregunto cuál fue la causa de la derrota."}}
+{"id":"task-4469487cc36f6a792245c54d","set":{"es":"Edad Moderna o época moderna (según el contexto)","example_es":"El desarrollo de la tecnología en la época moderna es impresionante."}}
+{"id":"task-72b720b80dad9868cd400846","set":{"es":"Alcalde de una ciudad","example_es":"Se eligió a un nuevo alcalde."}}
+{"id":"task-30174e28663b9ba506271a4a","units":[{"id":"src-102843d7ef2e6d651043a252","es":"Autopista; vía rápida","example_es":"Había mucho tráfico en la autopista."}],"remove":["src-4e429e9de12e0055dc5226f5"],"reason":"Consolidated equivalent meanings and spelling variants; retained the clearest aligned example."}
+{"id":"task-680a536bae5a450edf99969d","set":{"es":"Ilimitado; sin restricciones","en":"unlimited; unrestricted","example_es":"En este sitio puedes descargar música sin límite."}}
+{"id":"task-5e9a5d7ed85e19a9cd3491ed","set":{"es":"Viaje al extranjero","pos":"Sustantivo","example_es":"Profesor, ¿recuerda su primer viaje al extranjero?"}}
+{"id":"task-76e30543e32cc050bf908432","set":{"es":"Público; de uso común; comunidad","example_es":"Cualquiera puede utilizar el transporte público."}}
+{"id":"task-fad2e2f6468dd55b1282f737","set":{"es":"Acompañar; ajustarse a; satisfacer (expectativas)","example_es":"Lamento no haber estado a la altura de tus expectativas."}}
+{"id":"task-20836d27d10ce68f7245d7af","set":{"es":"Tecnología","pos":"Sustantivo","example_es":"Era una época en la que la tecnología evolucionaba poco a poco."}}
+{"id":"task-5485d00520b22955dac54061","set":{"es":"Zona residencial; terreno residencial","example_es":"Esa zona residencial está en un lugar conveniente."}}
+{"id":"task-adf1bacb91ea300917759851","units":[{"id":"src-4b1b17c037caa2aee1f1df6b","es":"Persona de mayor edad o rango; superior","example_es":"Es muy considerado con las personas de mayor edad o rango."}],"remove":["src-092903c2727ad45a25427c7d"],"reason":"Consolidated equivalent meanings and spelling variants; retained the clearest aligned example."}
+{"id":"task-e0859ee51d54a5959715ff0b","set":{"es":"Cepillarse los dientes","pos":"Locución verbal · Godan","example_es":"Sí, el perro y el gato se están cepillando los dientes."}}
+{"id":"task-d4bc2e5507bc36f8ad1482cf","set":{"es":"Panecillo al vapor relleno de carne","pos":"Sustantivo","example_es":"Comer un panecillo de carne me recuerda a 551."}}
+{"id":"task-767557998d7fb3510fcc5864","set":{"es":"Taza japonesa para té, generalmente sin asa","example_es":"Servimos el té en una taza y el arroz en un cuenco."}}
+{"id":"task-953a546abeba119c8bffa024","set":{"es":"Empresa periodística; redacción de un periódico","example_es":"En este edificio funciona una empresa periodística.","example_en":"This building houses a newspaper company."}}
+{"id":"task-50a29c0b7c36a91b4c49ee69","units":[{"id":"src-4315bd077e848a32fde8b55a","es":"Encurtidos; verduras encurtidas","variant":"漬物","example_es":"Mi abuela prepara sus propios encurtidos."}],"remove":["src-4e0bdb3e3eef7e718ad80448"],"reason":"Consolidated equivalent meanings and spelling variants; retained the clearest aligned example."}
+{"id":"task-c297948dd8e0a9aba2544c0b","set":{"es":"Cierre temporal; suspensión de actividades","en":"temporary closure; suspension of business","example_es":"Mañana permaneceremos cerrados de manera excepcional."}}
+{"id":"task-31f9366ce95f1791582a390d","set":{"es":"Práctico; de utilidad real","example_es":"Todos sus inventos son prácticos."}}
