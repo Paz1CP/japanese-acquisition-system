@@ -148,3 +148,53 @@
 {"id":"task-471a4a7d2a1b5001d8034788","units":[{"id":"src-dec56de3be4d5ce17859da4d","es":"Sumo; lucha tradicional japonesa","example_es":"Todos los luchadores de sumo son fuertes."}],"remove":["src-88476a682b47812554d3c0f5"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
 {"id":"task-302260d7428c9679576ae726","units":[{"id":"src-371dd19ba302053bcef62a73","es":"Forma de escribir; cómo se escribe algo","example_es":"No sabe cómo escribir ese kanji."}],"remove":["src-2f251a770e7097fc550c0c20"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
 {"id":"task-a0fe99c52a2faee9b11ced15","set":{"es":"Origen; principio; procedencia","example_es":"Me interesa mucho el origen de las palabras."}}
+{"id":"task-8fb87c7d63a8c66b476fba23","set":{"es":"Cepillo","example_es":"Cepillé el pelo del perro.","example_en":"I brushed the dog's fur."}}
+{"id":"task-8e7335e3d4dfdf4c24a287e7","set":{"es":"Sindicato; cooperativa; asociación","example_es":"Hoy hay una reunión del sindicato."}}
+{"id":"task-2b53a2ba0d8e5ea4e0474c3b","set":{"es":"Compacto; de tamaño reducido","example_es":"Todo es bastante pequeño y compacto, ¿verdad?","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-0343f7a3fce5c841b7b2bd61","units":[{"id":"src-5e08394f77e2573b74139f78","es":"Mandarina (especialmente satsuma)","example_es":"Una mandarina, por favor.","pos":"Sustantivo","variant":"ミカン／蜜柑"}],"remove":["src-32017672b5d03d8d1c954ba8"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
+{"id":"task-df566413ebf5987b48c4a2f9","set":{"es":"Bosque; superficie forestal","example_es":"Se están perdiendo bosques en todo el mundo."}}
+{"id":"task-af0c4525cbc773616c5454d9","set":{"es":"Torii; pórtico tradicional de un santuario sintoísta","example_es":"Ante nosotros apareció un gran torii.","pos":"Sustantivo"}}
+{"id":"task-72fc5f4fa3e07179bc60ad7a","set":{"es":"Oriente; mundo asiático","example_es":"Investiga la cultura oriental."}}
+{"id":"task-f6a3ef6facb64eb37062869b","set":{"es":"Libro electrónico","example_es":"¿Eres de los que prefieren los libros electrónicos?","pos":"Sustantivo"}}
+{"id":"task-7904eafaa9c6e658c817cd4a","set":{"es":"Bombilla; foco eléctrico","example_es":"Se quemó la bombilla; cambiémosla."}}
+{"id":"task-9aff2ba038b6215f58289e55","set":{"es":"Estándar; norma; referencia","example_es":"En los noticieros se utiliza la lengua estándar."}}
+{"id":"task-6dd11fb7133491362fe90721","set":{"es":"Ciencias naturales (asignatura escolar)","example_es":"Se me dan bien las ciencias naturales."}}
+{"id":"task-9d66572ecb3289201e3adb9b","set":{"es":"Materia prima","example_es":"El petróleo sirve de materia prima para diversos productos."}}
+{"id":"task-74d4b26e66adabffa16703d9","set":{"es":"Cenicero","example_es":"Un cenicero, por favor."}}
+{"id":"task-c41a6d31d4c3bc613f800885","set":{"es":"Protección de la salud; higiene; salud pública","example_es":"Descansé un poco en la enfermería escolar.","en":"Health protection; healthcare; hygiene"}}
+{"id":"task-edd2b4ead07e3e259264547f","set":{"es":"Jarabe; sirope","example_es":"Y luego se vierte un jarabe dulce por encima.","pos":"Sustantivo"}}
+{"id":"task-0827e7781f2a94799db8fed6","set":{"es":"Ilusionado; alegre y emocionado","example_es":"Estoy muy ilusionado porque pronto empiezan las vacaciones de verano.","pos":"Adverbio mimético · Verbo con する"}}
+{"id":"task-56642f51921bb15d65805aed","set":{"es":"Ropa tradicional japonesa; kimono","example_es":"La ropa tradicional japonesa le queda muy bien."}}
+{"id":"task-8579e9d53d5b538edb8567fe","set":{"es":"Noria; rueda de la fortuna","example_es":"Hay una noria, ¿la pueden ver?","pos":"Sustantivo"}}
+{"id":"task-4ca5589cbfbaa0706b5352ba","set":{"es":"Matcha; té verde japonés en polvo","example_es":"Aunque el matcha solo está rico, me gustaría mezclarlo.","pos":"Sustantivo"}}
+{"id":"task-5b7810881d60bb85993328b9","units":[{"id":"src-b3b36d9d9fe8ff3dfbafadb8","es":"Artículos de uso cotidiano; productos domésticos","example_es":"Hoy compré artículos de uso cotidiano.","en":"I bought everyday household necessities today."}],"remove":["src-180ea941ad7e6abc3b0f9306"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
+{"id":"task-9a0494104cd156f2ea8eb891","set":{"es":"Trote; correr a ritmo suave","example_es":"Salgo a trotar todos los días.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-a5ddae741f4dfc8298e29cfd","units":[{"id":"src-8a8c992f9891d1a42af3d45c","es":"Subir a un vehículo; viajar a bordo","example_es":"En este autobús se paga el pasaje al subir."}],"remove":["src-045b134d239bc7f18d06b9d9"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
+{"id":"task-9f56caada4642cdbe5e04fca","set":{"es":"Nagoya (ciudad japonesa)","example_es":"En Nagoya hay bastantes platos preparados con miso.","pos":"Nombre propio"}}
+{"id":"task-203d7a38bfbbc2a0156ab436","set":{"es":"Pimiento; pimiento verde","example_es":"Se parece a un pimiento.","pos":"Sustantivo"}}
+{"id":"task-b1b5fb5de7c412d8ccba7d3b","set":{"es":"Gato negro","example_es":"Los gatos negros son así, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-9160b79872260e709f5daffb","set":{"es":"Intento; probar; intentar algo","example_es":"Probemos ahora el shadowing para entrenar la boca y el oído.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-7e59be200be13ddc8459263e","set":{"es":"Muerte por enfermedad; fallecer de una enfermedad","example_es":"El escritor falleció de una enfermedad a la temprana edad de 35 años."}}
+{"id":"task-1c5bd9e87e29c493682dba5e","set":{"es":"Salir; aparecer; surgir","example_es":"Por ejemplo, un viejo amigo apareció en mi sueño.","pos":"Expresión · Verbo irregular · Intransitivo","pattern":"出る＋てくる"}}
+{"id":"task-6542e3ef1301a4adda728570","set":{"es":"En línea; por Internet","example_es":"Enseño japonés en línea.","pos":"Sustantivo · Modificador con の"}}
+{"id":"task-a52b6f81dbc8c9ba21fab4bd","set":{"es":"Noticias; correspondencia; carta","example_es":"Recibo una carta de mi madre una vez al mes.","pos":"Sustantivo"}}
+{"id":"task-c0dfab68cf42acfc4b6b02f8","set":{"es":"Sauna","example_es":"Esta persona está en la sauna.","pos":"Sustantivo"}}
+{"id":"task-980110624e2ec5b0b7cbf925","set":{"es":"Monte Fuji","example_es":"He subido al monte Fuji.","pos":"Nombre propio"}}
+{"id":"task-92880e171ed954fc089066a7","set":{"es":"Investigación previa; preparación preliminar","example_es":"Antes que nada, investiga bien de antemano."}}
+{"id":"task-c69584151e92a02500872c09","set":{"es":"Aire acondicionado (refrigeración); enfriamiento de interiores","example_es":"Encienda el aire acondicionado, por favor."}}
+{"id":"task-72d5671cd6f3c8bc607596cf","set":{"es":"Enfermera (denominación tradicional, actualmente en desuso profesional)","example_es":"Mi madre es enfermera.","nuance":"La denominación profesional actual es 看護師（かんごし）, independientemente del género."}}
+{"id":"task-74e9cdb4cc0084709fa1cbe6","set":{"es":"Noche de luna; noche iluminada por la luna","example_es":"Es una buena noche de luna para pasear, ¿verdad?"}}
+{"id":"task-ca739c99e4975aa143f2bd8b","set":{"es":"Extinción de un incendio; apagar un fuego","example_es":"El incendio se extinguió sin incidentes.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-ae99b0c94df3cee3c3387f34","units":[{"id":"src-610c09b159d3f0d8025c18ee","es":"Acabado; resultado final; finalización","example_es":"Estoy satisfecho con el resultado final de mi obra."}],"remove":["src-f42d01b3f0fbda267d085121"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
+{"id":"task-6c4697b6918f30d4fac5c12d","set":{"es":"Teléfono inteligente; smartphone","example_es":"Cuando subes a un tren japonés, todo el mundo está mirando su teléfono.","pos":"Sustantivo","variant":"スマホ"}}
+{"id":"task-25bd9077723954df760114d7","set":{"es":"Canto coral; cantar a coro","example_es":"Cantamos a coro el himno de la escuela."}}
+{"id":"task-3a095aa5802c5d9d69b15f57","set":{"es":"Comida y bebida; comer y beber","example_es":"Procuremos no comer ni beber mientras caminamos.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-64f0d732b4c1ada7225969ad","set":{"es":"Erupción volcánica; entrar en erupción","example_es":"Un volcán entró en erupción en la isla."}}
+{"id":"task-87cc24072bdc23013349728f","set":{"es":"Cobertura; ingrediente añadido por encima de un plato","example_es":"Y también los brotes de soja para poner encima.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-9f869bbbef8aac6176718426","set":{"es":"Moral; principios morales","example_es":"Quisiera enseñarles bien los principios morales a mis hijos."}}
+{"id":"task-661a4e2479641de6590998c2","set":{"es":"Trazar una línea; establecer un límite","example_es":"Sí, es necesario establecer límites claros entre uno mismo y los demás.","pos":"Expresión · Verbo godan · Transitivo"}}
+{"id":"task-53b3f53ea1726764f719bb46","set":{"es":"Ejercicio fiscal; año académico; año administrativo","example_es":"Las ventas varían según el ejercicio fiscal.","pos":"Sustantivo · Sufijo"}}
+{"id":"task-fcec57e82f7af8611875e069","units":[{"id":"src-4c2f95262b5b8d9584f08185","es":"Cebolla","example_es":"No me gustan las cebollas.","variant":"玉葱／タマネギ"}],"remove":["src-975a1a68d0921d496cc82b20"],"reason":"Consolidated equivalent learning objectives, retaining the clearest compatible example."}
+{"id":"task-51078e7077119cf3dc508a24","set":{"es":"Último tren del día","example_es":"Por poco alcanzo el último tren.","example_en":"I just managed to catch the last train."}}
+{"id":"task-9330d8cc40643708e4784cd3","set":{"es":"Diluir; rebajar la concentración o intensidad","example_es":"¿Diluimos un poco la sopa?"}}
+{"id":"task-46e3a3e4a05fc61087672ca7","set":{"es":"A lo largo del río; junto al río","example_es":"Ahora estoy junto al río Chao Phraya, que atraviesa el centro de Bangkok.","pos":"Sustantivo · Modificador con の"}}
