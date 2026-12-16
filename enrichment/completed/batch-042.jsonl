@@ -38,3 +38,43 @@
 {"id":"task-39472767a55cd21ccc207682","set":{"es":"Dictado; transcripción escrita","example_es":"Todas las mañanas hacemos dictado de kanji."}}
 {"id":"task-bd2a2f2687c8ab8be0c2e4fc","set":{"es":"Periodismo","example_es":"Se especializa en periodismo."}}
 {"id":"task-5e25914f0e758f523938f06a","set":{"es":"Absurdo; ridículo; insensato","variant":"馬鹿らしい","example_es":"Es absurdo angustiarse por cosas tan pequeñas."}}
+{"id":"task-9516ef8657d7ee5632ee78b6","set":{"es":"Regalo de mediados de año (tradición japonesa)","example_es":"Recibimos cerveza como regalo de mediados de año."}}
+{"id":"task-b257511941098b36f5b1edee","set":{"es":"Tiempo completo; jornada completa","pos":"Sustantivo · Modificador con の","example_es":"Sí, en Japón la mayoría de quienes trabajan a tiempo completo lo hacen unas ocho horas al día."}}
+{"id":"task-ce9bfd21aeb9e04d2136c59f","set":{"es":"Ferrocarril privado; compañía ferroviaria privada","example_es":"Trabajo para una compañía ferroviaria privada."}}
+{"id":"task-b637249bb6a283c2e4ac3de5","set":{"es":"Manteca de cerdo","pos":"Sustantivo","example_es":"Los ingredientes son harina de trigo y grasa de cerdo, es decir, manteca."}}
+{"id":"task-c528eae4e6d76f2c68f39974","set":{"es":"Producción; resultado; expresar activamente lo aprendido","en":"output; production; to produce output","pos":"Sustantivo · Verbo con する","example_es":"No hace falta que te fuerces a producir en el idioma."}}
+{"id":"task-766781ae358ce06b97e6a8e2","set":{"es":"Camote; batata; boniato","pos":"Sustantivo","variant":"サツマイモ・薩摩芋","example_es":"Los postres de camote también son deliciosos."}}
+{"id":"task-3d955b2f8106d665c5dd1a1c","set":{"es":"Fideos soba tradicionales de Nochevieja","pos":"Sustantivo","example_es":"Además, creo que muchas familias, según sus costumbres, comen los soba de fin de año a la mañana siguiente."}}
+{"id":"task-f02ebe8b02725173b7405db3","set":{"es":"Otoño del apetito (expresión japonesa sobre la buena comida de temporada)","pos":"Locución nominal","example_es":"En Japón, al otoño se le llama la estación del apetito."}}
+{"id":"task-1e710952fff0d0f9e601ab26","set":{"es":"Discurso argumentativo; oratoria; alegato","example_es":"Una vez gané un concurso de oratoria."}}
+{"id":"task-4e8a24f047c9c8d266ba4aa6","set":{"es":"Boleto de avión; billete aéreo","example_es":"Reservé un boleto de avión por teléfono."}}
+{"id":"task-a878db096991f5ccc5081862","set":{"es":"Escurrir el agua; eliminar el exceso de agua","pos":"Locución verbal · Godan","example_es":"Voy a escurrir un poco el konjac."}}
+{"id":"task-7af9a0c4c3507898d8c3d591","set":{"es":"Energía nuclear; energía atómica","example_es":"Reflexionemos sobre el uso seguro de la energía nuclear."}}
+{"id":"task-94c44f57af9080db99a94c54","set":{"es":"En lo que respecta a; en materia de (～にかけては)","pos":"Locución posposicional","example_es":"Ella sobresale en cualquier cosa.","nuance":"En la construcción ～にかけては destaca una habilidad o cualidad. No confundir con ～から～にかけて, que indica un intervalo."}}
+{"id":"task-314e4a7cb7647eb474ccb7e5","set":{"es":"Cucharada (medida de cocina); cuchara medidora grande","pos":"Sustantivo · Unidad de medida","example_es":"Quizá convenga usar unas dos cucharadas."}}
+{"id":"task-68f2a8ddffb723917488b124","set":{"es":"Precio del suelo; valor de los terrenos","example_es":"El precio de los terrenos en Tokio sigue subiendo."}}
+{"id":"task-3258ca98deda7b5c123bc5c0","set":{"es":"Importe mensual; cuota mensual","pos":"Sustantivo","example_es":"Cuesta 490 yenes al mes y puedes cancelar en cualquier momento."}}
+{"id":"task-6f14e65d9894889344efd179","set":{"es":"Tarjeta postal ilustrada; postal","example_es":"Recibí una postal de un amigo."}}
+{"id":"task-62c5a90a2a5a67ef73ccd4b6","set":{"es":"Guion; texto preparado; script informático","pos":"Sustantivo","example_es":"Este programa de radio no tiene guion.","example_en":"This radio program has no script."}}
+{"id":"task-cfd93803c54ee41483f12948","set":{"es":"Hinomaru; bandera nacional japonesa con disco solar rojo","en":"Hinomaru; Japanese national flag","example_es":"La bandera nacional de Japón se llama Hinomaru."}}
+{"id":"task-652c3ce74a889528d6d7647f","set":{"es":"Lectura japonesa nativa de un kanji (abreviatura de 訓読み)","pos":"Sustantivo","example_es":"Hay dos tipos de lectura de los kanji: la de origen chino y la japonesa."}}
+{"id":"task-a7b6a6f57b4b5149ac477985","set":{"es":"Tarjeta bancaria para retirar efectivo","example_es":"Retiré dinero con mi tarjeta bancaria."}}
+{"id":"task-f270bab2f2411dc75b779474","set":{"es":"Portaminas; lápiz mecánico","example_es":"No encuentro mi portaminas."}}
+{"id":"task-b8c39c79e2ed5c72e2523d66","set":{"es":"Inicio de la temporada de lluvias de Japón","example_es":"La temporada de lluvias comenzó el 17 de junio."}}
+{"id":"task-6a8bab42ef09e9bf1c92e077","set":{"es":"Tacos (comida mexicana)","pos":"Sustantivo","example":"今日はタコスを食べに行きます。","example_es":"Hoy iremos a comer tacos.","example_en":"Today we're going out to eat tacos."}}
+{"id":"task-417df673c6f96fa12c4ac5fb","set":{"es":"Ciencias naturales","example_es":"Mi hermana mayor estudia ciencias naturales en la universidad."}}
+{"id":"task-2e160c83018f23fa4c54c761","set":{"es":"Regalo de fin de año (tradición japonesa)","example_es":"Envié regalos de fin de año desde los grandes almacenes."}}
+{"id":"task-748ce18de2252882763cd82b","set":{"es":"Dirección actual; domicilio actual","example_es":"Escriba aquí su domicilio actual, por favor."}}
+{"id":"task-b495c4b0aba9400a329982db","set":{"es":"Cuidadoso; atento; precavido","example_es":"Es una persona cuidadosa."}}
+{"id":"task-93c865db7927907e0f242ebf","set":{"es":"En general; por regla general","example_es":"En general, las personas mayores se levantan temprano."}}
+{"id":"task-d58670862bcbfd898262f9e3","set":{"es":"Casa de baños públicos; baño público","example_es":"Ayer fui a los baños públicos con un amigo."}}
+{"id":"task-fc67ae3c94561c31d19a0902","set":{"es":"Facultad de Ingeniería","en":"faculty of engineering; school of engineering","example_es":"Es profesor de la Facultad de Ingeniería."}}
+{"id":"task-21de39f0c80ef8d1bdba2555","set":{"es":"Lengua común; lengua franca","example_es":"En la India, el inglés es una lengua común."}}
+{"id":"task-5ec0c6d3fc08e1e60fb58c9c","units":[{"id":"src-662a937dfde0b026d8bc8678","es":"Oración de ejemplo; frase ilustrativa","example_es":"Crea tres oraciones de ejemplo, por favor."}],"remove":["src-761be649fc78711f84f1ff54"],"reason":"Equivalent example-sentence meanings; retained the concise, audio-compatible source example."}
+{"id":"task-f10496bfed653bb35e309646","set":{"es":"Pasajero; viajero (registro formal)","example_es":"En ese vuelo había muchos pasajeros extranjeros."}}
+{"id":"task-393eae5502cae7e26302297d","set":{"es":"Organismo gubernamental; oficina de la administración pública","example_es":"Ese edificio antiguo es una oficina gubernamental."}}
+{"id":"task-2e697e6030d43d66676369f3","set":{"es":"Cuervo","pos":"Sustantivo","variant":"カラス・烏","example_es":"Un cuervo grazna en lo alto del árbol."}}
+{"id":"task-5230a9790a567369c0ef861c","set":{"es":"En absoluto; ni un poco (con negación)","example_es":"No tienes absolutamente nada de culpa."}}
+{"id":"task-70cfe824b8b50d875ba75df8","set":{"es":"Administrado por el Gobierno Metropolitano de Tokio","example_es":"Este hospital depende del Gobierno Metropolitano de Tokio."}}
+{"id":"task-ec674856c14d4fd1d6144251","set":{"es":"Odontología; especialidad dental","example_es":"Es odontólogo."}}
+{"id":"task-fe227a9cff646cfe459deb0f","set":{"es":"Tuberculosis","example_es":"Antiguamente muchas personas morían de tuberculosis."}}
