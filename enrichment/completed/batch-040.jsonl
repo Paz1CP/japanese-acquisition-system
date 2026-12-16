@@ -48,3 +48,53 @@
 {"id":"task-26f40864713ab0f3cdc35777","set":{"es":"La semana siguiente a la próxima; dentro de dos semanas","example_es":"Estaré ocupado la semana siguiente a la próxima."}}
 {"id":"task-947280576ec3f6bac8cc4d29","set":{"es":"Picado fino; cortar en trocitos muy pequeños","example_es":"Retira los tallos de diez hojas de shiso y pícalas finamente.","pos":"Sustantivo · Verbo con する","variant":"微塵切り"}}
 {"id":"task-63509d8a83575a766ed80752","set":{"es":"Subjetivo","example_es":"Esa es una opinión subjetiva."}}
+{"id":"task-72ffefcc7654ef611e925544","set":{"es":"Auto de alquiler; alquiler de vehículos","example_es":"Bien, esta es la autocaravana Liberta que hemos alquilado hoy.","pos":"Sustantivo"}}
+{"id":"task-405843a77d75241dfb1ff7d7","set":{"es":"Viento del norte","example_es":"El viento del norte es frío."}}
+{"id":"task-ba5a733a151716c8a57a70c8","set":{"es":"Descuento; rebaja; rebajar el precio","example_es":"Le haré un descuento adicional de mil yenes."}}
+{"id":"task-f87728ff558556039dc6c16a","set":{"es":"Bulliciosamente; con mucho ruido de conversaciones","example_es":"Los alumnos están armando mucho alboroto, ¿verdad?","pos":"Adverbio mimético"}}
+{"id":"task-541133c48d2bf1a484fa6dd0","set":{"es":"Carne picada; carne molida","example_es":"La carne molida de cerdo también sirve perfectamente.","pos":"Sustantivo","variant":"挽き肉"}}
+{"id":"task-10f10590ee798f1f506dbb19","set":{"es":"Recreación; actividades recreativas","example_es":"Participé en las actividades recreativas de la asociación vecinal."}}
+{"id":"task-c62624e80607f41afec00dd3","set":{"es":"Padres y tutores de alumnos (denominación tradicional)","example_es":"Padres y tutores, por aquí, por favor."}}
+{"id":"task-9a763fc81a6b4688ef5fc62c","set":{"es":"Destrozar; saquear; causar estragos","example_es":"Un ladrón saqueó su casa.","variant":"荒らす"}}
+{"id":"task-7be5ef3a962bfa58c315751a","set":{"es":"Ferri; transbordador","example_es":"Esta vez iremos a Hokkaido en este ferri.","pos":"Sustantivo"}}
+{"id":"task-eeb0bd10b90c38e42e6dc584","set":{"es":"Peatón","example_es":"Los peatones deben caminar por el lado derecho de la vía."}}
+{"id":"task-2a1d615ead1650f87b3aa2c9","set":{"es":"Calor persistente de finales del verano","example_es":"Este año también fue intenso el calor de finales del verano."}}
+{"id":"task-6598f7acfd4740b4a4e57598","set":{"es":"Sucursal; oficina regional","example_es":"El próximo mes abriremos una sucursal en Osaka."}}
+{"id":"task-9ebc65b7491d44430dbfbc72","set":{"es":"Mañana de Año Nuevo; primer día del año","example_es":"Recibí una tarjeta de Año Nuevo de él el primero de enero."}}
+{"id":"task-0e641d03c2a047faded11eb9","units":[{"id":"src-a36f0c163064be1b996f2ab5","es":"Mariposa","example_es":"Mira, está volando una mariposa hermosa.","variant":"蝶々／ちょうちょう"}],"remove":["src-0acf97682a9c97b6e946c176"],"reason":"Merged equivalent vocabulary entries, retaining the audio-linked example and spelling variants."}
+{"id":"task-0d623c7dd57e59b5c3abb01c","set":{"es":"Préstamo; servicio de préstamo","example_es":"Ese libro no se presta."}}
+{"id":"task-cf5f08e5d54ab3d3ffc55226","set":{"es":"Sōmen; fideos japoneses muy finos","example_es":"Este verano me aficioné a los sōmen de tofu.","pos":"Sustantivo","variant":"素麺"}}
+{"id":"task-6f317a204334f0fb531b26bb","set":{"es":"Exceso; superar un límite","example_es":"Este equipaje supera el límite de peso."}}
+{"id":"task-05f303dd16f771ec93109f57","set":{"es":"Línea blanca","example_es":"Por favor, retroceda detrás de la línea blanca y espere allí."}}
+{"id":"task-37732bcc413f2c28425dd397","set":{"es":"Aburaage; láminas finas de tofu frito","example_es":"Corta cuatro láminas de aburaage por la mitad y ábrelas formando bolsitas.","pos":"Sustantivo"}}
+{"id":"task-f8c637be76509ca0505b59f0","set":{"es":"Espesor; consistencia espesa de un líquido","example_es":"Creo que ya ha espesado un poco, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-dbd35bd77ad0dff60dde29d8","set":{"es":"Estómago e intestinos; aparato digestivo","example_es":"Tiene un aparato digestivo delicado."}}
+{"id":"task-1a1bd0750463e041e4da8dcf","set":{"es":"Novio (en una boda); recién casado","example_es":"El novio y la novia aparecieron uno al lado del otro."}}
+{"id":"task-d84455955e9b890b0909aea3","units":[{"id":"src-d60121820dc6c7e5a1208866","es":"Tonkatsu; chuleta de cerdo empanada y frita","example_es":"Almorcé tonkatsu.","variant":"トンカツ／豚カツ"}],"remove":["src-ad7540aac2a7f27ea2238357"],"reason":"Merged equivalent vocabulary entries, retaining the audio-linked example and spelling variants."}
+{"id":"task-2d63baa51dc4f1b377fb0ade","set":{"es":"Pimienta","example_es":"Si es ramen, creo que probablemente lleva pimienta.","pos":"Sustantivo","variant":"こしょう"}}
+{"id":"task-a3572a4f766c7d9da85225fc","set":{"es":"Parada de transporte público","example_es":"Esperé diez minutos en la parada del autobús."}}
+{"id":"task-9bf251849ecc537b422534a3","set":{"es":"Terminar de asar u hornear; dorar hasta completar la cocción","example_es":"Solo el lado de la piel está perfectamente dorado, ¿verdad?","pos":"Verbo ichidan · Transitivo","en":"To finish baking, grilling or roasting"}}
+{"id":"task-f204e365db6a0df31d98b431","set":{"es":"Bebidas ilimitadas; beber cuanto se quiera","example_es":"Y como las bebidas son ilimitadas, dan ganas de pedir otra, ¿verdad?","pos":"Sustantivo · Expresión"}}
+{"id":"task-cb47ec484e630dbcb1347c8b","set":{"es":"Subida de precios; aumentar el precio","example_es":"Subieron las tarifas del autobús."}}
+{"id":"task-5eee49433d9d18caab1155b3","set":{"es":"Lesionar; dañar; deteriorar","example_es":"Se lesionó la zona lumbar practicando judo."}}
+{"id":"task-7785d10a427f798cfe36a23c","set":{"es":"Diálogo entre dos personas; entrevista en forma de conversación","example_es":"En una revista apareció una conversación con aquella actriz."}}
+{"id":"task-73091cdb09d306a7aa09e373","set":{"es":"Bonito listado; atún barrilete","example_es":"En la cocina china no se añade caldo de bonito, ¿verdad?","pos":"Sustantivo","variant":"鰹"}}
+{"id":"task-107a003d360f5e522e974532","set":{"es":"Primeros diez días del mes","example_es":"Hay un festival de verano a principios de julio."}}
+{"id":"task-b54d930771e73614cd6b7a94","set":{"es":"Borrador; redactar un borrador","example_es":"Ahora mismo estoy redactando el borrador de mi tesis."}}
+{"id":"task-4742748f774803f5a8823646","set":{"es":"Taiyaki; pastel japonés con forma de pez, normalmente relleno de pasta dulce de judías","example_es":"Sí, el taiyaki estaba delicioso; está muy rico.","pos":"Sustantivo","variant":"鯛焼き"}}
+{"id":"task-f2531c5f92b47af799269790","set":{"es":"Telegrama","example_es":"Recibí un telegrama de mi madre, que vive en la casa familiar."}}
+{"id":"task-0d130b61c34adf79e0ccce9d","set":{"es":"Paquete postal; encomienda","example_es":"Llegó un paquete de un amigo de Francia."}}
+{"id":"task-042881e3843ef431d6451e2f","set":{"es":"Parrilla; grill; alimento asado a la parrilla","example_es":"Últimamente me encantan las almejas hokki y las preparo en la parrilla de casa.","pos":"Sustantivo"}}
+{"id":"task-b9f9fd3beeb83793ffbf680d","units":[{"id":"src-434d84ca77cd3852c6346531","es":"Subtítulos","example_es":"Desde que empecé a estudiar japonés, he llegado a entender las series sin subtítulos."}],"remove":["src-29c96858ccd947c7e5441ab4"],"reason":"Merged equivalent vocabulary entries, retaining the audio-linked example and spelling variants."}
+{"id":"task-35189f37e439b009120d5fa9","set":{"es":"Secadora; aparato de secado","example_es":"Sí, al final una secadora viene muy bien, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-5fce24ae5fdf26e228d10740","set":{"es":"Canal navegable; vía de agua artificial","example_es":"Sí, como estamos en el parque Nankō, toda esta zona también era el canal Nankō.","pos":"Sustantivo"}}
+{"id":"task-a69f2af6901606ed3299a3b7","set":{"es":"Encuadernar; archivar; sujetar hojas juntas","example_es":"Archive los documentos en esta carpeta, por favor.","pos":"Verbo ichidan · Transitivo","variant":"綴じる","en":"To bind; to file documents"}}
+{"id":"task-f2db6d82d2a29691c1b653f2","set":{"es":"Paparda del Pacífico; sanma (pez)","example_es":"Sí, últimamente se pesca bastante sanma, ¿verdad?","pos":"Sustantivo","variant":"秋刀魚"}}
+{"id":"task-a3c912982141eb43e3b98b27","set":{"es":"Sudeste Asiático","example_es":"Bien, primero viajemos mucho por el Sudeste Asiático.","pos":"Nombre propio"}}
+{"id":"task-66c751d7c55d414c6fcb0ce1","set":{"es":"Caracol","example_es":"Señor caracol, ¿ha visto a una niña pequeña?","pos":"Sustantivo","variant":"蝸牛／かたつむり"}}
+{"id":"task-012fc13cabf4b974caef3edf","set":{"es":"Lavanda","example_es":"Es famoso por sus campos de lavanda.","pos":"Sustantivo"}}
+{"id":"task-f6307b5b0baa5ba47d429df7","set":{"es":"Algodón; tejido de algodón","example_es":"Lleva una camisa de algodón."}}
+{"id":"task-19f30645db67de89038b4a1b","set":{"es":"Monje budista (trato familiar)","example_es":"Un amigo mío es monje budista."}}
+{"id":"task-3aa2653fe4b7513ee39566a7","set":{"es":"Transferencia de dinero; remesa","example_es":"Ya hice la transferencia a nuestro socio comercial."}}
+{"id":"task-283a9b6a16ef3c550ed19a5c","set":{"es":"Organización de las Naciones Unidas; ONU","example_es":"La sede de las Naciones Unidas está en Nueva York."}}
+{"id":"task-ca4fb0ec45bba6308f27072e","set":{"es":"Bon odori; danza tradicional del festival Obon","example_es":"Fuimos todos al baile del festival Obon."}}
