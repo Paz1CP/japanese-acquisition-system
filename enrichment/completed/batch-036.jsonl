@@ -1,0 +1,50 @@
+{"id":"task-f29983eb5a458f856011f0ed","set":{"es":"Grulla (ave)","pos":"Sustantivo","example_es":"En Japón, la grulla es un ave muy conocida y especial."}}
+{"id":"task-614395c1e339c24fae5c8f54","set":{"es":"Rendimiento; resultados; logros","example_es":"Su rendimiento de este mes es excelente."}}
+{"id":"task-397a80efb3641795f3262836","set":{"es":"¿Más o menos cuándo?; ¿hacia qué fecha?","pos":"Adverbio","example_es":"¿Más o menos cuándo tomarás las vacaciones de verano?"}}
+{"id":"task-b8bceca9f5fa435051dc6c91","set":{"es":"Manejo; manipulación; tratamiento","example_es":"Tenga cuidado al manejar esta máquina."}}
+{"id":"task-080992274d35f39bfecadc15","set":{"es":"Rodeo; desvío; dar un rodeo","example_es":"Hoy volvamos a casa dando un rodeo."}}
+{"id":"task-0fffb90dbcebec775225e02b","set":{"es":"Carpintero","example_es":"Mi padre es carpintero."}}
+{"id":"task-b6b616e48a109fdc90dda8ca","units":[{"id":"src-a2705952f2b4a7f387104405","es":"Barba; bigote","pos":"Sustantivo","example_es":"Mi padre se está dejando barba.","context":"ひげをはやす","en":"beard; moustache","variant":"髭・鬚・髯"},{"id":"src-fffa556efc7c4bebd074bbec","es":"Bigotes sensoriales de un animal; barbillones","pos":"Sustantivo","example_es":"Utiliza esos bigotes para comprobar si se trata de alimento.","context":"動物のひげ","en":"animal whiskers; barbels"}],"remove":[]}
+{"id":"task-246349dede8fa17ccd564d02","set":{"es":"Paralelo; paralelismo","pos":"Adjetivo な · Sustantivo","example_es":"Trace las líneas en paralelo, por favor."}}
+{"id":"task-1fae0c0a46c74d2a2611e24b","set":{"es":"Enfriarse notablemente; bajar la temperatura","example_es":"Según dicen, a partir de mañana bajarán bruscamente las temperaturas."}}
+{"id":"task-581147f92281f435c00ce40e","set":{"es":"Exceso de trabajo; agotamiento por sobrecarga laboral","pos":"Sustantivo","example_es":"Se desplomó por exceso de trabajo."}}
+{"id":"task-029c5b5508cae97c14ac665f","set":{"es":"Noreste","pos":"Sustantivo","example_es":"Hay una montaña al noreste de la ciudad."}}
+{"id":"task-cd5713c0966b3831199c3804","set":{"es":"Tentempié; aperitivo","pos":"Sustantivo","example_es":"Este tipo de aperitivos calientes es popular."}}
+{"id":"task-6df13dec5685192c8b934424","set":{"es":"África","pos":"Nombre propio","example_es":"¿Después de eso no vas a ir a África?"}}
+{"id":"task-6e19e43461e25b0528db38de","set":{"es":"Marcha; desfile; marchar","pos":"Sustantivo · Verbo con する","example_es":"Los deportistas desfilaron en la ceremonia inaugural."}}
+{"id":"task-27cd792e0349fa367abdfe86","set":{"es":"Buena fortuna; felicidad; bendición","pos":"Sustantivo","example_es":"Y 福 significa algo bueno, algo afortunado."}}
+{"id":"task-8baeae7091a168abfbf024f4","set":{"es":"Acuerdo; disposición convenida","example_es":"Este es un acuerdo entre empresas.","en":"agreement; arrangement","example_en":"This is an agreement between companies."}}
+{"id":"task-8424e490ee470a33b5d7970a","set":{"es":"Pronóstico; previsión","pos":"Sustantivo · Verbo con する","example_es":"Según el pronóstico, mañana lloverá."}}
+{"id":"task-4aef069198ccea3605e13148","set":{"es":"Reunión de antiguos alumnos; asociación de exalumnos","pos":"Sustantivo","example_es":"Hoy me gustaría hablar de las reuniones de antiguos alumnos."}}
+{"id":"task-bf3bc95eda7172e54518d584","set":{"es":"Resumen del argumento; sinopsis","example_es":"¿Cuál es el argumento de esa película?","variant":"あらすじ","en":"synopsis; plot outline"}}
+{"id":"task-0e1305b0dd6f514e5ccf54b0","set":{"es":"País propio","pos":"Sustantivo","example_es":"Valoremos la cultura de nuestro propio país."}}
+{"id":"task-63dd6351ef3e6ddffa4157fb","set":{"es":"Talón; tacón del calzado","example_es":"Sin querer, le pisé el pie con el tacón del zapato.","variant":"踵"}}
+{"id":"task-10872c2d3409c40e26be07b9","set":{"es":"Publicación semanal; de periodicidad semanal","pos":"Sustantivo","example_es":"Compro esta revista semanal todas las semanas."}}
+{"id":"task-43e83811404ac636e274773e","set":{"es":"Arroz cocido (especialmente servido en plato)","pos":"Sustantivo","example_es":"El arroz, por supuesto, es una porción grande."}}
+{"id":"task-9aa1a60d280f57213ba6dca3","units":[{"id":"src-6c04dab4fdf15f16b545e0d6","es":"Fluido; con fluidez (al hablar)","pos":"Adjetivo な · Sustantivo","example_es":"Para llegar a hablar con fluidez, en realidad no necesitas tanto a un interlocutor.","en":"fluent; flowing (speech)","pattern":"流暢に話す / 流暢な日本語"}],"remove":["sv-e57540cbecfecf43e163add6"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
+{"id":"task-3f95f386ceaffc58e61e2225","set":{"es":"Horno","pos":"Sustantivo","example_es":"Está rico incluso sin usar un horno."}}
+{"id":"task-9fbf47407391d47bffcbad47","set":{"es":"Economía doméstica; presupuesto familiar","example_es":"Ella está a cargo de las finanzas del hogar."}}
+{"id":"task-015ab015199a8ee46cddcca7","set":{"es":"Noroeste","pos":"Sustantivo","example_es":"El tifón avanza hacia el noroeste."}}
+{"id":"task-851e686dc45694ff5dab1e09","set":{"es":"Pintura (para superficies)","example_es":"Derramé pintura en el suelo."}}
+{"id":"task-f4c863eedb3600f050b0c90e","units":[{"id":"src-3028b60aef482e23d9c6f11a","es":"Vuelto; cambio de una compra","example_es":"Mi madre comprobó el vuelto."}],"remove":["src-eb22324246b3a0686984fc69"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
+{"id":"task-0df4339d886fd0a005fa4626","set":{"es":"Okonomiyaki; tortita salada japonesa","pos":"Sustantivo","example_es":"Me gusta más el okonomiyaki que el takoyaki.","en":"okonomiyaki; Japanese savory pancake"}}
+{"id":"task-feb0fdc0c55b84f950910d12","units":[{"id":"src-ac65d00c02d5cbf529f52c19","es":"Prevención; prevenir","pos":"Sustantivo · Verbo con する","example_es":"Las caries se pueden prevenir."}],"remove":["src-96ebb6cfb46a78a35122ebe6"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
+{"id":"task-901f8ea11d72bccb1e10420f","set":{"es":"Diplomacia; relaciones exteriores","example_es":"El gobierno está dando prioridad a la diplomacia."}}
+{"id":"task-f29c0bc48ec063eee8ff561f","units":[{"id":"src-6bfc6e0d8b84a14cbf9c0007","es":"Persona de rango inferior; subordinado","example_es":"Es amable incluso con sus subordinados.","context":"目下の者","en":"subordinate; person of lower rank"},{"id":"src-a88c28498f92f34eb9320112","es":"Actualmente; en estos momentos","pos":"Adverbio","example_es":"Mi hijo está estudiando en estos momentos.","context":"目下勉強中","en":"at present; currently","nuance":"もっか es una lectura de registro más formal; めした designa una persona de rango inferior."}],"remove":[]}
+{"id":"task-7f06e2fb204574e53b3d98c4","set":{"es":"Pasaporte","pos":"Sustantivo","example_es":"No encuentro mi pasaporte."}}
+{"id":"task-50b34c1962823e32e7359a63","set":{"es":"Montañismo; ascenso a una montaña","pos":"Sustantivo · Verbo con する","example_es":"Durante las vacaciones de verano iré a la montaña con mi familia.","en":"mountain climbing; mountaineering"}}
+{"id":"task-7d4dfc0edd527a1da4377e2d","set":{"es":"Sinceridad; afecto sincero","pos":"Sustantivo","example_es":"Ella le preparó un pastel con todo su cariño."}}
+{"id":"task-9bb80904afff2125bede7aea","set":{"es":"Centro urbano; corazón de la ciudad","example_es":"Vive en el centro de la ciudad."}}
+{"id":"task-797ca8e25fb7993fa592a190","set":{"es":"Francés (idioma)","pos":"Sustantivo","example_es":"Quiero hablar francés en Francia."}}
+{"id":"task-7d9dd5846f5987ee368ef299","set":{"es":"Mezclar; combinar ingredientes","pos":"Verbo ichidan · Transitivo","example_es":"Mezcle todo uniformemente hasta que los ingredientes se integren."}}
+{"id":"task-3373f6e7506e96c952cf6421","set":{"es":"Perrito (forma cariñosa)","pos":"Sustantivo","example_es":"¿Qué te gusta más, los gatitos o los perritos?"}}
+{"id":"task-1762fe230585c080bf34ccc1","set":{"es":"Rectángulo; forma rectangular","pos":"Sustantivo","example_es":"Mi habitación es rectangular."}}
+{"id":"task-22f01212ea46177c49047dc6","set":{"es":"Material didáctico; material de estudio","pos":"Sustantivo","example_es":"También hay muchos materiales de estudio, ¿verdad?"}}
+{"id":"task-35f3249c0d7eb852969d1bd3","set":{"es":"Muchísimas gracias","pos":"Expresión","example_es":"Sí, muchísimas gracias.","kind":"expression","intent":"Expresar agradecimiento enfático y cortés.","register":"Cortés; de uso general."}}
+{"id":"task-85d80846f2252502d674c235","set":{"es":"Algodón (tejido)","example_es":"Suelo llevar camisas de algodón.","nuance":"めん se usa especialmente para el material textil; わた puede indicar algodón en rama o relleno."}}
+{"id":"task-02cdb65b5221b6ccf9cbfbf0","set":{"es":"Brillar; entrar la luz","example_es":"Hoy brilla el sol por primera vez en mucho tiempo."}}
+{"id":"task-dbf5b874e9712579f4898b37","set":{"es":"Corea del Sur","pos":"Nombre propio","example_es":"¿Cuál crees que es mejor, Corea del Sur o Taiwán?"}}
+{"id":"task-9d547ee8107c0447b79bbdbf","set":{"es":"Absurdo; ridículo","example_es":"Era una película absurda, pero entretenida.","variant":"馬鹿馬鹿しい"}}
+{"id":"task-ebbd00ec8cc8f972d8abf8fd","set":{"es":"Finito; limitado","pos":"Adjetivo な · Sustantivo","example_es":"¿Crees que el universo es finito?","example_en":"Do you think the universe is finite?"}}
+{"id":"task-8b2466a1337d05ceffcfef49","units":[{"id":"src-f75bbec74503ad46d7c31d4b","es":"Tabla de cortar","example_es":"Lavé la tabla de cortar después de cortar el pescado.","variant":"俎板"}],"remove":["src-5df3f58e65d66eca10b11b68"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
+{"id":"task-eb48a89adbe7b741d1a6a4f8","set":{"es":"Moho","pos":"Sustantivo","example_es":"En japonés se dice カビ.","variant":"黴・かび","example_en":"In Japanese, it is called カビ (mold)."}}
