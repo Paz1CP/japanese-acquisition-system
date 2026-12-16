@@ -148,3 +148,53 @@
 {"id":"task-338b1a10d0e79a883802064a","set":{"es":"Dedo anular","example_es":"Lleva un anillo en el dedo anular."}}
 {"id":"task-3a118ef5cff206d361868100","set":{"es":"Nuevo periodo lectivo; nuevo semestre","example_es":"Hoy comienza el nuevo semestre."}}
 {"id":"task-b389ca8cb0a5bc0c9bdb978d","set":{"es":"Ir de compras; compras","example_es":"Su mayor placer es ir de compras.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-b68089a333fae93b97e4de53","set":{"es":"Tenis","example_es":"Suelen jugar al tenis.","pos":"Sustantivo"}}
+{"id":"task-9ab651f99a438cef844cd6c8","set":{"es":"Incierto; poco fiable; inseguro","example_es":"La memoria humana es poco fiable."}}
+{"id":"task-cbe52bb037756cd2d59d1fa2","set":{"es":"Película fotográfica; rollo de película","example_es":"Compré muchos rollos de película para el viaje."}}
+{"id":"task-1fcadca5ca5d4f301be259e3","set":{"es":"Presentación o moderación de un acto; presentador; moderador","example_es":"Es muy bueno moderando actos, ¿verdad?","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-0240399f402d26bc814ce277","set":{"es":"Occidente; mundo occidental","example_es":"Me interesa la arquitectura occidental."}}
+{"id":"task-1c8950c54d9f4b3487b08324","set":{"es":"Comienzo; inicio de un discurso, texto o programa","example_es":"La respuesta al cuestionario del comienzo era precisamente Tabelog.","pos":"Sustantivo"}}
+{"id":"task-a03b809508a24ff5bc3c41f5","set":{"es":"Piel de animal; pelaje","example_es":"Llevaba un abrigo de piel."}}
+{"id":"task-8dcb087dc91f1c0f2bcfcde0","set":{"es":"Femenino; considerado propio de una mujer","example_es":"Ella es femenina."}}
+{"id":"task-f91fe618810719de4a78aeab","units":[{"id":"src-162355bd30964056c2a21d2e","es":"Miso; pasta fermentada, normalmente de soja","example_es":"Comí pepino con miso.","pos":"Sustantivo"}],"remove":["src-bfc0a3ca78f33f1bf5daa3e3"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-278bf567cfd9a7392558336b","set":{"es":"Barbacoa; parrillada","example_es":"Hay gente disfrutando de una parrillada, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-6557792c6e851172fcdceceb","set":{"es":"Blog; bitácora digital","example_es":"¿Qué te motivó a empezar el blog?","pos":"Sustantivo"}}
+{"id":"task-71743c7a4f4a754de9916712","set":{"es":"Pintor; artista pictórico","example_es":"Este cuadro lo pintó un artista español."}}
+{"id":"task-267064aac893b80b0c7c0794","set":{"es":"Hoja de árbol; follaje","example_es":"En otoño las hojas de los árboles se vuelven rojas."}}
+{"id":"task-3610c23b7861fcedf2f5c3a7","set":{"es":"Burlarse de; tomar el pelo; bromear a costa de alguien","example_es":"Mi amigo se burló juguetonamente de aquella pareja."}}
+{"id":"task-b4b172850b1f6f43e4f3c20d","set":{"es":"Estilo japonés; a la japonesa","example_es":"Preparé pasta al estilo japonés para cenar.","pos":"Sustantivo · Modificador con の"}}
+{"id":"task-12edf8351527ca5b63fa8f9f","set":{"es":"Permitido; admisible; aceptado","example_es":"En este trabajo a tiempo parcial aceptan estudiantes, ¿verdad?","pos":"Sustantivo · Sufijo","pattern":"N + 可"}}
+{"id":"task-526ff582572202a1e6d78a74","set":{"es":"Tomar color; cambiar de color (hojas, frutos)","example_es":"Hay algunas hojas que empiezan a ponerse rojizas, ¿verdad?","pos":"Verbo godan · Intransitivo"}}
+{"id":"task-a6db47555d271a2d543e4bb9","set":{"es":"Patrocinador; auspiciador","example_es":"Quizá hasta consigamos patrocinadores.","pos":"Sustantivo"}}
+{"id":"task-96c60095a5acc94dabfe8d10","set":{"es":"Pasivo; poco dispuesto a actuar; reticente","example_es":"Una persona pasiva no tiene éxito."}}
+{"id":"task-46460e6cf4492a08e936586e","set":{"es":"Seco (sabor, clima); poco sentimental","example_es":"Se caracteriza por un sabor seco, con intensas notas ahumadas de turba.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-7994c947f72dc911050325b2","set":{"es":"Concierto","example_es":"Fui a un concierto de jazz con un amigo.","pos":"Sustantivo"}}
+{"id":"task-694ff3da0f12392c4336c00c","set":{"es":"Fortaleza; punto fuerte; ventaja","example_es":"Entonces, ser diferente de los demás es una fortaleza, ¿verdad?","pos":"Sustantivo"}}
+{"id":"task-746846cbf7227c814ac26077","set":{"es":"Geografía","example_es":"Sabe mucho de geografía."}}
+{"id":"task-d5d02b414336d50a89fb0450","set":{"es":"Una noche de estancia; pernoctar una noche","example_es":"Tenemos preparada para usted una habitación para no fumadores durante una noche a partir de hoy.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-528db6cac9cbd0bcc0673c00","set":{"es":"Sirena; señal acústica de alarma","example_es":"Entonces oí una sirena tremendamente fuerte.","pos":"Sustantivo"}}
+{"id":"task-3a40930455f462074200cd66","units":[{"id":"src-38fe46577ab8a956cff9ff85","es":"Vía férrea; raíles","example_es":"¡Un gatito se metió en las vías del tren!"}],"remove":["src-69f01356b7305125593858d0"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-a539fdbbc462312a50cfaca3","set":{"es":"Breve descanso; hacer una pausa","example_es":"Descansemos un momento aquí."}}
+{"id":"task-c60e7ebb039ebccd865376b1","set":{"es":"Dicho de forma sencilla; en pocas palabras","example_es":"Dicho de forma sencilla, es algo parecido a una sopa.","pos":"Expresión adverbial"}}
+{"id":"task-33c08bae4b92449770176c77","units":[{"id":"src-12e7de996621e3048c491ab6","es":"Cálido y agradable; calentito","example_es":"Hoy hace un día agradablemente cálido.","pos":"Adverbio mimético · Adjetivo な","variant":"ポカポカ"}],"remove":["src-69c59b6d2248bbdc1a731107"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-c57089fbe92cfe46dcbf4520","set":{"es":"Porción grande; ración abundante","example_es":"Además, parece que hasta se puede pedir una porción grande.","pos":"Sustantivo"}}
+{"id":"task-251f0beacfa53cc2df472386","set":{"es":"Vanguardia; lo más avanzado","example_es":"Esa cámara utiliza tecnología de vanguardia.","pos":"Sustantivo · Modificador con の"}}
+{"id":"task-8406937d8e977600676dfaa2","set":{"es":"Envejecer; hacerse mayor","example_es":"Se hizo mayor y ya no pudo trabajar.","pos":"Expresión · Verbo godan","variant":"歳を取る"}}
+{"id":"task-e44b280af93d47d5c5f425c8","set":{"es":"Incluido; con algo incluido","example_es":"Como son recortes, por favor, inclúyalo todo.","pos":"Sustantivo · Sufijo"}}
+{"id":"task-da3384cd23e3673134390217","set":{"es":"Correr como ejercicio; running","example_es":"Creo que también aumentará un poco el número de personas que salen a correr.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-3368b812afb83541a89332e0","set":{"es":"Tiempo despejado; cielo completamente despejado","example_es":"Hoy está completamente despejado, ¿verdad?"}}
+{"id":"task-c19fa68987b0e550ec5af608","units":[{"id":"src-1ccfc97e122006fd68e269e6","es":"Menú fijo; comida completa con platos combinados","example_es":"Hay tres tipos de menú fijo para el almuerzo."}],"remove":["src-ee8cc2d7ce7c9d220e5a44dd"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-7affbed8c455788cd6bbaad5","units":[{"id":"src-a73bee532d4b306422d03791","es":"Tubérculo; papa; camote; ñame (según la variedad)","example_es":"¿Le gustan los platos de tubérculos?","example_en":"Do you like dishes made with potatoes or other tubers?"}],"remove":["src-8e2fce50f57baca39a7c233d"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-830058ce278a76afef7721d6","set":{"es":"Acuario (instalación pública)","example_es":"En este acuario hay delfines.","pos":"Sustantivo"}}
+{"id":"task-bf319818cde699064ef4f378","set":{"es":"Contador de noches de alojamiento","example_es":"Dos noches y tres días parecen mucho tiempo, pero pasan rápido.","pos":"Contador","nuance":"一泊 se lee いっぱく; 三泊, さんぱく."}}
+{"id":"task-5325f1a7f1944511f37cc77a","set":{"es":"Abreviatura; forma abreviada","example_es":"¿Sabes de qué es abreviatura «IT»?","pos":"Sustantivo · Sufijo"}}
+{"id":"task-28cf4047af496648fdfecffe","set":{"es":"Adular; halagar para ganarse a alguien","example_es":"Es bueno adulando a la gente."}}
+{"id":"task-1a05d1de9669f05c58077efe","set":{"es":"Cálido; templado; de temperatura agradable","example_es":"Últimamente hace un tiempo cálido."}}
+{"id":"task-fa6b1146b632ee8add7a4ada","set":{"es":"Manera de comer; modo de preparar o consumir algo al comerlo","example_es":"Cambio la manera de comerlo según mi estado de ánimo o la estación.","pos":"Sustantivo"}}
+{"id":"task-62112853f51ad86bce8502ec","set":{"es":"Asado; a la plancha; horneado; cocción con calor seco","example_es":"¡Vaya, ya está listo el pollo gratinado con queso!","pos":"Sustantivo · Sufijo"}}
+{"id":"task-c0739ea3614b47468593a216","set":{"es":"Matrimonio; marido y mujer; esposos","example_es":"Anoche cené con el presidente de la empresa y su esposa."}}
+{"id":"task-b9fcc5c606fed1b7f4649c72","set":{"es":"Horizontal; nivelado","example_es":"Esta estantería no está nivelada, ¿verdad?"}}
+{"id":"task-1620c87645fbeaee0df2cfdd","units":[{"id":"src-545a9bc4bdce50aadec5aad1","es":"Papa; patata","example_es":"Voy a preparar ensalada de papa, así que ve a comprar papas.","variant":"じゃがいも／馬鈴薯"}],"remove":["src-94a634d6c8058ce2c47d4d56","src-ae1ca46c6376c401b0d3def8"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-7fd18f67a2b69f7df050e757","set":{"es":"Salida anticipada del trabajo o de clase; retirarse antes de la hora","example_es":"Como me encontraba mal, salí antes del trabajo."}}
+{"id":"task-2a098db53bfa8bb854f36e9a","set":{"es":"India","example_es":"Al curry indio nunca se le añade harina de trigo.","pos":"Nombre propio","nuance":"La frase expresa la generalización del hablante, no una regla universal de cocina."}}
+{"id":"task-bdcdbbb31183842b17e1520c","units":[{"id":"src-1fa6614c73715fa4e795cfec","es":"Presidente de una república o de un país","example_es":"¿Quién es el presidente de Francia?"}],"remove":["src-a7ad6ba20e143c63138efd07"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
