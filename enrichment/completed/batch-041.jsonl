@@ -1,0 +1,50 @@
+{"id":"task-4f80b77f60961a0dfd720269","set":{"es":"Relación calidad-precio; rentabilidad","pos":"Sustantivo","example_es":"Pero el formato en aerosol no tiene muy buena relación calidad-precio.","en":"value for money; cost-performance ratio","example_en":"But the spray version isn't very good value for money.","nuance":"Abreviatura coloquial de コストパフォーマンス."}}
+{"id":"task-1828fd61c2a3139a8a89d580","set":{"es":"Jardín botánico","example_es":"En el jardín botánico hay muchas flores poco comunes, ¿verdad?"}}
+{"id":"task-66a214d032a9055abeba46a9","set":{"es":"Cocción en sartén tapada, aprovechando el vapor","pos":"Sustantivo · Verbo con する","example_es":"Baje el fuego, tape la sartén y deje cocinar durante unos ocho minutos.","en":"covered-pan steam cooking","nuance":"Se cocina en una sartén o recipiente tapado, combinando el calor de la superficie con el vapor retenido."}}
+{"id":"task-876f33e624bfafe41d72d9f0","set":{"es":"Papas fritas de bolsa; patatas chips","pos":"Sustantivo","example_es":"¿O prefieres los aperitivos salados, como las papas fritas de bolsa?"}}
+{"id":"task-0c91c4665d28260717b4e6c2","units":[{"id":"src-645cd6804fb6ccadaba04293","es":"Fiesta de fin de año","example_es":"Mañana se celebra la fiesta de fin de año de la empresa.","nuance":"Reunión social que se celebra al final del año, a menudo entre compañeros de trabajo o amigos."}],"remove":["src-e94f64c4929d085d46ba13d9"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
+{"id":"task-b754115cba86bcf79e4c5e2e","set":{"es":"Interior de un país; tierra adentro","pos":"Sustantivo","example_es":"Viajó por el interior de China."}}
+{"id":"task-d827e442f2e912896cca0978","set":{"es":"Campanilla japonesa; ipomea","example_es":"Floreció una campanilla morada."}}
+{"id":"task-d8bd52bf01f78479c2bd39d9","set":{"es":"Comienzo del año","example_es":"Sus subordinados vinieron a saludar por Año Nuevo.","example_en":"Your subordinates came to offer New Year's greetings."}}
+{"id":"task-6842f759c0fd40d396c5859c","set":{"es":"Leche de soja; bebida de soja","pos":"Sustantivo","example_es":"Además, como no puedo beber leche de vaca, me vino muy bien que hubiera leche de soja."}}
+{"id":"task-242ccf7fb71e090c1b0bf1aa","set":{"es":"Gasto; desembolso","pos":"Sustantivo · Verbo con する","example_es":"Los gastos de nuestro hogar ascienden a 150 000 yenes este mes."}}
+{"id":"task-dcc880cf3b64d1597da8a719","set":{"es":"Número impar","pos":"Sustantivo","example_es":"Tres es un número impar.","contrast":"偶数: número par; 奇数: número impar."}}
+{"id":"task-71b2bdba61d02b409174890a","set":{"es":"Cebolleta; cebolla verde","example_es":"Añadí cebolleta a la sopa de miso.","variant":"ネギ・葱"}}
+{"id":"task-3372460752447dd09d337112","set":{"es":"Bajarse de un vehículo; apearse","pos":"Sustantivo · Verbo con する","example_es":"Como el paisaje era bonito, nos bajamos durante el trayecto."}}
+{"id":"task-1eeec47327496fbeb1ca1429","set":{"es":"Vino blanco","pos":"Sustantivo","example_es":"Entonces añadiré el vino blanco."}}
+{"id":"task-6fe2978390c6243cfa1aa753","set":{"es":"Palma de la mano","example_es":"Me sudaron las palmas de las manos.","variant":"手のひら・掌"}}
+{"id":"task-73bd5610356a14e4e8d2ee43","set":{"es":"Té verde japonés tostado","pos":"Sustantivo","example_es":"Es un café latte de espresso y té verde tostado.","variant":"焙じ茶"}}
+{"id":"task-6e40a2ed41b9ddb755fbe0b3","set":{"es":"Sueldo mensual","example_es":"El sueldo mensual se paga el día 25 de cada mes."}}
+{"id":"task-c0a468364bd5f6f801bee6fd","set":{"es":"Colonia (territorio bajo dominio extranjero)","example_es":"Este país fue una colonia británica."}}
+{"id":"task-865d13e9d13ccfae5e150c2b","set":{"es":"Cinta de video; videocasete","example_es":"Tengo treinta cintas de video."}}
+{"id":"task-6c0661db96e6c935d36ae224","set":{"es":"Supermercado","example_es":"Compré zanahorias en el supermercado."}}
+{"id":"task-299e3d8a56275e7923776673","set":{"es":"Coronavirus; COVID-19 (uso coloquial)","pos":"Sustantivo","example_es":"Bueno, por el coronavirus la situación está un poco difícil ahora."}}
+{"id":"task-47af3c36e78058598de0f52b","set":{"es":"Comprensión auditiva; escucha y transcripción","example_es":"Hice un examen de comprensión auditiva de inglés."}}
+{"id":"task-1374da3b35aa155d0e5fb6d8","set":{"es":"Lectura en voz alta; leer en voz alta","pos":"Sustantivo · Verbo con する","example_es":"Además, también hay tareas de lectura en voz alta, ¿verdad?"}}
+{"id":"task-929e1e3b2982920f1b964d67","set":{"es":"Pensar demasiado; darle demasiadas vueltas a algo","pos":"Construcción verbal · Verbo ichidan","example_es":"Me parece que acabaré dándole demasiadas vueltas.","pattern":"考える → 考えすぎる"}}
+{"id":"task-0d7e707ba5e71a73e2cbd8fe","set":{"es":"Traducción literal; traducir literalmente","pos":"Sustantivo · Verbo con する","example_es":"Traducir literalmente no garantiza que la expresión sea natural.","contrast":"意訳: traducción libre o por sentido; 直訳: traducción literal."}}
+{"id":"task-335a31e812df6155674ff8d8","units":[{"id":"src-888c5293a2e1820a282304ed","es":"Impermeable; gabardina para la lluvia","example_es":"Como llovía, me puse el impermeable."}],"remove":["src-8f49251587e281b5a6afd54b"],"reason":"Equivalent lexical objective; retained representative example and compatible audio."}
+{"id":"task-f8f66e9b514182bdafc29757","set":{"es":"Gasolinera; estación de servicio","example_es":"¿Hay alguna gasolinera cerca de aquí?"}}
+{"id":"task-1e299998c98684217747b4c7","set":{"es":"Alicates; tenazas","example_es":"Corto el alambre con los alicates."}}
+{"id":"task-dcba88430e2a385c8bcf2f20","set":{"es":"Rentabilidad; viabilidad económica","example_es":"Con unos costos tan altos, el negocio no resulta rentable.","en":"profitability; economic viability","pattern":"採算が取れる / 採算が取れない"}}
+{"id":"task-be1cd86148465ff9e684e190","set":{"es":"Escoba","pos":"Sustantivo","example_es":"Barrí el jardín con una escoba.","variant":"箒"}}
+{"id":"task-45d82522fed4dc767cb53d25","set":{"es":"Relaciones diplomáticas entre países","example_es":"No mantenemos relaciones diplomáticas con ese país.","pattern":"国交を結ぶ / 国交を断つ"}}
+{"id":"task-4bd44793d358ac1dab180408","set":{"es":"Central eléctrica; planta generadora de electricidad","example_es":"Hay una central eléctrica muy cerca de aquí."}}
+{"id":"task-7d36f5f181688bf73624646f","set":{"es":"Highball; combinado de licor y soda","pos":"Sustantivo","example_es":"A continuación tomaré un highball de whisky Yamazaki de doce años."}}
+{"id":"task-baea7639dff5bd399061e5a5","set":{"es":"Pantalones vaqueros; jeans","example_es":"Siempre lleva vaqueros, ¿verdad?"}}
+{"id":"task-dcf5e69144e586bbfeae0aa8","set":{"es":"Aeródromo; aeropuerto","example_es":"El autobús llegó al aeródromo."}}
+{"id":"task-af7ba5943493c57782fe7245","set":{"es":"Facultad de Derecho","example_es":"Ella estudia en la Facultad de Derecho."}}
+{"id":"task-5cec6d8352ca13bc15d6a3f1","set":{"es":"Cuenca; depresión rodeada de montañas","example_es":"En la cuenca hace mucho calor en verano.","en":"basin; intermontane basin"}}
+{"id":"task-a05aa05e712e1168a20537b1","set":{"es":"Al principio; primero","pos":"Locución adverbial","example_es":"Primero se sirve la sopa.","variant":"初めに","nuance":"Para indicar el primer paso de una secuencia; 初めに es también una grafía habitual."}}
+{"id":"task-bc600c2b3fd01a1c573019aa","set":{"es":"Tipo de interés; tasa de interés","example_es":"Últimamente ha subido un poco el tipo de interés del banco."}}
+{"id":"task-6d087cbde001781525aee38c","set":{"es":"Asignación; reparto; cupo","example_es":"Se asignan diez entradas por persona.","variant":"割当て・割当"}}
+{"id":"task-b56e612c47bd44cc9880b412","set":{"es":"Pasta de dientes; dentífrico","pos":"Sustantivo","example_es":"Aquí todo son cepillos y pastas de dientes."}}
+{"id":"task-f2273367f36d86b3c66b3ad1","set":{"es":"Premio Nobel","example_es":"Una persona japonesa ganó el Premio Nobel."}}
+{"id":"task-aa61bb69fa71f823319ef180","set":{"es":"La otra parte; por otro lado","pos":"Sustantivo · Adverbio","example_es":"Veámoslo también desde el otro punto de vista.","en":"the other side; on the other hand"}}
+{"id":"task-d1e9abb27a6884ec50ebeaae","set":{"es":"De buen augurio; que trae buena suerte","pos":"Locución adjetival","example_es":"Sí, en Japón se dice que el número ocho trae buena suerte.","variant":"縁起が良い"}}
+{"id":"task-1a8e1362d4ef025fef04f1cd","set":{"es":"Cuota de afiliación o participación","example_es":"La cuota es un poco alta, ¿verdad?"}}
+{"id":"task-5700f29cdb5b45e2ef5a7510","set":{"es":"Dirigente; jefe de Estado o de gobierno","example_es":"En Tokio se está celebrando una cumbre de los dirigentes de cinco países."}}
+{"id":"task-5a199638cc7066635e8716bd","set":{"es":"Mentaiko; huevas de abadejo saladas y condimentadas","pos":"Sustantivo","example_es":"Me gustan los onigiri de mentaiko o de pollo frito."}}
+{"id":"task-19dcafdd53ea439c282fe52f","set":{"es":"Ekiben; comida en caja vendida en estaciones de tren","pos":"Sustantivo","example_es":"Me encantan los ekiben de Hokkaido."}}
+{"id":"task-adaba5483ac97d68577edd8a","set":{"es":"Postura sentada con las piernas cruzadas","example_es":"Está hablando sentado con las piernas cruzadas, ¿verdad?","variant":"胡坐","en":"cross-legged sitting position","pattern":"あぐらをかく"}}
+{"id":"task-9404eb4ffd08958d0d04d9e9","set":{"es":"Persona registrada; suscriptor","pos":"Sustantivo","example_es":"Hace unos días, el número de suscriptores del canal superó los cincuenta mil."}}
