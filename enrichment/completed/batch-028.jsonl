@@ -88,3 +88,58 @@
 {"id":"task-a5fed3f726df26b44fe1e737","set":{"es":"Fruta"}}
 {"id":"task-5168817fa8a901d000335bb4","set":{"es":"Sobre (para cartas)"}}
 {"id":"task-6965a94a249fbcb5184bfb6b","set":{"es":"Estanque","example_es":"El estanque está congelado."}}
+{"id":"task-0a13d6ec462a0f3eb726589f","set":{"es":"Manta; cobija"}}
+{"id":"task-f66ff55e02575a4137c94ab3","set":{"es":"Boca arriba; de espaldas","example_es":"Ponte boca arriba.","example_en":"Lie on your back."}}
+{"id":"task-c6b72fb15e2ddc5bc2be5df8","set":{"es":"Huida; fuga; huir"}}
+{"id":"task-dbc84d0fbf3d53090c94c233","set":{"es":"Absoluto; categórico","example_es":"No existe ningún uso lingüístico del que pueda decirse que es absolutamente correcto.","example_en":"There is no linguistic usage that can be called absolutely correct."}}
+{"id":"task-75d0f8b9096ffed4494bd8cd","set":{"es":"Circunstancias personales; situación vital","example_es":"Se esforzó por adaptar su conducta a sus nuevas circunstancias."}}
+{"id":"task-6d1300339913f925a1d17dfc","set":{"es":"Ánimo; espíritu; determinación","example_es":"¡Bien, esa es la actitud!","example_en":"Good, that's the spirit!"}}
+{"id":"task-6aae54ce4f39a8514ac80958","set":{"es":"Insulto; afrenta; insultar","example_es":"Recibió un insulto."}}
+{"id":"task-f69c8951d7b3da9103a7df4b","set":{"es":"Gran éxito; éxito rotundo"}}
+{"id":"task-84817e94884a2b9a6261672e","set":{"es":"Preparación de alimentos; cocinar","en":"Cooking; food preparation; to cook","example_es":"¿Cómo quiere que prepare los huevos?"}}
+{"id":"task-42bbcc512953d64f6626492a","set":{"es":"Intencional; deliberado"}}
+{"id":"task-fe868fb37519182e969f32c3","set":{"es":"Apodo; sobrenombre","pos":"Sustantivo","example_es":"Ese apodo te queda perfecto."}}
+{"id":"task-a78ac7e600ef7e03b0cfe7b4","set":{"es":"Héroe; persona valerosa","example_es":"Solo los valientes merecen respeto."}}
+{"id":"task-42577f368a6469c507969797","set":{"es":"Ausencia total; inexistente; ninguno","example_es":"Las posibilidades de que este equipo gane son prácticamente nulas.","en":"Nonexistent; none at all"}}
+{"id":"task-87df60443dc0710d075abbb7","set":{"es":"Fantasía; ilusión","pos":"Sustantivo"}}
+{"id":"task-a304d87319b6c5c5c9310b8d","set":{"es":"Componente; ingrediente; constituyente","example":"この商品の成分を確認してください。","example_es":"Comprueba los ingredientes de este producto, por favor.","example_en":"Please check the ingredients of this product."}}
+{"id":"task-e0836e589926098722108e1f","set":{"es":"Cuarenta","en":"Forty"}}
+{"id":"task-0e9141413a37e5d60c5d64ca","set":{"es":"Espléndido; magnífico; deslumbrante","example_es":"La reina lucía un espléndido vestido plateado."}}
+{"id":"task-7159b53d4b89812f7ce50053","set":{"es":"Sonrisa; sonreír levemente","example_es":"Esbozó una sonrisa encantadora.","example_en":"She gave a charming smile."}}
+{"id":"task-ccb30998d3c9a5e4d0122796","set":{"es":"Arruinado; echado a perder","example_es":"Echarlo todo a perder.","example_en":"To ruin everything.","collocations":"台無しにする・台無しになる"}}
+{"id":"task-4a7d18ac72aa5651b28582eb","set":{"es":"Objetivo; imparcial","example_es":"¿Existe una historia objetiva?"}}
+{"id":"task-54d076e10eda52e7ab9b20c7","set":{"es":"Inquieto; nervioso; sin poder estarse quieto","example_es":"¿Qué pasa? Llevas inquieto desde esta mañana. Parece que tienes la cabeza en otra parte."}}
+{"id":"task-5b4f4a4fed66a6ddcb6c2195","set":{"es":"Llevar a término; completar; culminar","example_es":"Terminaré ese trabajo.","example_en":"I will see that job through."}}
+{"id":"task-4ee5e2d92cd69aadebe2705b","set":{"es":"Espía; espionaje"}}
+{"id":"task-3a3db3dec318ce81e42b9bae","set":{"es":"Urgente; inmediato; sin demora","variant":"そうきゅう"}}
+{"id":"task-6e7ac59ae05429455640cffb","set":{"es":"Relaciones interpersonales; relaciones humanas","example":"職場の人間関係は大切だ。","example_es":"Las relaciones interpersonales en el trabajo son importantes.","example_en":"Interpersonal relationships at work are important."}}
+{"id":"task-d2d95d73dd8e80fd42451840","set":{"es":"Chocolate","example_en":"I ate chocolate."}}
+{"id":"task-24fc42fc9647dfc92292ae72","set":{"es":"Ganador; vencedor","example_es":"El árbitro lo declaró ganador."}}
+{"id":"task-68faef994d0e52bea4cdfd8a","set":{"es":"Caballero; hombre distinguido"}}
+{"id":"task-9add7b5de8660d49d1d9c46b","set":{"es":"Inexplicable; incomprensible; desconcertante","example":"彼の行動は不可解だった。","example_es":"Su comportamiento era inexplicable.","example_en":"His behavior was inexplicable."}}
+{"id":"task-d051bfaabf6b1feffe26d6d3","set":{"es":"Rastro; indicio; huella","example":"誰かがここにいた形跡がある。","example_es":"Hay indicios de que alguien estuvo aquí.","example_en":"There are signs that someone was here."}}
+{"id":"task-b5cab693728a73cd2f26b876","set":{"es":"Emergencia; situación de emergencia"}}
+{"id":"task-2ecc1802e11cf895dd78f740","set":{"es":"Interior o recinto de un centro escolar","example_es":"La violencia escolar es un problema grave."}}
+{"id":"task-a19f01c81fc46c89c03f2667","set":{"es":"Cambio de escuela; cambiar de colegio"}}
+{"id":"task-874d5f2a1980c49dcbf6d211","set":{"es":"Poco tiempo; periodo breve"}}
+{"id":"task-ea6deb57dc2ebf487eafba77","set":{"es":"Decepción; desaliento; desanimarse"}}
+{"id":"task-f4050a21af672fb41963cd0b","set":{"es":"Sensato; prudente; sabio","example_es":"No es sensato, sino listo."}}
+{"id":"task-0eca58953fb648d76719f373","set":{"es":"Automático; de manera automática","example_es":"La mayoría de los trabajadores recibe un aumento de sueldo automáticamente cada año."}}
+{"id":"task-39a09a55e69fb898bdcca46a","set":{"es":"Numerosos; en gran número","example_es":"Mi carrera en el gobierno incluye numerosas misiones en el extranjero."}}
+{"id":"task-98ada349b57c1cf1299e5d8a","set":{"es":"Insistente; obstinado; persistente (a menudo de forma molesta)","example_es":"Estaba harta de su insistencia."}}
+{"id":"task-8e4029af57e75795298ebf60","set":{"es":"Visita; encuentro en persona; entrevista","example_es":"No admite visitas.","example_en":"He is not receiving visitors.","collocations":"面会謝絶・面会する"}}
+{"id":"task-6a77bc420be76c9e3bbb34f3","set":{"es":"Ropa para lavar; ropa lavada; colada","example_es":"¿Puedes tender la ropa?"}}
+{"id":"task-fdd8a2aa02b78c950304c759","set":{"es":"Polvo"}}
+{"id":"task-614763e0bc341389cd1f0537","set":{"es":"Abastecimiento; suministro; reposición"}}
+{"id":"task-13484a918b52983078532026","set":{"es":"Asociación de ideas; evocar; asociar","example_es":"El verde hace pensar en la hierba.","example_en":"Green brings grass to mind."}}
+{"id":"task-827309525b90c3a749e310c6","set":{"es":"Número de teléfono"}}
+{"id":"task-8526ca6a652cc3ec331bc888","set":{"es":"Observación; medición de fenómenos","example_es":"El profesor nos llevó a observar las estrellas."}}
+{"id":"task-60e18d18b88af73e41ec53ef","set":{"es":"Inversión; invertir","en":"Investment; to invest","pos":"Sustantivo · Verbo con する","example_es":"Estoy invirtiendo en cuatro empresas."}}
+{"id":"task-996eaebaab8951280d752f77","set":{"es":"Festival cultural (especialmente escolar)","en":"Cultural festival; school festival","pos":"Sustantivo","example_es":"Entre las actividades escolares de otoño también está el festival cultural."}}
+{"id":"task-76c76566635121ab79fc8855","set":{"es":"Álbum","example_es":"Vi su álbum."}}
+{"id":"task-f6277a1ca334120c8293da1a","set":{"es":"Aumento; incremento; aumentar","example_es":"La población de la isla aumenta año tras año."}}
+{"id":"task-263c4f33ddb6fbf3d6f9b59a","units":[{"id":"src-195a2197b8b3a700ddba1b7f","es":"Posada tradicional japonesa; ryokan","en":"Traditional Japanese inn","example_es":"Me alojé en una posada tradicional japonesa en Kioto."}],"remove":["src-050d5d4e54859ae4333137c5"],"reason":"Equivalent lexical objectives consolidated; retained a representative example with compatible audio."}
+{"id":"task-ad59cd36be70d4a8df6df716","set":{"es":"Consulta médica; examen médico; examinar","pos":"Sustantivo · Verbo con する · Transitivo","example_es":"Hoy me atendieron en el hospital."}}
+{"id":"task-d5659174b6ae8688223dfb95","set":{"es":"Equilibrarse; corresponder; hacer juego","example_es":"Los ingresos y los gastos no están equilibrados."}}
+{"id":"task-59ca7267a550a1ad6eaa2cdf","set":{"es":"Pasta","pos":"Sustantivo","example_es":"¿Por qué es tan pequeña la pasta?"}}
+{"id":"task-2e66a43651256dc35451493e","set":{"es":"Colgar; llevar algo suspendido","example_es":"Lleva una cámara colgada del cuello."}}
