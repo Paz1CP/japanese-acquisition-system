@@ -146,7 +146,7 @@
 {"id":"task-d1c6764eafb66bee7cc625a1","set":{"es":"Encendido; activado (interruptor)","pos":"Sustantivo","example_es":"Después, activa este botón."}}
 {"id":"task-05235490c3c354e3e760abc5","units":[{"id":"src-fd4512112107623fe1c5e982","es":"Oveja","example_es":"El lobo se comió a todas las ovejas."}],"remove":["src-b847666c9aed9208f527f19c"],"reason":"Consolidated equivalent lexical objectives; retained distinct contextual senses where applicable."}
 {"id":"task-a29065f1c33725e186ec97c7","set":{"es":"Equipo técnico; aparatos y materiales","pos":"Sustantivo","example_es":"Fue difícil porque el equipo era distinto al habitual, pero hice lo mejor que pude."}}
-{"id":"task-d286cf36bd2b5f2ca2728dcd","set":{"word":"周り","es":"Alrededores; alrededor de","en":"surroundings; around","pos":"Sustantivo","example_es":"Reúnanse alrededor del profesor, por favor.","example_en":"Please gather around the teacher."}}
+{"id":"task-d286cf36bd2b5f2ca2728dcd","remove":["src-cbd8257d021f53e15b3d0384"],"reason":"回り y 周り expresan el entorno inmediato en estas notas. Se conserva sv-6b43ab7dc06ca715eccbc0a6 con su ejemplo grabado."}
 {"id":"task-a5444acd60998a04a3253334","units":[{"id":"src-e6bc34d3c197ed81a7701790","es":"Bandera; estandarte","example_es":"La bandera ondea con el viento."}],"remove":["src-290932ef9640c7107cbb624f"],"reason":"Consolidated equivalent lexical objectives; retained distinct contextual senses where applicable."}
 {"id":"task-1da23383861916ee6caf4c40","set":{"es":"Sopa de miso","pos":"Sustantivo","example_es":"Tomo sopa de miso todos los días."}}
 {"id":"task-bec21490a4bd5e2c48bd1101","set":{"es":"Menor de edad; minoría de edad","example_es":"Los menores de edad no pueden beber alcohol."}}
@@ -191,10 +191,10 @@
 {"id":"task-0ac746bf4e4637d77cabbc9c","set":{"word":"円","reading":"えん","es":"Círculo; figura circular","pos":"Sustantivo","context":"円を描く","example_es":"Dibuja un círculo grande ahí."}}
 {"id":"task-0b92bfe47290fab960dcf957","set":{"es":"Medio mes; unos quince días","example_es":"Llegué a Japón hace medio mes."}}
 {"id":"task-0fc15bff91cd4432c6424457","set":{"es":"Desesperadamente; con todas las fuerzas","pos":"Adverbio","example_es":"Me esforcé al máximo por memorizar las palabras.","example_en":"I put all my effort into memorizing the words."}}
-{"id":"task-1bff8a9211922c55b811fa00","set":{"word":"毎年","reading":"まいとし","es":"Cada año; todos los años","pos":"Sustantivo · Adverbio","example_es":"Viajo al extranjero todos los años."}}
+{"id":"task-1bff8a9211922c55b811fa00","remove":["src-a0a83e81bca394b7d20382b4"],"reason":"Misma lectura まいとし y mismo sentido de frecuencia anual que sv-a1432dd42fb882cec79c73cd."}
 {"id":"task-241cf99bb615d33fbaf6d228","set":{"reading":"のぼりでんしゃ","es":"Tren ascendente (hacia la terminal de referencia, a menudo Tokio)","en":"upbound train; train toward the reference terminus","pos":"Sustantivo","example_es":"Este es un tren en sentido ascendente.","example_en":"This is an upbound train."}}
-{"id":"task-24cc803679666dfd7c4694bf","set":{"word":"キッチン","es":"Cocina (habitación)","pos":"Sustantivo","example_es":"Ella está preparando la cena en la cocina."}}
+{"id":"task-24cc803679666dfd7c4694bf","remove":["src-44158db06aa0523de128c7bb"],"reason":"きっちん y キッチン representan el mismo sustantivo. La unidad canónica 1d463f5217f1c88274a5f119 conserva el ejemplo original y su traducción."}
 {"id":"task-25ffe7b975e739f7ce6027ab","set":{"word":"毎年","reading":"まいねん","es":"Cada año; anualmente","pos":"Sustantivo · Adverbio","example_es":"Mi sueldo aumenta cada año."}}
-{"id":"task-28cbc0d535342377c5df06bc","set":{"word":"四","reading":"よん","es":"Cuatro (lectura よん)","pos":"Numeral","example_es":"Es mi cuarta vez en Hawái."}}
+{"id":"task-28cbc0d535342377c5df06bc","remove":["src-481bcdea010ce14681eed1a4"],"reason":"Mismo numeral 四（よん） y mismo ejemplo grabado que sv-45bda747dee8a789fee780ef."}
 {"id":"task-293b625e0b10cca7691b1077","set":{"reading":"ひらき","es":"Abertura; apertura (de una prenda); diferencia","en":"opening; gap; difference","pos":"Sustantivo","context":"後ろ開き","example_es":"Esta blusa se abre por detrás."}}
-{"id":"task-2fc3cbade6ecaf8db2bdba19","set":{"word":"一人で","reading":"ひとりで","es":"Solo; por uno mismo; sin compañía","en":"alone; by oneself","pos":"Locución adverbial","example":"今日は一人で映画を見ます。","example_es":"Hoy veré una película solo.","example_en":"Today I'll watch a movie by myself."}}
+{"id":"task-2fc3cbade6ecaf8db2bdba19","remove":["src-2a2829f64977d0af92851d93"],"reason":"La frase original ejemplifica 一人で con el mismo sentido de actuar sin compañía. Se conserva src-ea743631458d1754a9d89f13, que ya es una tarjeta de vocabulario."}

@@ -2,7 +2,7 @@
 {"id":"task-9d9467da95c295d0f7442d14","set":{"es":"Ambos brazos","example_es":"Sostenía al bebé con ambos brazos.","example_en":"She held a baby in both arms."}}
 {"id":"task-ca57ed8d010b431abd48fb7d","set":{"es":"Mirada","en":"gaze; look","example_es":"Él la miraba con respeto."}}
 {"id":"task-d83eeb926780eacd4b20c786","set":{"es":"Servir a alguien; estar al servicio de","en":"to serve; to attend upon"}}
-{"id":"task-7ba9ac42d994408c49513e18","set":{"es":"Cocina"}}
+{"id":"task-7ba9ac42d994408c49513e18","set":{"es":"Cocina (habitación)","example":"彼女はキッチンで夕食を作っています。","example_en":"She is preparing dinner in the kitchen.","example_es":"Ella está preparando la cena en la cocina."}}
 {"id":"task-1b20ebaf04b1413ae826a15d","set":{"es":"Monstruo","example_es":"El monstruo esbozó una sonrisa cruel.","example_en":"The monster wore a cruel smile."}}
 {"id":"task-e3aad653dfc2140cec166ef9","units":[{"id":"bv-031de3c24388822471a39c9f","es":"¿Qué quieres?; ¿necesitas algo?","en":"What do you want?; do you need something?","example_en":"What do you want? I'm busy.","variant":"なんか用？・何か用？（なにかよう）","kind":"expression","reading":"なんかよう","intent":"Preguntar qué necesita el interlocutor; puede transmitir impaciencia.","register":"Informal; la lectura なんか es coloquial.","nuance":"何か se lee なにか o, en habla coloquial, なんか; sin saludo ni contexto amable, la pregunta puede sonar brusca."}],"remove":["bv-abfd7bbec2fce8381887cd63"],"reason":"Conversational pronunciation variant of the same question; retained both readings in variant."}
 {"id":"task-b843838d85122f998502a961","set":{"es":"Existencia real; existir realmente","en":"actual existence; to exist in reality","pos":"Sustantivo · Verbo con する"}}
