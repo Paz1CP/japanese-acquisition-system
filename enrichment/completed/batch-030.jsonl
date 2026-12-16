@@ -78,3 +78,43 @@
 {"id":"task-9e659fbdbd69670f1f31ca14","set":{"es":"Exploración; expedición; explorar","en":"exploration; expedition; to explore","pos":"Sustantivo · Verbo con する","example_es":"Ya que estoy aquí, creo que exploraré el interior del vehículo."}}
 {"id":"task-8f578a940952778393e3aaf4","set":{"es":"Arraigo; consolidación; establecerse de forma duradera","en":"establishment; taking root; to become established","pos":"Sustantivo · Verbo con する · Intransitivo","example_es":"En realidad, ¿qué tal? ¿Da la impresión de que también está bastante arraigado en Funabashi?"}}
 {"id":"task-247d5703d304d48c2633306b","set":{"es":"Revancha; segundo intento tras un fracaso","en":"revenge; rematch; retry after a failure","pos":"Sustantivo · Verbo con する","example_es":"Voy a intentarlo una vez más para desquitarme.","example_en":"I'll give it one more try to redeem myself."}}
+{"id":"task-a49182a6786d627cf2426e5a","set":{"es":"De vez en cuando; a intervalos; aquí y allá (coloquial)","en":"from time to time; here and there","pos":"Adverbio","example_es":"Así quedan algunos trocitos dorados y crujientes aquí y allá."}}
+{"id":"task-8cfc8cbe1671d9440a66a1ab","set":{"es":"Asunto; cuestión; tema","example_es":"Resume los asuntos que hemos discutido hasta ahora, por favor."}}
+{"id":"task-ef4934d4e706b79a3288223a","units":[{"id":"src-30da5b18b76143b4e4c7f82f","es":"Largo plazo; período prolongado","example_es":"Esta vez será una estancia prolongada."}],"remove":["src-29b160e0f8114ffc5a42e306"],"reason":"Merged overlapping lexical entries and retained a representative example."}
+{"id":"task-e2f0d828b227a4a9dfad9ae1","units":[{"id":"src-be02697c0e56207f7943e804","es":"Grandes almacenes; tienda por departamentos","en":"department store","example_es":"Compré zapatos en los grandes almacenes."}],"remove":["src-aa1e12b1f47d83c3bb6c9487"],"reason":"Merged overlapping lexical entries and retained a representative example."}
+{"id":"task-402815007f38ca8ec2d88ccf","set":{"es":"Caloría","pos":"Sustantivo","example_es":"Quiero hacer mucho ejercicio y quemar calorías."}}
+{"id":"task-d3a9a1bbaa1e928a41616002","set":{"es":"Principal; fundamental","example_es":"El sector informático es una de las principales industrias de India."}}
+{"id":"task-630c25f5811eeacf6ce3c538","set":{"es":"Negativo; pesimista","pos":"Adjetivo な · Sustantivo","example":"彼は物事をネガティブに考えがちです。","example_es":"Tiende a pensar en las cosas de manera negativa.","example_en":"He tends to think about things negatively."}}
+{"id":"task-099bad4542494b073cd32265","units":[{"id":"src-262f311c34b219c33c6d6fef","es":"Suministro de agua; red de agua potable; agua corriente","example_es":"El agua del grifo de Tokio sabe mal."}],"remove":["src-abe0d18efbadf8929ffb56f1"],"reason":"Merged overlapping lexical entries and retained a representative example."}
+{"id":"task-60cd55a8babdd20487a0fdec","set":{"es":"Rompecabezas; acertijo","pos":"Sustantivo","example_es":"¿Se les dan bien estos rompecabezas?"}}
+{"id":"task-528fb36ee0805d0854b845b3","set":{"es":"Estornudo; estornudar","en":"sneeze; to sneeze","pos":"Sustantivo · Verbo con する","example_es":"No paro de estornudar por el resfriado."}}
+{"id":"task-2d8c89dd6bf35d1bc5440977","set":{"es":"Igual a; equivalente a","pos":"Sustantivo · Adjetivo な","example_es":"Por eso, 召し上がり方 equivale a 食べ方, es decir, la manera de comer.","example_en":"So 召し上がり方 means the same as 食べ方, or way of eating."}}
+{"id":"task-55aa2f0d482838f867237fd5","set":{"es":"Tallar; esculpir; grabar","example_es":"Talló una figura de madera."}}
+{"id":"task-b125bc650d13add1ce4a8458","set":{"es":"Tumbarse; echarse","example_es":"Me tumbé en el terraplén y contemplé el cielo."}}
+{"id":"task-67c78e03146b6eb4c7135828","set":{"es":"Bote; embarcación pequeña","pos":"Sustantivo","example_es":"Subí a un bote en el estanque."}}
+{"id":"task-1ad2e057d92b6b5f827e4191","set":{"es":"Inteligencia; capacidad intelectual","example_es":"Al parecer, ese niño tiene una inteligencia muy elevada."}}
+{"id":"task-d2eafe6c0311ca3173c49e72","set":{"es":"Sistema; red; linaje","example_es":"Verifiqué el sistema eléctrico en el plano."}}
+{"id":"task-72d8187a682a912b3287a595","set":{"es":"Crujiente; alimento seco para mascotas (coloquial)","en":"crunchy; dry pet food (colloquial)","pos":"Adverbio onomatopéyico · Adjetivo な · Sustantivo","example_es":"Come muchas croquetas secas."}}
+{"id":"task-492eca5b43ce0217c9615c19","units":[{"id":"src-126f2f9e21fb403e622ce581","es":"Pleno verano; época de mayor calor del verano","example_es":"La cerveza sabe bien en pleno verano."}],"remove":["src-e2ffd0b319d536e6c407b7fd"],"reason":"Merged overlapping lexical entries and retained a representative example."}
+{"id":"task-c5d4fbadc1a813af3da507fc","set":{"es":"Completamente solo; sin compañía","pos":"Sustantivo · Adverbio con で","example_es":"Sí, no quiero estar hospitalizado completamente solo."}}
+{"id":"task-41381c0764d04833f3fee9df","set":{"es":"Afable; cordial; distendido","example_es":"Comieron en un ambiente cordial."}}
+{"id":"task-8e53fb5cafca6c357cbc1bd6","set":{"es":"Posición en una clasificación; puesto","example_es":"Este año subimos de posición respecto al anterior."}}
+{"id":"task-466d55b1494b8511a7e35409","set":{"es":"Borracho; persona ebria","example_es":"No es más que un borracho."}}
+{"id":"task-01ee18033d0b4d862a4196bc","set":{"es":"Sacudida; oscilación; temblor","pos":"Sustantivo","example_es":"Así que una intensidad de tres es un temblor tan leve que, si estás dormido, no lo notarías."}}
+{"id":"task-fc79337705e579fddf25ce9a","set":{"es":"Moneda; ficha","pos":"Sustantivo","example_es":"¿Coleccionas monedas?","example_en":"You collect coins, right?"}}
+{"id":"task-af4d658af7c82955a6c050e1","set":{"es":"Arrugado; hecho un lío; estrujado","pos":"Adjetivo な · Adverbio onomatopéyico","example_es":"Arrugué el papel hasta formar una bola."}}
+{"id":"task-cac185b8cb072e6878f9652b","set":{"es":"Mini-; de tamaño reducido","pos":"Prefijo · Sustantivo","example_es":"Había una modalidad en la que el almuerzo incluía un onigiri pequeño."}}
+{"id":"task-b9014b548d23227b7eaebd64","set":{"es":"Parcela; sección delimitada; división","example_es":"Esas tres parcelas están a la venta."}}
+{"id":"task-25d27c61a5d2f9c32c242f34","set":{"es":"Beneficioso; útil; provechoso","example_es":"La conversación de ayer fue provechosa."}}
+{"id":"task-f23fb5b1c1e850a698596989","set":{"es":"Ser inteligente; ser listo","pos":"Locución adjetival · Adjetivo い","example_es":"Quizá las personas de antes eran más inteligentes, ¿no crees?"}}
+{"id":"task-b793ede890057b2c7f466a8c","set":{"es":"Jefe de sección; jefe de departamento","example_es":"Lo ascendieron a jefe de sección."}}
+{"id":"task-f9078b5ffc7d99845befd56a","units":[{"id":"src-effec5bfea1f3ed73e20ee86","es":"Ritmo; tempo; velocidad de desarrollo","example_es":"Esta canción tiene un ritmo rápido."}],"remove":["src-b8e6f3e5cedfd66a9b1b2d82"],"reason":"Merged overlapping lexical entries and retained a representative example."}
+{"id":"task-30b712f367807d753844f0f0","set":{"es":"Muestra; modelo; ejemplo de referencia","example_es":"Aquí tenemos una muestra."}}
+{"id":"task-9f4ae523a4b2ac712c5ac39d","set":{"es":"Sitio web; página de inicio","en":"website; homepage","pos":"Sustantivo","example_es":"Para más detalles, consulte nuestro sitio web."}}
+{"id":"task-541f54da6f3f6a8a9acf5f0b","units":[{"id":"src-30c7918a3ccf385299f1a06c","es":"Letra de una canción","example_es":"Canté mirando la letra para no equivocarme."}],"remove":["src-17c2a7d34eb45e0f157ca7c7"],"reason":"Merged overlapping lexical entries and retained a representative example."}
+{"id":"task-9d58f06e7a3c4c6adb902815","set":{"es":"Dinero de bolsillo; asignación para gastos personales","example_es":"Mi abuelo me dio dinero para mis gastos.","variant":"お小遣い"}}
+{"id":"task-b4cc8b7024cbc12f175fdb6e","set":{"es":"Un plato; un artículo; una pieza","pos":"Sustantivo · Contador","example_es":"Bien, ya tenemos un plato terminado."}}
+{"id":"task-42b0b4fe219098cf5aabc8c1","set":{"es":"Rostro lloroso; expresión a punto de llorar","example_es":"Puso cara de estar a punto de llorar."}}
+{"id":"task-56789004402fbdc2bf002979","set":{"es":"Obon; festividad japonesa en honor a los antepasados","pos":"Sustantivo","example_es":"¿Cómo se llama el baile que todos bailan juntos durante la noche de Obon?"}}
+{"id":"task-cc3533e24d1457dbb42b2f19","set":{"es":"Año Nuevo; primeros días del año","example_es":"Por Año Nuevo suele reunirse la familia."}}
+{"id":"task-9f583be03c9ab20c32c2b37b","set":{"es":"Clasificación; lista ordenada por posición","pos":"Sustantivo","example_es":"El erizo de mar entró en mi lista de comidas favoritas."}}
