@@ -38,3 +38,53 @@
 {"id":"task-2f079f436d836274464fc05c","set":{"es":"Hincharse; inflamarse","en":"To swell; to swell up","example_es":"Esta mañana tengo los ojos hinchados.","word":"腫れる","variant":"はれる","context":"目が腫れる"}}
 {"id":"task-c77c1c8bebb0141eb5bb0847","set":{"es":"Liquidación; ajuste de cuentas o tarifa","en":"Settlement of accounts; fare adjustment","example_es":"Ajusta el importe del billete en la estación donde bajes, por favor."}}
 {"id":"task-75c9df84a502f85fdda6bc12","set":{"es":"Autoridades competentes","en":"Authorities","example_es":"Las autoridades están investigando el incidente."}}
+{"id":"task-6092bc8ede11c62421fa5aa5","set":{"es":"Polen","en":"Pollen","example_es":"A partir de finales de febrero empieza a dispersarse el polen.","pos":"Sustantivo"}}
+{"id":"task-2be56a8e000dca8f444d74c1","set":{"es":"Nombre del destinatario","en":"Addressee's name","example_es":"Escribí el nombre del destinatario en la carta."}}
+{"id":"task-868281a494ec9bd905cc275e","set":{"es":"Mayorista; comercio al por mayor","en":"Wholesaler; wholesale store","example_es":"En esta ciudad hay muchos mayoristas de muebles."}}
+{"id":"task-e8e5c274e767fe91694a48ac","set":{"es":"Gárgaras; hacer gárgaras","en":"Gargling; to gargle","example_es":"En invierno hago gárgaras con frecuencia.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-9d43cf1d898a683489a92f7a","set":{"es":"Érase una vez; hace muchísimo tiempo","en":"Once upon a time; long ago","example_es":"Érase una vez un anciano y una anciana.","pos":"Expresión adverbial"}}
+{"id":"task-684b6a00aad84028660dfa60","set":{"es":"Intelectual; persona culta","en":"Intellectual; educated person","example_es":"Es una mujer culta y, además, hermosa."}}
+{"id":"task-19e1030ce0a9bf7c8bce4f64","set":{"es":"Afueras; alrededores de una ciudad","en":"Suburbs; outskirts","example_es":"Viven en las afueras de Tokio."}}
+{"id":"task-1676423854341c5cd60d4eda","set":{"es":"Edad de jubilación obligatoria","en":"Mandatory retirement age","example_es":"El año próximo alcanzará la edad de jubilación.","pos":"Sustantivo"}}
+{"id":"task-c557d1b524ce44090cb4b1d8","set":{"es":"Música","en":"Music","example_es":"Suele escuchar música soul."}}
+{"id":"task-912863fc8966db0154553274","set":{"es":"Periodo anterior a la guerra; preguerra","en":"Prewar period","example_es":"La vida antes de la guerra era totalmente distinta a la actual."}}
+{"id":"task-b1012d610ea388377f6a6074","set":{"es":"Visita a Japón; venir a Japón","en":"Visit to Japan; to come to Japan","example_es":"Una banda famosa está de visita en Japón."}}
+{"id":"task-5d5a1ffc3a052fbce0ce3395","set":{"es":"Rama de letras y humanidades","en":"Humanities; liberal arts track","example_es":"Ella estudia en la rama de humanidades."}}
+{"id":"task-eb609a96cf7b7ee13bfbcf01","set":{"es":"Idioma extranjero","en":"Foreign language","example_es":"Aprender idiomas extranjeros es difícil.","pos":"Sustantivo"}}
+{"id":"task-3af03d576051517803cfaad3","set":{"es":"Toallita húmeda para limpiarse las manos","en":"Moistened hand towel","example_es":"Me estoy limpiando las manos con una toallita húmeda.","pos":"Sustantivo"}}
+{"id":"task-506b4543418ad2b3dc6de826","set":{"es":"Higiene; salubridad","en":"Hygiene; sanitation","example_es":"Prestemos suficiente atención a la higiene."}}
+{"id":"task-259525805500e190ba5bdf91","set":{"es":"Iluminación decorativa","en":"Decorative lighting; illuminations","example_es":"Ver las luces decorativas también es uno de mis placeres diarios.","pos":"Sustantivo"}}
+{"id":"task-d631fc4eafcba586639f86d2","set":{"es":"Europa y América; Occidente","en":"Europe and America; the West","example_es":"Esa empresa se ha expandido a Europa y América."}}
+{"id":"task-15d7925bdf8f98ee587b9b0e","units":[{"id":"src-d0f78dc40c670804d7e2476e","es":"Recibo; comprobante de compra","en":"Receipt","example_es":"Guardé el recibo en mi billetera."}],"remove":["src-455f0538c0e3852c74cac56f"],"reason":"Equivalent lexical objectives consolidated; retained representative example and compatible audio where available."}
+{"id":"task-06805a28e67b78726122e3f7","set":{"es":"Sin decidir; pendiente de determinar","en":"Undecided; pending","example_es":"Todavía no se ha decidido quién se encargará de este asunto."}}
+{"id":"task-fd429645596179a314e23c8f","set":{"es":"Juego de cartas","en":"Card game","example_es":"Ambos juegos de cartas existen desde hace mucho tiempo.","pos":"Sustantivo"}}
+{"id":"task-ec8af61db7366c8a3500aa78","set":{"es":"Plantón; plántula","en":"Seedling; young plant","example_es":"¿No basta con una plántula?","pos":"Sustantivo"}}
+{"id":"task-1d5c248922e40ac698c04be8","set":{"es":"Equilibrio; proporción","en":"Balance; proportion","example_es":"Este avión de papel no está bien equilibrado entre ambos lados."}}
+{"id":"task-44a78dbe6c7a8c6a34405b32","set":{"es":"Modelo; ejemplo a seguir","en":"Model; role model","example_es":"Es un ejemplo para todos los alumnos de la escuela."}}
+{"id":"task-9b2a0e4d7848c2609927a26d","set":{"es":"Bol de arroz con chuleta de cerdo empanizada","en":"Katsudon; rice bowl topped with pork cutlet","example_es":"Con katsudon y soba será suficiente.","pos":"Sustantivo"}}
+{"id":"task-1967e9e30750b489fe180550","set":{"es":"Formal; meramente protocolario","en":"Formal; perfunctory","example_es":"Solo hizo preguntas de trámite."}}
+{"id":"task-d0b87cab8fb08dfc6602d229","set":{"es":"Deliberación; examen formal de un asunto","en":"Deliberation; consideration","example_es":"Ese asunto está siendo deliberado."}}
+{"id":"task-5f7806c793464d120475f16e","set":{"es":"Casero; de elaboración propia","en":"Homemade; house-made","example_es":"Recomiendan comer el cerdo chāshū mojándolo en aceite de chile casero.","pos":"Sustantivo · Modificador con の"}}
+{"id":"task-ead24579eebbceb676c50747","set":{"es":"Periodista","en":"Journalist","example_es":"Es una periodista competente."}}
+{"id":"task-3842a00b31e9c3dd340c1b27","set":{"es":"Palillos desechables que se separan al usarlos","en":"Disposable chopsticks","example_es":"Usa sus propios palillos en vez de los desechables."}}
+{"id":"task-759b31bfc43376ef1cc7e13c","set":{"es":"Vestimenta, alimentación y vivienda","en":"Clothing, food and shelter","example_es":"La vestimenta, la alimentación y la vivienda varían según la región."}}
+{"id":"task-743b1c72c1ca76a110cb87a8","set":{"es":"Adaptación al anime; adaptar a animación","en":"Anime adaptation; to adapt into anime","example_es":"Hay muchas obras maestras, así que quizá algún día las adapten al anime.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-e0d1268cb69eea29c28b0eb9","set":{"es":"Favorito al que se apoya o admira (ídolo, personaje, artista)","en":"Favorite idol, character or performer; bias","example_es":"Y luego celebran el cumpleaños de su favorito.","pos":"Sustantivo","nuance":"Término habitual en la cultura de fans: 推し活 son las actividades de apoyo al favorito."}}
+{"id":"task-97e09dd8a426b5e90e70e884","set":{"es":"Aficionado; amateur","en":"Amateur","example_es":"Es un músico aficionado."}}
+{"id":"task-039edecd8e64c3ec10ab607d","set":{"es":"Comedia","en":"Comedy","example_es":"Como es una película de comedia, resulta muy divertida.","pos":"Sustantivo"}}
+{"id":"task-95644ecabb521cd44a75fd14","set":{"es":"Respeto; respetar","en":"Respect; to respect","example_es":"Demuestras respeto hacia la otra persona.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-e9c1d47dfd92b213bb28438b","set":{"es":"Durante todo el año","en":"All year round","example_es":"Es prácticamente verano todo el año.","pos":"Expresión adverbial"}}
+{"id":"task-f315060c6932539fd2aaa18b","set":{"es":"Presidente de una asamblea o reunión","en":"Chairperson","example_es":"El presidente pronunció unas palabras de apertura."}}
+{"id":"task-f98cbb4d526e11f9bdfc96b4","set":{"es":"Voleibol","en":"Volleyball","example_es":"A mi hermana menor se le da bien el voleibol."}}
+{"id":"task-1d47c1246e238f348b3b2e3b","set":{"es":"Por supuesto; sin falta (énfasis entusiasta)","en":"By all means; absolutely","example_es":"Y, por favor, no olviden suscribirse.","pos":"Adverbio","variant":"是非是非"}}
+{"id":"task-377044bc7ff61e115a668d0b","set":{"es":"Crítica; reseña; evaluar críticamente","en":"Criticism; review","example_es":"La película ha recibido buenas críticas."}}
+{"id":"task-ddafa439b39284233f945418","set":{"es":"Arquetipo; ejemplo típico","en":"Archetype; typical example","example_es":"Es el ejemplo típico de un artesano."}}
+{"id":"task-2ede0741af29a0bd56e0d521","set":{"es":"Altitud sobre el nivel del mar","en":"Elevation; altitude above sea level","example_es":"La altitud es de 3776 metros.","pos":"Sustantivo"}}
+{"id":"task-60066161a10da59bbd08bb37","set":{"es":"Emplatar; disponer la comida en un plato","en":"To plate; to arrange food on a plate","example_es":"Sácalos y sírvelos en un plato.","pos":"Verbo ichidan · Transitivo"}}
+{"id":"task-cea6d1bb95263034c06a28e8","set":{"es":"Muñeco de nieve","en":"Snowman","example_es":"Cuando nieva, los niños hacen muñecos de nieve.","pos":"Sustantivo"}}
+{"id":"task-bdb3ddd36cf55b6ccbb9bb95","units":[{"id":"src-faaf3647f142169003fbca7f","es":"Comida de estilo occidental","en":"Western-style food","example_es":"La cena de ayer fue comida occidental."}],"remove":["src-cec02723ebe688c674f5f049"],"reason":"Equivalent lexical objectives consolidated; retained representative example and compatible audio where available."}
+{"id":"task-3d642997423871204138a27a","set":{"es":"Exposición a la luz solar; soleamiento","en":"Sun exposure; sunlight","example_es":"Esta habitación recibe mucha luz solar."}}
+{"id":"task-9220c31bed54a980c494e17e","set":{"es":"Iluminación ornamental; iluminar con focos","en":"Decorative illumination; to light up","example_es":"En algunos lugares iluminan los cerezos en flor por la noche.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-39aad83597ec18bebd9a1eab","set":{"es":"Temporada actual; periodo en curso","en":"Current season; current term","example_es":"No quiero decir que esto sea lo representativo de esta temporada.","pos":"Sustantivo · Adverbio"}}
+{"id":"task-97595bf5bb451a0c91e391d0","set":{"es":"Cirugía; departamento de cirugía","en":"Surgery; surgical department","example_es":"Mi amigo se fracturó un hueso e ingresó en el departamento de cirugía."}}
+{"id":"task-5510baf4cc7da3e6fed15a7c","set":{"es":"Femenino; de características femeninas","en":"Feminine","example_es":"Su manera de hablar es algo femenina."}}
