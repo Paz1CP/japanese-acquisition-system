@@ -78,3 +78,43 @@
 {"id":"task-9fae36f402dbe3a725e78707","set":{"es":"Local comercial; establecimiento; tienda","pos":"Sustantivo","example_es":"Aunque eso quizá dependa de la tienda."}}
 {"id":"task-dd217d4a220235ed2bfc6d68","set":{"es":"Concreto; hormigón","example_es":"El concreto tiene una grieta."}}
 {"id":"task-f06f2ce57ced9b63ebbe4888","units":[{"id":"src-9c628dd928d8f9ce5cb5de39","es":"Estudios en el extranjero; estudiar en el extranjero","en":"study abroad; to study abroad","pos":"Sustantivo · Verbo con する · Intransitivo","example_es":"Estudié en Estados Unidos durante un año."}],"remove":["src-0c14fdf303c313cd7c1123e1"],"reason":"Merged equivalent lexical objectives; retained a representative example."}
+{"id":"task-040ca5a2b76136a402a0cb22","set":{"es":"Prohibido el paso; acceso prohibido","pos":"Locución nominal","example_es":"Aquí está prohibido el paso."}}
+{"id":"task-d2f180d8b50b388706825163","set":{"es":"Libro; volumen (registro formal)","example_es":"Vive rodeado de libros."}}
+{"id":"task-aca708b04952fb4143aab293","set":{"es":"Adelantar; acelerar","example_es":"Adelanté la hora de reunión treinta minutos."}}
+{"id":"task-c86670e96bc5e10967cc3757","set":{"es":"Dentro de poco; pronto","example_es":"Dentro de poco será padre.","example_en":"He'll soon become a father."}}
+{"id":"task-0290efac9473a5935e3e1ece","set":{"es":"Fabricación; manufactura; fabricar","en":"manufacture; production; to manufacture","example_es":"En esta fábrica fabrican equipos de aire acondicionado."}}
+{"id":"task-9ce8cffb00ba7150b9b71f58","set":{"es":"Ruidoso; bullicioso; escandaloso","example_es":"La casa de al lado siempre es ruidosa."}}
+{"id":"task-a7502c53c2dfbf522356dbe7","units":[{"id":"src-b6091bd2445604ff1f6b87fb","es":"Gallina; gallo; pollo (ave)","example_es":"Ese gallo canta todas las mañanas."}],"remove":["src-dfdde17c95f921b407b85b05"],"reason":"Merged overlapping lexical entries and retained a clear example."}
+{"id":"task-3fbfac641f9dd758ba9ab3fb","set":{"es":"Por si acaso; en caso de que suceda algo imprevisto","pos":"Adverbio · Sustantivo","example_es":"Contraté un seguro por si acaso."}}
+{"id":"task-62a61a7b936ab953636d68b1","set":{"es":"Después de esto; más adelante","pos":"Locución temporal · Adverbio","example_es":"Les explicaré el motivo más adelante."}}
+{"id":"task-fe9628ef67fcd609538d0077","set":{"es":"Mente y cuerpo","example_es":"Estaba cansado tanto física como mentalmente."}}
+{"id":"task-658a25b70abebe1c932a0b90","set":{"es":"Tejer; trenzar; compilar","example_es":"Mi hermana menor tejió una bufanda."}}
+{"id":"task-b58695a3c662335a1734961b","set":{"es":"Pelar; quitar la piel o cáscara","pos":"Verbo godan · Transitivo","example_es":"Pero una vez que lo pelas, queda sorprendentemente limpio."}}
+{"id":"task-b592a886a7d4b8abd945508b","set":{"es":"Calmarse; aquietarse; amainar","example_es":"El tifón pasó y el viento amainó."}}
+{"id":"task-86c9ef8d19c4e974a546ce57","set":{"es":"Fuente de agua; surtidor","example_es":"Encontrémonos frente a la fuente del parque."}}
+{"id":"task-0e286b10a2511ce4a92cb560","set":{"es":"Ayuda; asistencia; prestar ayuda","en":"aid; assistance; to assist","example_es":"Ese país necesita ayuda material.","example_en":"That country needs material aid."}}
+{"id":"task-b1e2381e2357a95a1bb73782","set":{"es":"Apremiar; insistir en que alguien cumpla; requerimiento","en":"urging; pressing for action","example_es":"Le insistí en que devolviera el libro."}}
+{"id":"task-8c62cc8758ac24a29e0c7344","units":[{"id":"src-fbbdacd554eb5c4772e64e5b","es":"Callejón sin salida; camino sin salida","example_es":"Más adelante no hay salida."}],"remove":["src-64a673e462ada29ce1a3341a"],"reason":"Merged overlapping lexical entries and retained a clear example."}
+{"id":"task-240291db57d277c62830827f","set":{"es":"Supervivencia; existencia; seguir con vida","en":"survival; existence; to survive","example_es":"Todos los pasajeros están vivos.","example_en":"All the passengers are alive."}}
+{"id":"task-542f29ce6712f4a966a2b632","set":{"es":"Agenda de bolsillo; libreta","example_es":"Compré una agenda nueva."}}
+{"id":"task-238fc67173bb55cc1cac6a4b","set":{"es":"Fractura ósea; fracturarse un hueso","en":"bone fracture; to break a bone","example_es":"Se fracturó una pierna esquiando.","example_en":"She broke her leg while skiing."}}
+{"id":"task-2e136d19f93b66768a6de346","set":{"es":"Invitado; huésped","pos":"Sustantivo","example_es":"La cantidad de personas, es decir, el número de invitados que asistirán a la boda."}}
+{"id":"task-19788c792054b6cb7167e592","set":{"es":"Agente de policía; policía","pos":"Sustantivo","example_es":"Ni siquiera llevas un uniforme de policía."}}
+{"id":"task-0e77435f43fcdd4b872642b9","set":{"es":"Resplandor rojizo del atardecer","example_es":"Hoy el resplandor del atardecer es hermoso."}}
+{"id":"task-4568f657b3f04d9f7a5430b9","set":{"es":"Corto; breve (en compuestos); video corto","en":"short; short-form video","pos":"Sustantivo · Modificador con の","example_es":"Los videos cortos ya son así, ¿verdad?"}}
+{"id":"task-2409c4df23875ecc9ddfb136","set":{"es":"Relación; naturaleza del vínculo entre personas o elementos","pos":"Sustantivo","example_es":"Sí, la relación entre ambos también es importante; ah, sí, ese vínculo también es importante."}}
+{"id":"task-5451b94fceea15915ddf81d6","set":{"es":"Artículo; mercancía; objeto","example_es":"Esa tienda vende diversos productos."}}
+{"id":"task-bc32f7d73721b3653b2c9a62","set":{"es":"Parte; sección","pos":"Sustantivo","example_es":"La segunda parte trata de disfrutar la vida."}}
+{"id":"task-97364bb91b043eb976b86509","set":{"es":"Mentiroso; persona que miente","example_es":"Mentir es el primer paso para convertirse en ladrón.","example_en":"Lying is the first step toward becoming a thief."}}
+{"id":"task-6dc313100a00465afc839d30","units":[{"id":"src-c654f46984a8c0382c4dfb83","es":"Proporción; relación; porcentaje","pos":"Sustantivo","example_es":"Mezclé las dos sustancias químicas en una proporción de uno a tres."}],"remove":["src-7fffdcd050e28ea774dcb494"],"reason":"Merged overlapping lexical entries and retained a clear example."}
+{"id":"task-730e90f938c431d0dcfaea4d","set":{"es":"Vulnerar; infringir; invadir","example_es":"No se deben vulnerar los derechos de otras personas."}}
+{"id":"task-d620c69946487f6756881ee4","set":{"es":"Uno mismo, sin compañía; por cuenta propia","pos":"Locución nominal","example_es":"Cuando pienso en algo estando solo, nunca pienso en inglés."}}
+{"id":"task-3fd159e8d448623d9090aad0","set":{"es":"Peso (especialmente en contextos técnicos)","example_es":"Este equipaje pesa bastante."}}
+{"id":"task-3012ddae82731c33eb0d30da","units":[{"id":"src-7d83b73109b1f81d6d955613","es":"Cocinar arroz u otros granos en agua","en":"to cook rice or grains","pos":"Verbo godan · Transitivo","example_es":"Mi madre cocina arroz todas las mañanas."}],"remove":["src-e5ce566ece5aa380ad3c787d"],"reason":"Merged overlapping lexical entries and retained a clear example."}
+{"id":"task-a90dd366bef40b739eaab567","set":{"es":"Poco después del mediodía; primeras horas de la tarde","example_es":"Vendrá poco después del mediodía.","example_en":"He'll come in the early afternoon."}}
+{"id":"task-37fe02a3d826a520d13fab5e","set":{"es":"Estar lleno; estar satisfecho después de comer","pos":"Locución predicativa","example_es":"Creo que te va a dejar bastante lleno."}}
+{"id":"task-cab792adaddb82d7ed6b8eed","set":{"es":"Académico; erudito; investigador","example_es":"Es escritor y académico."}}
+{"id":"task-2bed225c7d1b6c2818ab823a","units":[{"id":"src-b46d3a7215be73e750f70cc4","es":"Puntuación máxima; nota perfecta","pos":"Sustantivo","example_es":"Saqué la nota máxima en el examen de lengua japonesa."}],"remove":["src-6504aa081fa475633a16cfb1"],"reason":"Merged overlapping lexical entries and retained a clear example."}
+{"id":"task-b7412ace40d9a42a195b9626","set":{"es":"Robo con violencia o intimidación; asaltante","en":"robbery; robber","example_es":"El asaltante quedó registrado por la cámara.","example_en":"The robber was caught on camera."}}
+{"id":"task-590c627280993574b6636deb","set":{"es":"Sala de lectura; biblioteca de una institución","example_es":"Estudié en la sala de lectura."}}
+{"id":"task-5237bea3525a157e1b9db1f5","set":{"es":"Acompañante; persona que va con uno","example_es":"Ella viene conmigo."}}
