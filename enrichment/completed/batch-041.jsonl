@@ -98,3 +98,53 @@
 {"id":"task-a18774c705dcdb6851353ec6","set":{"es":"Borrasca; zona de baja presión atmosférica","example_es":"Se acerca una zona de baja presión.","example_en":"A low-pressure system is approaching."}}
 {"id":"task-874eceb933f521831bc81000","set":{"es":"Higiénico; salubre","example_es":"Este restaurante es higiénico y da tranquilidad."}}
 {"id":"task-89956953460c3691fe4e57e7","set":{"es":"Viento frío de finales de otoño o principios de invierno","example_es":"Fuera sopla un viento frío de principios de invierno.","variant":"木枯し・凩"}}
+{"id":"task-b7ab3f8fed1f7650c040c453","set":{"es":"Finalización de un curso; completar un programa","pos":"Sustantivo · Verbo con する","example_es":"El mes pasado terminé ese curso.","contrast":"終了: terminar una actividad; 修了: completar un curso o programa de estudios."}}
+{"id":"task-1d22ce43895237c1d2690aa8","set":{"es":"Tóxico; venenoso","pos":"Adjetivo な · Sustantivo","example_es":"Esa fábrica emite gases tóxicos, ¿verdad?"}}
+{"id":"task-21451d1ea7e30da2867fd53b","set":{"es":"Mendigo (término despectivo)","pos":"Sustantivo","example_es":"Un mendigo duerme en un banco del parque.","nuance":"Término actualmente despectivo; 物乞い describe la mendicidad sin emplear esa denominación de persona."}}
+{"id":"task-5eec8e03cd2a3cc8d2048903","set":{"es":"Vendedor; representante comercial","example_es":"Antes trabajé como vendedor."}}
+{"id":"task-d88b5866c11420f801ae1ac7","set":{"es":"Colisión por alcance; chocar por detrás","pos":"Sustantivo · Verbo con する","example_es":"El autobús chocó contra la parte trasera de un automóvil.","en":"rear-end collision; to rear-end","pattern":"車などに追突する"}}
+{"id":"task-4c39d03d4eb0782000d670a2","set":{"es":"Especialmente; en particular","example_es":"El rock es especialmente popular entre los jóvenes."}}
+{"id":"task-9e1a4d612a2b67ef67236dd3","set":{"es":"Radiactividad","example_es":"Esta zona sufrió contaminación radiactiva.","nuance":"放射能 es la propiedad de emitir radiación; 放射線 es la radiación emitida; 放射性物質 son materiales radiactivos."}}
+{"id":"task-67747c6b3af0fb38a84cb039","set":{"es":"Hablante nativo; nativo","pos":"Sustantivo","example_es":"Bueno, conversar con hablantes nativos es importante, ¿verdad?","en":"native speaker; native","variant":"ネイティブスピーカー"}}
+{"id":"task-fc350908d5c68338730b98cd","set":{"es":"Estrecho marítimo","example_es":"Se construyó un puente sobre ese estrecho."}}
+{"id":"task-600859a18dba3008b2bc1682","set":{"es":"Visado; visa","pos":"Sustantivo","example_es":"Tiene una visa de estudiante."}}
+{"id":"task-f07a9263284d48489e521d2e","set":{"es":"Oficina municipal de distrito","example_es":"Entregue los documentos en la oficina del distrito, por favor."}}
+{"id":"task-2b95c0f8917edc9fee0ff3a8","set":{"es":"Alfabeto latino; romanización del japonés","example_es":"Escriba su nombre con letras latinas, por favor."}}
+{"id":"task-3f10ad93d77b54b43e04881b","set":{"es":"Cereza (fruto)","pos":"Sustantivo","example_es":"Hay una cereza encima de la crema.","variant":"さくらんぼ・桜桃"}}
+{"id":"task-961b3f237ac9fa99ad11bb1a","set":{"es":"El presente año; este año (formal)","pos":"Sustantivo","example_es":"Se anunció el objetivo de la empresa para este año."}}
+{"id":"task-a58620890cbc4570e536fdff","set":{"es":"Curso medio de un río; nivel intermedio","example_es":"Ese pueblo está cerca del curso medio del río.","nuance":"En geografía, curso medio; en contextos sociales, clase media (中流階級)."}}
+{"id":"task-a78c3003b0f6e2b7987d3d8c","set":{"es":"Multitud; muchedumbre","pos":"Sustantivo","example_es":"Se ha congregado una multitud de varios cientos de personas.","en":"crowd; throng","variant":"群衆","nuance":"群衆 es una grafía habitual para una multitud de personas."}}
+{"id":"task-8438eed6d5fedcc4173589c7","set":{"es":"Corrección y revisión de un texto","pos":"Sustantivo · Verbo con する","example_es":"Hoy me gustaría volver a hacer una sesión de corrección de textos.","en":"text correction; proofreading and feedback"}}
+{"id":"task-456622e0cdb312c83d4d99d0","set":{"es":"Presidente; gobernador de una institución","example_es":"Esa persona es el gobernador del Banco de Japón.","en":"governor; president (institution)","example_en":"That person is the governor of the Bank of Japan."}}
+{"id":"task-10c4e5274823e841f3c261ff","set":{"es":"Abstinencia de alcohol; dejar de beber alcohol","pos":"Sustantivo · Verbo con する","example_es":"Ha dejado de beber alcohol."}}
+{"id":"task-57cb0e87f3484c561da7d571","set":{"es":"Japón y Estados Unidos; japonés-estadounidense","pos":"Sustantivo","example_es":"Están televisando un partido de béisbol entre Japón y Estados Unidos."}}
+{"id":"task-d8a5d4ff9bd7c435d5362e58","set":{"es":"Eficiencia; rendimiento","example_es":"Con este método se trabaja de manera eficiente, ¿verdad?","pattern":"能率がいい / 能率を上げる"}}
+{"id":"task-a8747a979c4feada3779728e","set":{"es":"Trabajo; actividad laboral","pos":"Sustantivo · Verbo con する","example_es":"Mi padre tuvo una larga vida laboral."}}
+{"id":"task-855d0a55ab37cd28412a635c","set":{"es":"Examen escrito","example_es":"El examen escrito de esa empresa fue difícil."}}
+{"id":"task-dd01f0ea08b86f8f2a5b4c10","set":{"es":"Filtrarse; gotear (líquido)","example_es":"Se filtra agua de lluvia por el techo.","contrast":"漏れる: escaparse o filtrarse; 漏る: producirse una filtración, especialmente de agua."}}
+{"id":"task-a5a5dd4f82fc8b989166a55d","set":{"es":"Comida japonesa; cocina japonesa","pos":"Sustantivo","example_es":"Pero eso se refiere a una comida japonesa bastante tradicional; creo que no la comemos mucho."}}
+{"id":"task-4cc5e83f551a906b7da92a2e","set":{"es":"Clausura; cierre de una reunión","pos":"Sustantivo · Verbo con する","example_es":"El presidente pronunció unas palabras de clausura.","contrast":"開会: apertura de una reunión; 閉会: clausura."}}
+{"id":"task-533887b1950d7098f2c7b688","set":{"es":"Día de Año Nuevo; primero de enero","example_es":"El día de Año Nuevo voy a hacer la primera visita a un santuario."}}
+{"id":"task-4403970392382d1fb87d3556","set":{"es":"Shabu-shabu; plato japonés de carne fina cocida brevemente en caldo","pos":"Sustantivo","example_es":"Su nombre procede del sonido しゃぶしゃぶ."}}
+{"id":"task-a223568fdbc03e89ead15546","set":{"es":"Festival japonés de los siete, cinco y tres años","pos":"Sustantivo","example_es":"Creo que no llevé kimono para el festival de los siete, cinco y tres años.","example_en":"I probably didn't wear a kimono for the Shichi-Go-San festival.","nuance":"Celebración tradicional de la infancia, habitualmente en torno al 15 de noviembre."}}
+{"id":"task-33dd07e941a1a4baea2937b7","set":{"es":"Partido político","example_es":"Tres partidos políticos compiten en las elecciones."}}
+{"id":"task-be12b1991418dc4c5ef2424e","set":{"es":"Fuego alto; fuego fuerte","pos":"Sustantivo","example_es":"Al final, es mejor saltear a fuego fuerte, ¿verdad?","contrast":"弱火: fuego bajo; 中火: fuego medio; 強火: fuego fuerte."}}
+{"id":"task-ca00aeb2d1f2c0368eb46579","set":{"es":"Selección de una obra en un concurso; resultar seleccionado","pos":"Sustantivo · Verbo con する","example_es":"Su cuadro fue seleccionado en el concurso.","en":"selection in a competition","example_en":"His painting was selected in the competition."}}
+{"id":"task-1bc5ceb2796d96caed731e59","set":{"es":"Valores financieros; títulos negociables","example_es":"Estoy pensando en vender unos valores para obtener fondos.","en":"securities; financial instruments"}}
+{"id":"task-cdf3efec29e12173d28613d1","set":{"es":"Avión de pasajeros","example_es":"Un avión de pasajeros se estrelló.","example_en":"A passenger plane crashed."}}
+{"id":"task-b83e9fcb5a6b60995a17d08e","set":{"es":"Bragas; ropa interior femenina","example_es":"Compré unas bragas blancas."}}
+{"id":"task-8471c43198069a956131514b","set":{"es":"Por turnos; sucesivamente; en orden","example_es":"Los niños recibieron los dulces uno tras otro."}}
+{"id":"task-83fff74a1bc9bd8ba78a5d8f","set":{"es":"Expresión idiomática; modismo","example_es":"手が空く (quedar libre) es una expresión idiomática.","example_en":"手が空く (to become free or available) is an idiom."}}
+{"id":"task-246701f2d9e3d17b02c5d19f","set":{"es":"Estar matriculado; cursar estudios","pos":"Sustantivo · Verbo con する","example_es":"Mi hermana mayor estudia en la universidad."}}
+{"id":"task-8ffcb60980fb639dd47a256f","set":{"es":"Partido de oposición","example_es":"La oposición criticaba duramente al partido gobernante, ¿verdad?","contrast":"与党: partido gobernante; 野党: partido de oposición."}}
+{"id":"task-9cd07341a8eee155f6d6457b","set":{"es":"Nombre de un país","example_es":"¿Cuántos nombres de países asiáticos conoces?"}}
+{"id":"task-30d94ccc252c2987b6a0d9ea","set":{"es":"Oftalmología; consulta oftalmológica","pos":"Sustantivo","example_es":"Me hicieron una prueba de agudeza visual en la consulta de oftalmología."}}
+{"id":"task-a9792d49b7b14313fef4fb70","set":{"es":"Suspensión de una clase","pos":"Sustantivo · Verbo con する","example_es":"La clase de francés de hoy está suspendida."}}
+{"id":"task-2c5470e9024a50e2b0dfd43b","set":{"es":"Intensidad sísmica","example_es":"El terremoto de esta mañana tuvo una intensidad sísmica de tres.","nuance":"La escala japonesa de intensidad sísmica (震度) mide el movimiento en un lugar; マグニチュード mide la magnitud del terremoto."}}
+{"id":"task-30472e20f2b3df55b3f9bcf8","set":{"es":"Carta a un periódico; enviar una colaboración escrita","example_es":"Escribí al periódico acerca de aquel incidente."}}
+{"id":"task-3c1be7411ac39ab47beddc3e","set":{"es":"Copia en limpio; pasar a limpio","pos":"Sustantivo · Verbo con する","example_es":"Pase esta carta a limpio, por favor."}}
+{"id":"task-e2f88ae21d8fc8946251e8f3","set":{"es":"Libro de segunda mano","example_es":"Anteayer compré tres libros de segunda mano."}}
+{"id":"task-c40e43c46afcf290bf68371c","set":{"es":"Tenis de mesa; ping-pong","pos":"Sustantivo","example_es":"Ayer por la tarde jugué al ping-pong con un amigo.","example_en":"I played ping-pong with a friend yesterday evening.","nuance":"También puede ser la onomatopeya del timbre de una puerta."}}
+{"id":"task-c0849e3c2aa68c1ae567d2a8","set":{"es":"Tarifa de transporte; pasaje","example_es":"Subieron las tarifas del ferrocarril, ¿verdad?"}}
+{"id":"task-b38325f76763537fcc1f2d34","set":{"es":"Tiempo lluvioso; lluvia","pos":"Sustantivo","example_es":"No pudimos ver la luna por la lluvia."}}
+{"id":"task-54d71af878429a812a9acb00","set":{"es":"Multiplicación","pos":"Sustantivo · Verbo con する","example_es":"Mi hermano menor está aprendiendo a multiplicar.","example_en":"My younger brother is learning multiplication.","variant":"掛算"}}
