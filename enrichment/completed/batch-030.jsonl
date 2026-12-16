@@ -1,0 +1,40 @@
+{"id":"task-a8a3c54852464898cfdd7da1","set":{"es":"Zona residencial; barrio residencial","pos":"Sustantivo","example_es":"Una zona residencial es un lugar destinado a vivir."}}
+{"id":"task-d67992772977201fb4b9fe7b","set":{"es":"Minoría; número reducido","example_es":"Muy pocas personas se oponían a ese plan."}}
+{"id":"task-f7c91f33844b892dfa6e0898","set":{"es":"Condiciones meteorológicas; tiempo atmosférico","en":"weather; weather conditions","example_es":"Aquí las condiciones meteorológicas cambian bruscamente, ¿verdad?"}}
+{"id":"task-c5676db6981f1ad0221ac603","set":{"es":"Inmueble; propiedad inmobiliaria","pos":"Sustantivo","example_es":"Pensé que quería alquilar este inmueble."}}
+{"id":"task-e0b20b8b4ff818b1f882ac1a","set":{"es":"Librería","example_es":"Abrió una nueva librería frente a la estación."}}
+{"id":"task-2dc7774086a5ca555f14f99f","set":{"es":"Modales; comportamiento","example_es":"Este niño tiene muy buenos modales."}}
+{"id":"task-c569899e0325229b2f2b15e6","set":{"es":"Fósforo; cerillo","en":"match; matchstick","pos":"Sustantivo","example_es":"¿Tienes un fósforo?"}}
+{"id":"task-955f5f5ca2f2d8da9f6bb15d","units":[{"id":"src-4d0537220ae184ea71f7d614","es":"Con un sonido de gárgaras; con estrépito","en":"with a gargling or rattling sound","pos":"Adverbio onomatopéyico","context":"ガラガラとうがいする","example_es":"Alguien está haciendo gárgaras ruidosamente.","variant":"ガラガラ"},{"id":"src-f1b0c4c231e3a82ac592ce9b","es":"Vacío; casi sin gente","en":"empty; practically deserted","pos":"Adjetivo な · Adverbio onomatopéyico","context":"映画館ががらがら","example_es":"El cine estaba prácticamente vacío.","variant":"ガラガラ"}],"remove":["src-bc420e3de3d1eeb06ad121e2"],"reason":"Consolidated overlapping lexical objectives; retained distinct contextual senses where appropriate."}
+{"id":"task-7229eff3ec413e6d461d27c5","units":[{"id":"src-238cef26b55c37e0e5e3aade","es":"Aglomeración; congestión; estar abarrotado","en":"congestion; crowding; to be crowded","example_es":"Hoy los grandes almacenes estaban abarrotados."}],"remove":["src-97b2f2f22702443965830575"],"reason":"Consolidated overlapping lexical objectives; retained distinct contextual senses where appropriate."}
+{"id":"task-2042dd6517d1b4d06f25faa1","set":{"es":"Arcoíris","pos":"Sustantivo","example_es":"Dejó de llover y apareció un hermoso arcoíris."}}
+{"id":"task-896d0653da8e3f41812f0493","set":{"es":"Dispersión; distribuir; dispersar; diversificar","en":"dispersion; distribution; to diversify","example_es":"Esa empresa diversifica sus inversiones entre distintos países."}}
+{"id":"task-7b59e2567395b4be46eb4816","set":{"es":"Nuestro país; nuestra nación (registro formal)","en":"our country; our nation","pos":"Locución nominal","example_es":"Es un escritor representativo de nuestro país."}}
+{"id":"task-78f8ee107bce5ff9a91aa2e8","set":{"es":"Afueras; zona suburbana","example_es":"Compré una casa en las afueras."}}
+{"id":"task-ae5bcc01082a46d63d5ff4ed","set":{"es":"Ninja; practicante histórico del ninjutsu","pos":"Sustantivo","example_es":"Verás, a los ninjas no se les dan bien los plátanos."}}
+{"id":"task-be0398f1e65cd210484fd82f","units":[{"id":"src-633eeae3d6e6c6536d204b57","es":"Desastre; calamidad","example_es":"Los terremotos son un tipo de desastre natural."}],"remove":["src-63bdd5550571d05bf5b9d56c"],"reason":"Consolidated overlapping lexical objectives; retained distinct contextual senses where appropriate."}
+{"id":"task-192f7b1b706864d702cb3dcd","set":{"es":"Dureza; rigidez","example_es":"En clase de ciencias comparamos la dureza de las piedras."}}
+{"id":"task-643694bea78f95fd7d1b427a","set":{"es":"Madrugada; amanecer","example_es":"Empezó a llover al amanecer."}}
+{"id":"task-4652fb8e86b14bfbc2150ca3","set":{"es":"Termo; jarra térmica; hervidor","example_es":"El agua caliente está en el termo."}}
+{"id":"task-fc17aae8ef6a880f51411033","set":{"es":"Devolución; devolver","en":"return; to return something","example_es":"Devolví el libro a la biblioteca."}}
+{"id":"task-85beac957b4cb94a98989690","set":{"es":"Sala de reuniones; sala de conferencias","pos":"Sustantivo","example_es":"Pero la sala de reuniones número dos ya estaba reservada."}}
+{"id":"task-97b5e20128719ee33687fd80","set":{"es":"Arrozal; campo de arroz","example_es":"Ahora es la época de inundar los arrozales."}}
+{"id":"task-c08f84301f595f1e53bfd854","units":[{"id":"src-b8a13e9bffa24bfed8f3a812","es":"Volante; manillar; manija","en":"steering wheel; handlebar; handle","example_es":"Este auto tiene el volante a la izquierda."}],"remove":["src-316328862d9ebfa4965d37d8"],"reason":"Consolidated overlapping lexical objectives; retained distinct contextual senses where appropriate."}
+{"id":"task-ab168a6fc5c7b6876d42472d","set":{"es":"Partir; salir rumbo a un destino","example_es":"Mañana partirá hacia México."}}
+{"id":"task-f898a419a3fdc6ba0b95e8e0","set":{"es":"Inspección; revisión; inspeccionar","en":"inspection; checking; to inspect","pos":"Sustantivo · Verbo con する · Transitivo","example_es":"Ahora iré a inspeccionar el autobús."}}
+{"id":"task-f27969364d7263c2ffecca77","units":[{"id":"src-b898124cd41a6b26ff06d624","es":"Lavabo; zona destinada al aseo personal","example_es":"Se lavó la cara en el lavabo."}],"remove":["src-fa13de7932da95e04a634518"],"reason":"Consolidated overlapping lexical objectives; retained distinct contextual senses where appropriate."}
+{"id":"task-8530a2a017a71f88e40b21a7","set":{"es":"Hongo; seta","example_es":"Este hongo es venenoso, así que no se puede comer.","variant":"きのこ"}}
+{"id":"task-15f69703168f736de3d28236","set":{"es":"Física (disciplina científica)","en":"physics","example_es":"Se especializa en física."}}
+{"id":"task-3937b3cf0a7f21ca90621aa1","set":{"es":"Limón","pos":"Sustantivo","example_es":"Le puse limón al té negro y me lo tomé."}}
+{"id":"task-52e99c8fd172471f3d36cba7","set":{"es":"Carga eléctrica de una batería; cargar una batería","en":"battery charge; charging; to charge","pos":"Sustantivo · Verbo con する · Transitivo","example_es":"Mi computadora está a punto de quedarse sin batería."}}
+{"id":"task-50d36ee2985accfa248d2578","set":{"es":"La mayor parte; gran parte","example_es":"Gran parte del cuadro se mojó."}}
+{"id":"task-f4bff5022f85800aaa63d935","units":[{"id":"src-a79bf514f6362952b51c6abd","es":"Sushi (preparación de arroz avinagrado)","example_es":"Vamos a comer sushi hoy."}],"remove":["src-732e4436487192b0bdc233be"],"reason":"Consolidated overlapping lexical objectives; retained distinct contextual senses where appropriate."}
+{"id":"task-6ddab73a7c5ad54f35ab4fc7","set":{"es":"Intelectual; relacionado con el intelecto","example_es":"Es una persona muy intelectual."}}
+{"id":"task-8581a830df8e84af73206f6c","set":{"es":"Verde (color)","pos":"Sustantivo · Modificador con の","example_es":"Esa bufanda verde es preciosa."}}
+{"id":"task-506e728207cd407ccc37964d","set":{"es":"Adicional; sobrante; exceso","example_es":"He preparado porciones adicionales de comida."}}
+{"id":"task-4f4e011f672b896068402405","set":{"es":"Estado mental; fortaleza psicológica (coloquial)","en":"mental state; mental resilience","pos":"Sustantivo","example_es":"¿Cómo mantienes tu bienestar mental?"}}
+{"id":"task-8f11075af8d6d2650b175f48","set":{"es":"Recoger y limpiar después de una actividad","en":"cleaning up afterward; to tidy up","example_es":"Ayudé a recoger después de la comida."}}
+{"id":"task-f544c3ff7bf725b1872edea1","set":{"es":"Servicio de transporte; vuelo; expedición","pos":"Sustantivo · Contador","example_es":"¿Hay vuelos por la mañana y por la tarde?"}}
+{"id":"task-ea19319f5cbce3ea736ceaa4","set":{"es":"Adelantar; sobrepasar","example_es":"Un camión grande nos adelantó."}}
+{"id":"task-ee66a5371b2d05e1db8dc3a6","units":[{"id":"src-3746b0ec425e733db42d836f","es":"Zoológico","example_es":"Ayer fui al zoológico con mis hijos."}],"remove":["src-a374037c7edb626e9fda7b4f"],"reason":"Consolidated overlapping lexical objectives; retained distinct contextual senses where appropriate."}
+{"id":"task-0eb6f1c50e80575a8bdf3ec1","set":{"es":"Revolución; transformación radical","example_es":"Esa es una gran revolución histórica."}}
