@@ -1,0 +1,50 @@
+{"id":"task-e100f8e847382c60c5ada9b2","set":{"es":"Empate","example_es":"Este encuentro ha quedado en empate."}}
+{"id":"task-328ff3412f299c9e31c3f82b","set":{"es":"Historial; trayectoria; registro","example_es":"Puedes abrir rápidamente los archivos usados recientemente desde el historial."}}
+{"id":"task-c801b4771a0b529ce904aed3","set":{"es":"Florero; jarrón para flores","example_es":"Compré un florero de cristal."}}
+{"id":"task-e0bb2b52e235d27c3193c998","set":{"es":"Aumento; incremento; aumentar","example_es":"Subiremos los precios debido al aumento de los costos de producción.","example_en":"We will raise prices because of increased production costs."}}
+{"id":"task-5e57ea437843d5c9d71dea61","set":{"es":"Cesta; canasta; jaula","example_es":"Hay uvas dentro de la canasta, ¿verdad?","pos":"Sustantivo","variant":"籠／かご"}}
+{"id":"task-6c019a4e03c063ec69f0edb0","set":{"es":"Vajilla por lavar; lavar los platos","example_es":"Mi madre está lavando los platos en la cocina."}}
+{"id":"task-2c1755d20e821484fd3146f4","set":{"es":"Preguntas y respuestas; discusión; debate","example_es":"No tengo tiempo para discutir contigo.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-29e912a35ff81f8e24e66b09","set":{"es":"Natación; nadar","example_es":"Mi hermano mayor es bueno nadando."}}
+{"id":"task-ca75376567ed64a10562e15e","set":{"es":"Comunicación inalámbrica; radio","example_es":"El conductor estaba hablando por radio.","pos":"Sustantivo · Modificador con の"}}
+{"id":"task-d60d0944be8feaa5dc1ab46d","units":[{"id":"src-2c643ec595297cc9f3543225","es":"Fecha límite; cierre de plazo","example_es":"¿Cuándo vence el plazo de inscripción?","variant":"締切／締切り"}],"remove":["src-8a457ac7714e85e88f815296","src-fe42f2954df33259822c02e6"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-017129434523495878ff6dcd","set":{"es":"Colgar; suspender","example_es":"Colgué un columpio de un árbol."}}
+{"id":"task-515b10543249f665cc0c11b3","set":{"es":"Saltar; omitir; avanzar a saltitos","example_es":"Por primera vez, no me salté un anuncio.","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-df470c4906f562a393053347","set":{"es":"Estafador; timador","example_es":"Caí en la trampa del estafador."}}
+{"id":"task-4c5bd88b7561571f20eb5744","set":{"es":"Tanque de agua; acuario","example_es":"El personal del acuario está limpiando el tanque.","pos":"Sustantivo"}}
+{"id":"task-ff071a9dc5c4372c03ef72bc","set":{"es":"Parpadeo; destello intermitente","example_es":"Ah, entonces hay solo tres destellos breves.","pos":"Sustantivo · Verbo con する · Intransitivo","example_en":"Ah, then there are just three brief flashes."}}
+{"id":"task-3746a0869ffdf4212bab0e1e","set":{"es":"Azul marino; azul oscuro","example_es":"Muchos uniformes japoneses son de color azul marino."}}
+{"id":"task-20dcd174dbeaa6b1da0c7be2","set":{"es":"La época actual; hoy en día","example_es":"Hoy en día es fácil buscar información, así que…","pos":"Expresión · Sustantivo"}}
+{"id":"task-aa0b516f5cef949c4691ec1d","units":[{"id":"src-344128a0053519869e5d5be2","es":"Que pica; sentir picazón","example_es":"Me pica la espalda.","variant":"痒い"}],"remove":["src-e44be4894d63f60aa7f7b2c6"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-722bb621f619d9c42988d183","set":{"es":"Regulación; restricción; regular","example_es":"La importación de carne de res está estrictamente regulada."}}
+{"id":"task-aa255439530da63016fb82fb","units":[{"id":"src-ef189477c7d00838ca2d4c6b","es":"Encuesta; cuestionario","example_es":"Ella respondió la encuesta."}],"remove":["src-5c3f27c7a471b95826746ef2"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-75d6f60c01b651cf1e74d74a","set":{"es":"Modelo; ejemplo a seguir","example_es":"Practiqué caligrafía mirando un modelo."}}
+{"id":"task-82a8a361504f4f07c60ae5e9","set":{"es":"Directo; sin intermediarios","example_es":"Pero, por supuesto, también está bien pedirlo de una forma un poco más directa.","pos":"Adjetivo な"}}
+{"id":"task-2df2edcdfb0ed7690a1462dd","set":{"es":"Natural; espontáneo","example_es":"Creo que si alargas ese sonido «かー», podrás hablar de una forma muy natural.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-cfb4b478443342936d975874","set":{"es":"Reencarnación; renacer en otra vida","example_es":"Era una trama bastante típica de comedia romántica con harén, en la que se reencarna en el mundo de un videojuego.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-e5c0d532361455cf9d0ba0a5","set":{"es":"Acera; camino peatonal","example_es":"Caminemos por la acera."}}
+{"id":"task-20f7bdf238a23310500ec885","set":{"es":"Esquina; curva donde se gira","example_es":"El buzón está en esa esquina."}}
+{"id":"task-b1e425741859b97328ee701d","set":{"es":"Daño; perjuicio; pérdida","example_es":"El pueblo sufrió graves daños por el tifón.","pos":"Sustantivo"}}
+{"id":"task-b5eb42b8f23b6e7741763c62","set":{"es":"Tranquilo; apacible; plácido","example_es":"Mi pueblo natal es un lugar tranquilo."}}
+{"id":"task-bd6e2f78f610340534165101","set":{"es":"Playa; orilla del mar","example_es":"Recogí una concha hermosa en la playa."}}
+{"id":"task-1964444702cde46a72d72e24","units":[{"id":"src-51f00022eea560ce86b413f9","es":"Humedad; ambiente húmedo","example_es":"Esta habitación es oscura y húmeda, ¿verdad?"}],"remove":["src-39161da232e6794c5a0b7714"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-0df39fc7a5128ffc18c49ec5","set":{"es":"Símbolo; signo; carácter convencional","example_es":"En los mapas se utilizan diversos símbolos."}}
+{"id":"task-4c9986556e3ac6788c409abf","set":{"es":"El primero; primer elemento de una serie","example_es":"Primero, lo que resulta interesante varía de una persona a otra.","pos":"Numeral ordinal · Sustantivo"}}
+{"id":"task-fa69bd7cb40d45d828939241","set":{"es":"Reserva; existencias; almacenar","example_es":"¿Eh? ¿Dónde guardas tantas reservas?","pos":"Sustantivo · Verbo con する"}}
+{"id":"task-466122f466937aec9cbc3924","set":{"es":"Asiento del copiloto; asiento delantero del pasajero","example_es":"Ahora voy en el asiento del copiloto.","pos":"Sustantivo"}}
+{"id":"task-3a10a19d02e9707e72c6cdf8","set":{"es":"Número de días","example_es":"Este mes tengo muchos días de trabajo."}}
+{"id":"task-7f1bcd63e9108e4c3492fd19","set":{"es":"Encargarse de; tener a cargo","example_es":"Estoy a cargo de los alumnos de primer grado."}}
+{"id":"task-0dfd8110b39479867fd2460e","set":{"es":"Oficina","example_es":"Bien, ahora explicaré cómo funciona tu oficina.","pos":"Sustantivo"}}
+{"id":"task-e5c939de95adca4f85a7c03c","set":{"es":"Equivocarse; fallar (coloquial)","example_es":"A esto se le llama fallar un tiro.","pos":"Verbo godan · Transitivo · Intransitivo","example_en":"This is what we call missing a shot."}}
+{"id":"task-27d90af211578d75e554653f","set":{"es":"Tomar asiento; sentarse","example_es":"Por favor, tomen asiento todos."}}
+{"id":"task-0e037ece1f726932e4588df6","set":{"es":"Asuntos militares; actividad militar","example_es":"Ha seguido trabajando en un puesto relacionado con asuntos militares."}}
+{"id":"task-bfdee58ae38c6faf5c702a98","set":{"es":"Anciana; abuela (familiar)","example_es":"Es una anciana muy enérgica, ¿verdad?"}}
+{"id":"task-f0d2e059c540321b3af9bd7d","set":{"es":"Inundación; crecida","example_es":"La inundación arrastró muchas casas."}}
+{"id":"task-1421bb765d4dc2faa86e6b5d","set":{"es":"Oxidarse; cubrirse de herrumbre","example_es":"El cuchillo de cocina se ha oxidado."}}
+{"id":"task-b4a69efc822dc59dfa46bb27","units":[{"id":"src-274e3d7889c285f3e2d82642","es":"Omisión; abreviación; omitir","example_es":"Los edificios pequeños se han omitido del mapa."}],"remove":["src-2adfd16ac08e588012aae12b"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-e5193e361373d8b7f69bf661","set":{"es":"Frágil; quebradizo; vulnerable","example_es":"Esta roca es sorprendentemente frágil.","variant":"脆い"}}
+{"id":"task-ddcfaf30757db3c6de27826f","units":[{"id":"src-f80216388c4f017cbe77035b","es":"Rasgar; arrancar a mano; hacer pedazos","example_es":"Por favor, rompe el papel en trocitos.","pos":"Verbo godan · Transitivo","example_en":"Please tear the paper into small pieces."}],"remove":["src-e605d9d6d195b8896763abb9"],"reason":"Consolidated equivalent lexical objectives, retaining the clearest example and relevant variants."}
+{"id":"task-528add3ad49a42ce17b676d9","set":{"es":"Al revés; del revés; dar la vuelta","example_es":"Llevas la camisa del revés."}}
+{"id":"task-5bc475dcbba1f016d3356e5a","set":{"es":"Visión del mundo; cosmovisión; ambientación de una obra","example_es":"Esa ambientación de Shinsekai yori… de verdad, hacía mucho que una obra no me dejaba sin palabras.","pos":"Sustantivo"}}
+{"id":"task-4198310236902eaa610acf94","set":{"es":"¡Bum!; de golpe; en gran cantidad (enfático)","example_es":"Hoy en día hay bastante ramen al que le echan aceite a montones, ¿no?","pos":"Adverbio mimético · Interjección"}}
+{"id":"task-dc6c75a1760920c75d27e730","set":{"es":"Contaminación; contaminar","example_es":"El agua de ese río está contaminada."}}
