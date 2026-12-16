@@ -98,3 +98,53 @@
 {"id":"task-e98e4f40f3c276d618ae2243","set":{"es":"Destrucción; destruir","example_es":"La destrucción de la naturaleza sigue avanzando.","pos":"Sustantivo · Verbo con する · Transitivo"}}
 {"id":"task-ec8fd821d0f262f24bdec251","set":{"es":"Aliviarse; sentirse aliviado","example_es":"Me sentí aliviado al llegar a casa.","pos":"Adverbio","pattern":"ほっとする"}}
 {"id":"task-ed692df18afd36321b0e7bdc","set":{"es":"Imposibilidad; exceso; forzarse más de la cuenta","example_es":"No te esfuerces más de la cuenta, ¿sí?","pos":"Sustantivo · Verbo con する · Intransitivo","nuance":"無理だ significa «es imposible»; 無理をする significa excederse o forzarse."}}
+{"id":"task-edb83f1643050d7ad1ea97f0","set":{"es":"Penuria; dificultad; pasar trabajos","example_es":"Mi madre pasó muchas dificultades para criarnos.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-ee5989482ca08eef6c7c523b","set":{"es":"Extraño; peculiar","example_es":"Los seres humanos son animales extraños.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-efbb488c55e4d0b82049aebe","set":{"es":"Concreto; específico","example_es":"Muéstrame algunos ejemplos concretos, por favor.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-efc0f8e6703f6c57c8fafb4e","set":{"es":"Intercambio; sustitución; cambiar","example_es":"Cambié el papel higiénico.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-f0abf58de93026e19dced360","set":{"es":"Preocupación; preocuparse","example_es":"Ah, si es así, no te preocupes.","pos":"Sustantivo · Verbo con する · Transitivo · Intransitivo"}}
+{"id":"task-f26b5f4cee1f8e509501f75d","set":{"es":"Malentendido; malinterpretar","example_es":"No me malinterpretes, por favor. No pienso eso.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-f38d52c1d986d97a44497943","set":{"es":"Sutil; delicado; dudoso","example_es":"No sé… es difícil decir si es verdad o mentira.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-f44d6f75ce2922f865065203","set":{"es":"Comida; comer","example_es":"¿Comemos juntos?","pos":"Sustantivo · Verbo con する · Intransitivo","example_en":"Shall we have a meal together?"}}
+{"id":"task-f51e2e4681464211ae5a76e1","set":{"es":"Admirable; magnífico; respetable","example_es":"Es una persona admirable.","pos":"Adjetivo な · Sustantivo"}}
+{"id":"task-f68205e1b3dab036cb03f334","set":{"es":"Ingreso; matricularse en un centro educativo","example_es":"Ingresé en la universidad el mes pasado.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-f6b73262b668ea75e8e6e6e4","set":{"es":"Ver; mirar; leer (forma honorífica de 見る)","example_es":"¿Ha visto ese correo electrónico?","pos":"Expresión verbal honorífica · Verbo godan","reading":"ごらん","en":"To see; to look at (honorific)","pattern":"ご覧になる"}}
+{"id":"task-f754b2ab4891dd842e2154c0","set":{"es":"Coacción; imposición; obligar","example_es":"No tengo intención de imponerte nada.","pos":"Sustantivo · Verbo con する · Transitivo","example_en":"I have no intention of forcing anything on you."}}
+{"id":"task-f7f67262e2a38c02a7b8666a","set":{"es":"Seriedad; intención sincera; ir en serio","example_es":"No, hablo en serio.","pos":"Adjetivo な · Sustantivo","pattern":"本気だ／本気で／本気になる"}}
+{"id":"task-f7f9f41c5eaa5a1f10b592ef","set":{"es":"Organización; ordenar; clasificar","example_es":"Organicé la ropa vieja.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-f84993abd06bdc4e4d25f488","set":{"es":"Atención; respuesta; atender; gestionar","example_es":"Ahora estoy ocupado. Me ocuparé de ello más tarde.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-f957b1e235b415cceb9a6455","set":{"es":"Embarazo; quedar embarazada","example_es":"He oído que está embarazada.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-fa863639bf07ee1c0a0d98f6","set":{"es":"Plenitud; enriquecimiento; estar bien provisto","example_es":"Aunque es corto, este libro tiene un contenido muy completo.","pos":"Sustantivo · Verbo con する · Intransitivo"}}
+{"id":"task-fb30e0b3b4571d40e99d0ba6","set":{"es":"Búsqueda; buscar a alguien o algo","example_es":"Estamos buscando a un niño desaparecido.","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-fc1926cb9449b8929e4c2bb1","set":{"es":"Configuración; ajuste; establecer","example_es":"¿Configuraste el temporizador?","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-fc97d56d499c2d137a6039e4","set":{"es":"Parecerse; tener semejanza","example_es":"Me parezco a mi madre.","pos":"Verbo ichidan · Intransitivo","pattern":"N に似ている"}}
+{"id":"task-fd49438ff852f85a7b862081","set":{"es":"Como era de esperar; después de todo","example_es":"Ah, tal como esperaba, has venido.","pos":"Adverbio","nuance":"やっぱり es más coloquial que やはり."}}
+{"id":"task-fd8dce0b3bf44104079a6ae1","set":{"es":"Referente a; relacionado con; sobre","example_es":"Leí un artículo sobre ese problema.","pos":"Expresión adnominal","pattern":"N に関する + N"}}
+{"id":"task-fe91f5aada65afe11827eb02","set":{"es":"Solución; resolución; resolver","example_es":"Por fin se resolvió el problema.","pos":"Sustantivo · Verbo con する · Transitivo · Intransitivo"}}
+{"id":"task-feaac7f72843480fd1ee81a6","set":{"es":"Cambio; modificación; modificar","example_es":"¿Puedo modificar este contrato?","pos":"Sustantivo · Verbo con する · Transitivo"}}
+{"id":"task-4191f23a97cc9e9f0cbe3549","units":[{"id":"bv-4528a0fb2140216e2c05db71","example_en":"As a child, I often played here.","variant":"子どもの頃"}],"remove":["src-300e977fb525aff14c912ea9"],"reason":"Merged orthographic or colloquial pronunciation variants into the retained learning objective."}
+{"id":"task-89a275b203a0e532b7c1eab9","units":[{"id":"bv-4355e3b2e50ee6f7ea640843","example_en":"That might be so, indeed.","en":"That may be so (polite)"},{"id":"bv-b20f4fabc295b2ee92fb0f72","example_en":"You might be right.","en":"That may be so (plain form)"}],"remove":[],"reason":"Retained distinct grammatical forms with different pragmatic or syntactic uses."}
+{"id":"task-5d2ca17098cec71c22bcbeca","units":[{"id":"bv-be1ecb562debd3e0fee89837","en":"What will you do? (polite question)","example_en":"What will you do tomorrow?"},{"id":"bv-f5a56d41ec0bf7c9d3a2ccee","en":"What to do (embedded question)","example_en":"Let's think about what to do from now on."}],"remove":[],"reason":"Retained distinct grammatical forms with different pragmatic or syntactic uses."}
+{"id":"task-9e9fa317fbcbf0d9051d906e","set":{"es":"A medias; incompleto; poco comprometido","en":"Halfway; incomplete; halfhearted"}}
+{"id":"task-149dcd2baad1cdc6f9520138","set":{"es":"Cruel; despiadado; crueldad","example_en":"He is cruel to children."}}
+{"id":"task-d8b62550fd54e9aeb8d50599","set":{"es":"Gran alboroto; escándalo; tumulto"}}
+{"id":"task-670e5474a9e909396535262f","set":{"reading":"コンビニ","es":"Tienda de conveniencia; minimercado","example_es":"¿Qué vas a comprar en la tienda de conveniencia?","example_en":"What are you going to buy at the convenience store?"}}
+{"id":"task-f6defc868ccba9c907b5a6b7","set":{"reading":"タオル","es":"Toalla"}}
+{"id":"task-c4abffb99a3ea92d4c766426","set":{"es":"Periódico; diario"}}
+{"id":"task-81ae190af945ef375dcd61ea","set":{"example_es":"Examinaremos el problema desde otro ángulo."}}
+{"id":"task-66b254998a4aadf8dfff9635","set":{"es":"Sospecha; sospechoso; desconfianza"}}
+{"id":"task-f10ecd40a21d80e8b71d11fc","set":{"example_en":"Where are your grandchildren?"}}
+{"id":"task-f3a2c85f42225b3bff1eb2b4","set":{"es":"Abrupto; inesperado; repentino"}}
+{"id":"task-285a4e2c271bcec0affcb94a","set":{"es":"Madrugada; altas horas de la noche","example_en":"The meeting dragged on until late at night."}}
+{"id":"task-02a17cac213913bc028f3e72","units":[{"id":"bv-9c1c7d343f0000144226b9b2","example_en":"You bastard! What did you do?","variant":"このやろ／このやろー","nuance":"Insulto muy agresivo. Las variantes reflejan pronunciación coloquial."}],"remove":["bv-3604df364c2ef2a8a7b654d9","bv-cd068688cf818c4984c1821f"],"reason":"Merged orthographic or colloquial pronunciation variants into the retained learning objective."}
+{"id":"task-f599100dcbf0c515e61af27f","set":{"es":"Sentimiento de culpa; remordimiento","example_en":"I felt guilty about what I had done."}}
+{"id":"task-e4bcd8ecfe310ba0ed325b74","set":{"example_en":"He died by suicide."}}
+{"id":"task-335c5ff6eae073170cc69b51","set":{"example_es":"Su obra más reciente está expuesta temporalmente.","example_en":"His latest work is on temporary display."}}
+{"id":"task-e10ea3210693133d17e122e0","set":{}}
+{"id":"task-7a736a784c4774c1d0a0ecb7","set":{}}
+{"id":"task-1e5952fcf7c2f0a14d5d468f","set":{"reading":"カップル","es":"Pareja"}}
+{"id":"task-1ee05e2f018d0b308f9dc5b1","set":{"es":"Aparición; surgimiento","example_es":"Cuando apareció, lo primero que ocurrió fue que el cielo se oscureció. Al principio nadie le prestó atención.","example_en":"When it appeared, the sky first grew dark. At first nobody paid any attention."}}
+{"id":"task-06fa83014fdbe6d317b172d7","set":{"es":"Apoyo; persona o cosa en quien confiar","en":"Reliance; support; someone to rely on"}}
+{"id":"task-a21c546ca1c19153850a1ced","set":{"example_es":"No podemos predecir qué ocurrirá."}}
+{"id":"task-1a9587aaa7ecb43f16ed8394","set":{"example_es":"En cuanto me caí, supe que me había fracturado la muñeca."}}
+{"id":"task-843efb47fef5e91a787bafb5","set":{"example_es":"Desconcertado, apartó el rostro de ellos.","example_en":"Bewildered, he turned his face away from them."}}
