@@ -158,3 +158,43 @@
 {"id":"task-5ac4bd4cd84da0c4a02f0b25","set":{"es":"Esmog; niebla contaminante","example_es":"El cielo de la ciudad está gris por el esmog."}}
 {"id":"task-d6b9ce035d1a24ba28a7cead","set":{"es":"Miopía; visión corta","example_es":"Tiene una miopía leve."}}
 {"id":"task-66cec9da621a4c70f534d7dd","set":{"es":"Comprensión auditiva; escucha (aprendizaje de idiomas)","pos":"Sustantivo","example_es":"No podía hablar inglés en absoluto ni tampoco entenderlo al escucharlo.","example_en":"I couldn't speak English at all, and I couldn't understand spoken English either."}}
+{"id":"task-21e03cc585d4dcffcefee621","set":{"es":"Consulado","example_es":"Fue al consulado de Estados Unidos."}}
+{"id":"task-6b784e5e7df41cc7cb63c5d6","set":{"es":"Zona peatonal; calle temporalmente cerrada al tráfico vehicular","example_es":"Los domingos esta calle se convierte en una zona peatonal."}}
+{"id":"task-168571d8539475891385c6d2","set":{"es":"Dulce y salado a la vez","pos":"Adjetivo い","example_es":"Tiene un condimento dulce y salado; diría que el sabor está bastante bien."}}
+{"id":"task-5dfde87a9b3d20bd98b21bb5","set":{"es":"Destapador de botellas; abrebotellas","en":"bottle opener","example_es":"¿Dónde está el destapador?"}}
+{"id":"task-c051915023e3874d7963bf58","set":{"es":"Bajo cero (temperatura)","example_es":"Hoy hizo un frío de temperaturas bajo cero."}}
+{"id":"task-a33a1b69387fb9e19cdf9adb","set":{"es":"Habitación de estilo occidental","example_es":"En su casa hay una habitación de estilo occidental."}}
+{"id":"task-73f817906fee6dc1ce13261b","set":{"es":"Autobús nocturno; autobús que viaja durante la noche","pos":"Sustantivo","example_es":"Estaría muy bien que los autobuses nocturnos fueran así de cómodos."}}
+{"id":"task-dd0405a61c4586b0c30ec3fa","set":{"es":"Felicitación de Año Nuevo; saludo de Año Nuevo","en":"New Year's greetings","example_es":"Ya se pusieron a la venta las tarjetas de felicitación de Año Nuevo."}}
+{"id":"task-5de61661e3d8977cb44542d5","set":{"es":"Astuto y tramposo; taimado","variant":"ずる賢い","example_es":"Ese tipo tiene cara de tramposo."}}
+{"id":"task-7451c4773024bf6e06fc2c17","set":{"es":"Cruce de cuatro vías; esquina de una intersección","example_es":"Gira a la izquierda en aquel cruce, por favor."}}
+{"id":"task-a97e8203a59e7c51f6c44681","set":{"es":"Principios de mes; comienzo del mes","example_es":"Siempre me reúno con él a principios de mes."}}
+{"id":"task-a8dd8e5efb80924e46edf0b2","set":{"es":"Afrutado; con sabor o aroma a fruta","pos":"Adjetivo な","variant":"フルーティー","example_es":"Se caracteriza por un sabor afrutado y floral."}}
+{"id":"task-8831a8a546c79e3e3d2cd243","set":{"es":"Arce japonés; hojas de arce con colores otoñales","en":"Japanese maple; autumn maple leaves","pos":"Sustantivo","variant":"もみじ・紅葉","example_es":"Al parecer, en otoño se pueden ver los arces con sus hojas de colores."}}
+{"id":"task-6fe6cae2ad2d3216989eaa61","set":{"es":"Zona de alta presión atmosférica; anticiclón","example_es":"Este calor se debe a un anticiclón."}}
+{"id":"task-01bf2881d5e2bf62e76cc438","set":{"es":"Cinta adhesiva transparente","example_es":"¿Tienes cinta adhesiva transparente?"}}
+{"id":"task-0c13c9f0d687033b20be1241","set":{"es":"Neurociencia; ciencia del cerebro","pos":"Sustantivo","example_es":"Esto también se ha demostrado desde la neurociencia; es algo así como una vista previa."}}
+{"id":"task-b2e2920318f411fb4f0533ef","set":{"es":"Reembolsar; devolver dinero","example_es":"Me reembolsaron el importe del pasaje de avión."}}
+{"id":"task-8092a516374e82d9fa4f25d0","set":{"es":"Correo aéreo","example_es":"Le envié una carta por correo aéreo."}}
+{"id":"task-f36c3a8b3dcb5ed1e37e032d","units":[{"id":"src-7e6e5d031d83dbdf9213188d","es":"Furigana; caracteres kana que indican la lectura de un kanji","variant":"ふりがな・フリガナ","example_es":"Indique la lectura de su nombre mediante furigana, por favor."}],"remove":["src-b1c46cd1028700b2e6aa7976"],"reason":"Consolidated equivalent furigana spellings; preserved the clear source example with compatible audio."}
+{"id":"task-96d6df8ac1526522e551e932","set":{"es":"Ministerio de Finanzas de Japón (denominación histórica anterior a 2001)","en":"former Japanese Ministry of Finance","example_es":"Trabaja en el Ministerio de Finanzas.","nuance":"Nombre histórico sustituido por 財務省 en 2001; el ejemplo refleja la denominación anterior."}}
+{"id":"task-60a469df3f07e3062ed9eed6","set":{"es":"Astuto con mala intención; taimado; artero","example_es":"Es un hombre taimado."}}
+{"id":"task-3003486426e01dff3a5100e6","set":{"es":"Artículos de cortesía; servicios y comodidades de un alojamiento","pos":"Sustantivo","example_es":"Ahora veamos los artículos de cortesía de la suite real."}}
+{"id":"task-fa5c8011cc198ebebeb6cb6d","set":{"es":"Desprenderse de objetos innecesarios; eliminar el exceso de pertenencias","en":"decluttering; letting go of unnecessary belongings","pos":"Sustantivo · Verbo con する","example_es":"¿Qué hicimos durante estos días festivos? Pues hicimos una gran limpieza de objetos innecesarios."}}
+{"id":"task-28018fc12f208159222a96a8","set":{"es":"Ropa; prendas de vestir","example_es":"Esa empresa comercializa ropa."}}
+{"id":"task-fc3350b23c020fac8767b3d9","set":{"es":"Carterista; ladrón de bolsillos","pos":"Sustantivo","variant":"スリ・掏摸","example_es":"Un carterista me robó la billetera."}}
+{"id":"task-81a8a08d952f277853d2750c","set":{"es":"Islam; religión islámica","example_es":"Esta es una mezquita."}}
+{"id":"task-df805b778dd7d393db6e677d","set":{"es":"Cámara de Representantes de Japón; cámara baja de la Dieta","example_es":"La propuesta de presupuesto fue aprobada por la Cámara de Representantes."}}
+{"id":"task-46459f25d4219a088442444d","set":{"es":"Índice alfabético o temático de una obra","example_es":"El índice suele estar al final del libro.","example_en":"The index is usually at the end of the book."}}
+{"id":"task-003e6400db916e029c188ae4","set":{"es":"Internacionalización; internacionalizarse","en":"internationalization; to become international","example_es":"Esta universidad también se ha ido internacionalizando."}}
+{"id":"task-25aa5069746e26b5d139736c","set":{"es":"Tsukemen; fideos servidos aparte de un caldo para sumergirlos","en":"tsukemen; dipping noodles","pos":"Sustantivo","example_es":"También ofrecían tsukemen con caldo de kombu y platos similares."}}
+{"id":"task-02e8edc3591b4b701cac0b1c","set":{"es":"Correo marítimo; envío por barco","en":"sea mail; shipping by sea","example_es":"Recibí un envío por barco de un amigo de Estados Unidos."}}
+{"id":"task-2f650488d69fe1f845f71d4d","set":{"es":"Lengua hablada; lenguaje oral","example_es":"La lengua hablada y la escrita son un poco diferentes."}}
+{"id":"task-7ec927a205e09a7e8f2801b6","set":{"es":"Fondos públicos del Estado; financiación estatal","en":"government funds; state expenditure","example_es":"Está estudiando en el extranjero con financiación estatal."}}
+{"id":"task-aeb372c079859fedc0635bad","set":{"es":"Comida servida a bordo de un avión","pos":"Sustantivo","example_es":"Después de comer tanto desde la mañana, me pregunto si podré terminar la comida del avión."}}
+{"id":"task-098786efa5d1705c637c1473","set":{"es":"Correo certificado","pos":"Sustantivo","example_es":"Quisiera enviar esto por correo certificado."}}
+{"id":"task-220a04002928815ed186931a","set":{"es":"Como resultado; a fin de cuentas (habitualmente 結果的に)","en":"as a result; ultimately","pos":"Adjetivo な · Adverbio con に","example_es":"Eso termina siendo muy eficaz."}}
+{"id":"task-7703c6ad642e844df5f8dce3","set":{"es":"Fuerza hidráulica; energía del agua","example_es":"Esta isla depende de la energía hidráulica para generar electricidad."}}
+{"id":"task-ed53703fa233542687e51b51","set":{"es":"Administrado por una prefectura urbana de Osaka o Kioto","example_es":"Ella estudia en una universidad administrada por la prefectura."}}
+{"id":"task-d2eb6d96dd942bc3fc66e3c5","set":{"es":"Taipéi (ciudad de Taiwán)","pos":"Nombre propio","example_es":"Esta es una de las zonas más nuevas de Taipéi."}}
+{"id":"task-ab761b8871beb06e04f2069e","set":{"es":"Número decimal; parte decimal","pos":"Sustantivo","example_es":"Descarte la parte decimal y realice el cálculo, por favor.","example_en":"Please discard the fractional part before calculating."}}
