@@ -118,3 +118,43 @@
 {"id":"task-846af90b365b2ac87de116e3","set":{"es":"Dentro de tres días; el día después de pasado mañana","example_es":"La reunión se pospuso hasta dentro de tres días."}}
 {"id":"task-15b312524ba3bbb8da4379aa","set":{"es":"Expresión de opiniones; discurso público","example_es":"La libertad de expresión es un derecho de los ciudadanos."}}
 {"id":"task-83f1e11fa6011222c8caecbe","set":{"es":"¡Listo!; ¡lo conseguí! (forma pasada de できる)","pos":"Verbo ichidan · Intransitivo · Forma pasada","example_es":"¡Listo!"}}
+{"id":"task-6a9fd46da4252dffb8658d34","set":{"es":"Grabadora de cinta; grabadora de casetes","example_es":"Grabé mi voz con la grabadora de cinta."}}
+{"id":"task-ba82920452cb59acc323bd91","set":{"es":"Por sí solo; espontáneamente; sin intervención externa","example_es":"La puerta se cerró sola."}}
+{"id":"task-e26605854d1bcc087365d98a","set":{"es":"Objeto inanimado; materia no viva","example_es":"Las rocas se clasifican como materia inanimada."}}
+{"id":"task-0a31aeab72737c56fb481484","set":{"es":"Aluminio","example_es":"Esta olla está hecha de aluminio."}}
+{"id":"task-18bfb399561348610a41084b","set":{"es":"Ángulo de visión; campo visual de una cámara; encuadre","pos":"Sustantivo","example_es":"Acabo de cambiar un poco el encuadre de la cámara."}}
+{"id":"task-1b4c956f8330d593808fda28","set":{"es":"Gobierno prefectural; sede administrativa de una prefectura","example_es":"Aquel edificio blanco es la sede del gobierno prefectural."}}
+{"id":"task-74a6f239901fd4a9101b45fb","set":{"es":"Jefe de estación ferroviaria","example_es":"Es jefe de estación."}}
+{"id":"task-5306dd98c9a1327fcfc74413","set":{"es":"Literato; escritor o estudioso de la literatura","en":"literary scholar; literary figure","example_es":"Es un reconocido estudioso de la literatura.","example_en":"He is a renowned literary scholar."}}
+{"id":"task-6c4b69f56c26f6a183b107c9","set":{"es":"Sandía","pos":"Sustantivo","variant":"スイカ・西瓜","example_es":"La sandía está deliciosa en verano."}}
+{"id":"task-7bc4096e4cde800b3491e6f5","set":{"es":"Problema de ejemplo; ejercicio ilustrativo","example_es":"Intentemos resolver juntos el problema de ejemplo."}}
+{"id":"task-2feed2a2bf9fdfc1694dc86e","set":{"es":"Difícil; complicado (abreviación coloquial de 難しい)","pos":"Adjetivo い","example_es":"Pero saltear es complicado, ¿verdad?"}}
+{"id":"task-a3282ff3b261cce795b9ffbc","set":{"es":"Autocaravana; casa rodante; vehículo recreativo","pos":"Sustantivo","example_es":"También hay muchas motocicletas y autocaravanas."}}
+{"id":"task-4d2fad57006cd16302f1fa78","set":{"es":"Holgado; demasiado grande (ropa); flojo","pos":"Adverbio onomatopéyico · Adjetivo な","example_es":"Esta ropa me queda demasiado grande y holgada."}}
+{"id":"task-c7aea445b92e81061274417d","set":{"es":"Tapa; cubierta","pos":"Sustantivo","variant":"蓋","example_es":"Tapé la caja."}}
+{"id":"task-55b6b4acf7103af12db53d4a","set":{"es":"Moneda extranjera; divisas","example_es":"Cambié moneda extranjera."}}
+{"id":"task-f646b669f454b1922687f91a","set":{"es":"¡Tachán!; ¡tarán! (al revelar algo)","pos":"Interjección","example_es":"Mi ingrediente de sushi favorito es... ¡tachán!"}}
+{"id":"task-6774de5abd1e1d408856fc2e","set":{"es":"Arroz con huevo crudo, generalmente condimentado con salsa de soja","pos":"Sustantivo","example_es":"Estas dos cosas cuestan más que el arroz con huevo crudo."}}
+{"id":"task-f480ba2a511d6ed7b6c5a5d0","set":{"es":"Inundación; crecida de agua","example_es":"Ese año hubo una inundación en esta región."}}
+{"id":"task-7df5509009276ba34916ddcd","set":{"es":"Cuadrado; segunda potencia (matemáticas); unidad de superficie","example_es":"La superficie de este terreno es de unos cien metros cuadrados."}}
+{"id":"task-ddc0634f7f2bf72b7ba7ca8f","set":{"es":"Abono de transporte; pase periódico","example_es":"El abono de transporte costó doce mil yenes.","example_en":"The commuter pass cost 12,000 yen."}}
+{"id":"task-1262308588458e16b781cdb6","set":{"es":"Apodo; sobrenombre","pos":"Sustantivo","variant":"あだ名","example_es":"Su apodo es Riki.","example_en":"His nickname is Riki."}}
+{"id":"task-61674043b8c10df9a09877de","set":{"es":"Heces; materia fecal","example_es":"Me hicieron un análisis de heces en el hospital."}}
+{"id":"task-82e37b28e1e6f3aeeb0ba652","set":{"es":"Cuántas veces; varias veces (何遍も)","example_es":"He visto esta película varias veces."}}
+{"id":"task-7aeb6ea3dd7f5ecbee57ed3d","set":{"es":"Democracia; principio de soberanía popular","example_es":"Estudiamos la democracia."}}
+{"id":"task-3e1e14ec81161bede4e29abf","set":{"es":"Azafata de vuelo (término tradicional)","example_es":"Se convirtió en azafata de vuelo.","nuance":"Actualmente se emplean también 客室乗務員 y キャビンアテンダント."}}
+{"id":"task-07f3d28c394efbcd0a4fbbf3","set":{"es":"Dorado superficial; marca de cocción o tostado","pos":"Sustantivo","example_es":"Una vez que coloquemos los trozos de pollo, los cocinamos hasta que se doren por fuera."}}
+{"id":"task-12464a22b7234f72f01a0415","set":{"es":"Golondrina","variant":"ツバメ・燕","example_es":"Las golondrinas están volando."}}
+{"id":"task-f1b9737b6387194226075719","set":{"es":"Tienda minorista; comercio al por menor","example_es":"Este producto también se puede comprar en tiendas minoristas."}}
+{"id":"task-0737947ebbdf278c274a0944","set":{"es":"Ferrocarriles Nacionales de Japón (antigua empresa estatal)","example_es":"Mi padre trabajaba antes en los Ferrocarriles Nacionales de Japón."}}
+{"id":"task-4e3272560b93adebb864a6dd","set":{"es":"Actividades de apoyo a un ídolo, artista o personaje favorito","pos":"Sustantivo","example_es":"De algún modo, eso se parece mucho a las actividades de apoyo a un favorito.","nuance":"Incluye asistir a eventos, comprar productos y apoyar a la persona o personaje que se admira."}}
+{"id":"task-31e544c5405f759ec21ade51","set":{"es":"De estilo japonés","example_es":"El inodoro de aquella casa es de estilo japonés."}}
+{"id":"task-16a610ac4cfdbb6b5ee7b939","set":{"es":"División aritmética; dividir","example_es":"La división se aprende en la escuela primaria."}}
+{"id":"task-eda9c51261d411c2e5a5d924","set":{"es":"Actividad; actividad recreativa","pos":"Sustantivo","example_es":"La palabra 活動 significa actividad.","example_en":"The word 活動 means activity."}}
+{"id":"task-149b15e1f75b7dfd3ea27f99","set":{"es":"Mismo apellido; compartir apellido","example_es":"En Japón es habitual que los cónyuges tengan el mismo apellido."}}
+{"id":"task-45158cfd5d15d3f7518ba88a","set":{"es":"Lavado con agua; sistema de descarga de agua (inodoro)","example_es":"Hoy en día, casi todos los inodoros tienen descarga de agua."}}
+{"id":"task-c81e4ed4431d6f6006702032","set":{"es":"Otorrinolaringología; consulta de otorrinolaringología","example_es":"Actualmente estoy recibiendo atención en otorrinolaringología."}}
+{"id":"task-c20e593d92736a259b46a61f","set":{"es":"Peso (de un objeto; expresión tradicional)","example_es":"Supongo que esta carga pesa unos setenta kilos."}}
+{"id":"task-5ac4bd4cd84da0c4a02f0b25","set":{"es":"Esmog; niebla contaminante","example_es":"El cielo de la ciudad está gris por el esmog."}}
+{"id":"task-d6b9ce035d1a24ba28a7cead","set":{"es":"Miopía; visión corta","example_es":"Tiene una miopía leve."}}
+{"id":"task-66cec9da621a4c70f534d7dd","set":{"es":"Comprensión auditiva; escucha (aprendizaje de idiomas)","pos":"Sustantivo","example_es":"No podía hablar inglés en absoluto ni tampoco entenderlo al escucharlo.","example_en":"I couldn't speak English at all, and I couldn't understand spoken English either."}}
